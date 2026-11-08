@@ -1,6 +1,6 @@
 ---
 project: every-embodied
-stars: 4311
+stars: 4413
 description: 仅需Python基础，从0构建自己的具身智能机器人；从0逐步构建VLA/OpenVLA/SmolVLA/Pi0， 深入理解具身智能
 url: https://github.com/datawhalechina/every-embodied
 ---
@@ -42,6 +42,10 @@ python examples/01\_hello\_every\_embodied\_mujoco.py
 详细说明请见：`examples/README.md`
 
   
+
+  
+**G1 人形机器人足球带球**  
+球场带球，训练假人场景 · 观看视频
 
   
 **G0.5 × 机器人弹琴**  
@@ -117,6 +121,10 @@ python examples/01\_hello\_every\_embodied\_mujoco.py
 **Jumper 螃蟹机器人：参考动作舞蹈**  
 训练策略 · MuJoCo 仿真 · 完整视频
 
+  
+**Roadster 汽车特技仿真**  
+社区开源演示：喷气推力与空中翻转
+
 ### ⭐ 欢迎点点 Star 共同构建具身智能开源生态 ❤️
 
 具身智能（Embodied AI）是通往通用人工智能（AGI）的关键钥匙。
@@ -184,6 +192,14 @@ GR00T N1.5 家庭长时序操作，四视角，195 秒
 🔥 News & Highlights
 --------------------
 
+-   **\[2026-11-05\]** 新增 MotionBricks 与 CrowdBricks 实时动作生成：梳理关键姿态动作生成、智能原语、群体批量推理与官方演示。
+    
+-   **\[2026-11-05\]** 新增 第一视角手部重建到机器人动作重定向：梳理 MANO 手部重建、坐标标定、机械臂和灵巧手映射、仿真检查及真机复现流程。
+    
+-   **\[2026-11-05\]** 新增 DribbleAMP 人形机器人足球带球：提供本机球场与训练假人场景视频，介绍 G1 预训练策略、动作先验、两阶段训练与六杆绕行扩展。
+    
+-   **\[2026-11-04\]** 新增 MorphMimic 跨人形机器人世界模型与动作跟踪：梳理三机器人共享策略、预训练权重、BONES-SEED 数据准备、单卡训练和三卡联合训练流程。
+    
 -   **\[2026-10-29\]** 新增 Jumper 螃蟹机器人专题：整理开源模型与动作资源，提供 7 篇 Notebook、Ubuntu 工作站训练和评估记录，以及三足行走、跳跃和舞蹈仿真视频。
     
 -   **\[2026-10-29\]** 新增 BladeMaster 与 DexLab 柔体切割仿真入门：补充 CPU 仿真实测与动画：豆腐切成两块，香蕉三刀得到四块，并记录刀具接触与切割结果。
@@ -352,6 +368,8 @@ Mujoco机械臂数据采集 https://www.bilibili.com/video/BV1DNAbzpE6Z
 -   Part 1 环境基础与安装: http://xhslink.com/o/9KuYgWrRpaE
 -   Part 2 代码演示讲解与分析: http://xhslink.com/o/2xY3fit6cmj
 
+**专题入口：** 具身上下文工程——机器人观测、动作接口、记忆与闭环验证，含 Gemini 4 Argon 案例中文解析。
+
 🗺️ 学习地图
 --------
 
@@ -403,13 +421,13 @@ ROS/ROS2 通信机制、Build123d / Text-to-CAD / ForgeCAD / Shape Your Body 机
 
 **6\. 运动与控制**
 
-路径规划 (A\*/RRT)、轨迹优化、PID 与 MPC 控制、模仿学习 (IL)、ACT复现、Booster K1 网页 MuJoCo 本机部署与 AMP 训练、PHP 人形跑酷与视觉策略、Hand-Eye 标定、AnyGrasp 抓取算法、灵巧手操作
+路径规划 (A\*/RRT)、轨迹优化、PID 与 MPC 控制、模仿学习 (IL)、ACT复现、Booster K1 网页 MuJoCo 本机部署与 AMP 训练、PHP 人形跑酷与视觉策略、DribbleAMP 人形机器人足球带球、MotionBricks 与 CrowdBricks 实时动作生成、第一视角手部到机器人动作重定向、Hand-Eye 标定、AnyGrasp 抓取算法、灵巧手操作
 
 🚧
 
 **7\. 强化学习 (RL)**
 
-HIL-SERL 人机协同强化学习与 MuJoCo 插孔、多机器人PPO/SAC 算法详解、Robots That Know What to Ask 奖励对齐、UniLab + MotrixSim state-based RL 训练、Isaac Gym 并行训练实战
+UniSuperMimic 全身动作跟踪、 AssembleNIST 精密装配与强化学习、 HIL-SERL 人机协同强化学习与 MuJoCo 插孔、多机器人PPO/SAC 算法详解、Robots That Know What to Ask 奖励对齐、UniLab + MotrixSim state-based RL 训练、Isaac Gym 并行训练实战、MorphMimic 跨人形机器人动作跟踪
 
 ✅
 

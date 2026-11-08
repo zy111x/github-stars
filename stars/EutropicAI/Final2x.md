@@ -1,6 +1,6 @@
 ---
 project: Final2x
-stars: 7398
+stars: 7400
 description: a cross-platform image super-resolution tool
 url: https://github.com/EutropicAI/Final2x
 ---
@@ -28,15 +28,19 @@ Install from the release page, or use a package manager such as winget or Scoop.
 
 If macOS blocks the app on first launch, run the following command in Terminal after placing it in `/Applications`:
 
+```
 xattr -cr /Applications/Final2x.app
+```
 
 ### 🐧 Linux
 
 Install Python >= 3.10 and PyTorch >= 2.0, then install the backend and required system libraries. On Debian or Ubuntu:
 
+```
 pip install Final2x-core
 Final2x-core -h # Verify the backend installation
 sudo apt install -y libomp5 xdg-utils
+```
 
 🧩 References
 -------------

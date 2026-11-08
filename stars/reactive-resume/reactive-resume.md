@@ -1,15 +1,9 @@
 ---
 project: reactive-resume
-stars: 45130
+stars: 45452
 description: A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
 url: https://github.com/reactive-resume/reactive-resume
 ---
-
-Important
-
-Reactive Resume now lives at **`reactive-resume/reactive-resume`** on GitHub.  
-GHCR images publish to `ghcr.io/reactive-resume/reactive-resume`.  
-Docker Hub stays at `amruthpillai/reactive-resume`.
 
 Reactive Resume
 ===============
