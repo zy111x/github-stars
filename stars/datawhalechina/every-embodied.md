@@ -1,6 +1,6 @@
 ---
 project: every-embodied
-stars: 4413
+stars: 4483
 description: 仅需Python基础，从0构建自己的具身智能机器人；从0逐步构建VLA/OpenVLA/SmolVLA/Pi0， 深入理解具身智能
 url: https://github.com/datawhalechina/every-embodied
 ---
@@ -44,8 +44,40 @@ python examples/01\_hello\_every\_embodied\_mujoco.py
   
 
   
+**RoboAPI 腕部鱼眼与白杯扶正**  
+本机仿真 · 杂物桌面双视角 · 任务成功 · 观看视频
+
+  
 **G1 人形机器人足球带球**  
 球场带球，训练假人场景 · 观看视频
+
+  
+**灵巧手插拔网线**  
+Isaac Lab 官方仿真 · 脚本控制 · 观看视频
+
+  
+**五工位抽桌布**  
+Isaac Lab 官方仿真 · 柔性布料 · 观看视频
+
+  
+**茶壶倒水与液体仿真**  
+本机仿真 · 水流入碗并有洒落 · 观看视频
+
+  
+**灵巧手舀咖啡**  
+本机仿真 · 舀粉、倒入与搅拌 · 观看视频
+
+  
+**人形机器人羽毛球对打**  
+独立研究 · 真机正反手与跳跃回球 · 观看视频
+
+  
+**SuperMimic 全身动作跟踪**  
+论文作者真机演示 · 翻滚与起身 · 观看视频
+
+  
+**Ego2Robot：人手视频转机器人数据**  
+作者演示 · 合成对照与真机实验 · 观看视频
 
   
 **G0.5 × 机器人弹琴**  
@@ -110,20 +142,16 @@ python examples/01\_hello\_every\_embodied\_mujoco.py
 复刻 public kit 的 3D 打印机、视频键盘和可动灵巧手案例，跑通参数渲染 GIF 与 STEP/STL/3MF 导出
 
   
-**Jumper 螃蟹机器人：三足步态行走**  
-训练策略 · MuJoCo 仿真 · 完整视频
-
-  
-**Jumper 螃蟹机器人：参考动作跳跃**  
-训练策略 · MuJoCo 仿真 · 完整视频
-
-  
 **Jumper 螃蟹机器人：参考动作舞蹈**  
 训练策略 · MuJoCo 仿真 · 完整视频
 
   
 **Roadster 汽车特技仿真**  
 社区开源演示：喷气推力与空中翻转
+
+  
+**NimCritic：机器人过程奖励**  
+作者演示 · 视频与进度曲线 · 观看演示
 
 ### ⭐ 欢迎点点 Star 共同构建具身智能开源生态 ❤️
 
@@ -192,7 +220,25 @@ GR00T N1.5 家庭长时序操作，四视角，195 秒
 🔥 News & Highlights
 --------------------
 
+-   **\[2026-11-13\]** 新增 NimCritic 与机器人过程奖励：配合官方视频与交互示例，理解进度预测、失败回退、奖励塑形和相关模型。
+    
+-   **\[2026-11-13\]** 新增 Ego2Robot 第一视角视频转机器人数据：结合官方视频讲解动作重定向、机械臂合成、质量筛选和真实机器人实验。
+    
+-   **\[2026-11-13\]** 新增 hiRobot 与 hiWBC 机器人接口和全身控制部署：整理项目开源状态、硬件支持、仿真与策略接入，并提供本机验证的无硬件接口示例。
+    
+-   **\[2026-11-13\]** 新增 果蝇连接组与机器人控制：串联 FlyWire、Eon 数字果蝇、FlyArm 机械臂和相关开源项目。
+    
+-   **\[2026-11-13\]** 更新 SuperMimic、InstantTrack 与 BlinkMimic 训练加速专题：补充三者技术演进、同机实测与 v1.4 版本对照。
+    
+-   **\[2026-11-11\]** 新增 FloodDiffusion 2 流式人体动作生成：介绍文字与路径控制、多窗口共享历史、几何损失和官方复现流程。
+    
+-   **\[2026-11-11\]** 新增 RoboAPI 云端动作模型与 RoboLab 仿真实测：覆盖腕部相机适配、三个桌面操作场景、本机视频、调用额度与逐轮推理延迟。
+    
+-   **\[2026-11-08\]** 更新 UniSuperMimic 全身动作跟踪：增加视频动作、训练加速、灵巧手实战和 41 个社区项目的完整中文合集。
+    
 -   **\[2026-11-05\]** 新增 MotionBricks 与 CrowdBricks 实时动作生成：梳理关键姿态动作生成、智能原语、群体批量推理与官方演示。
+    
+-   **\[2026-11-07\]** 新增 Isaac Lab 3.0 多后端与柔体操作：介绍多后端仿真、网线插拔和抽桌布示例，提供官方视频、源码与版本说明。
     
 -   **\[2026-11-05\]** 新增 第一视角手部重建到机器人动作重定向：梳理 MANO 手部重建、坐标标定、机械臂和灵巧手映射、仿真检查及真机复现流程。
     
@@ -421,19 +467,19 @@ ROS/ROS2 通信机制、Build123d / Text-to-CAD / ForgeCAD / Shape Your Body 机
 
 **6\. 运动与控制**
 
-路径规划 (A\*/RRT)、轨迹优化、PID 与 MPC 控制、模仿学习 (IL)、ACT复现、Booster K1 网页 MuJoCo 本机部署与 AMP 训练、PHP 人形跑酷与视觉策略、DribbleAMP 人形机器人足球带球、MotionBricks 与 CrowdBricks 实时动作生成、第一视角手部到机器人动作重定向、Hand-Eye 标定、AnyGrasp 抓取算法、灵巧手操作
+路径规划 (A\*/RRT)、轨迹优化、PID 与 MPC 控制、模仿学习 (IL)、hiRobot 与 hiWBC 控制部署、ACT复现、Booster K1 网页 MuJoCo 本机部署与 AMP 训练、PHP 人形跑酷与视觉策略、DribbleAMP 人形机器人足球带球、MotionBricks 与 CrowdBricks 实时动作生成、第一视角手部到机器人动作重定向、Hand-Eye 标定、AnyGrasp 抓取算法、灵巧手操作
 
 🚧
 
 **7\. 强化学习 (RL)**
 
-UniSuperMimic 全身动作跟踪、 AssembleNIST 精密装配与强化学习、 HIL-SERL 人机协同强化学习与 MuJoCo 插孔、多机器人PPO/SAC 算法详解、Robots That Know What to Ask 奖励对齐、UniLab + MotrixSim state-based RL 训练、Isaac Gym 并行训练实战、MorphMimic 跨人形机器人动作跟踪
+NimCritic 与机器人过程奖励、UniSuperMimic 全身动作跟踪、 果蝇连接组与机械臂控制、 AssembleNIST 精密装配与强化学习、 HIL-SERL 人机协同强化学习与 MuJoCo 插孔、多机器人PPO/SAC 算法详解、Robots That Know What to Ask 奖励对齐、UniLab + MotrixSim state-based RL 训练、Isaac Gym 并行训练实战、MorphMimic 跨人形机器人动作跟踪
 
 ✅
 
 **8\. 仿真环境**
 
-Isaac Sim 高级渲染、MuJoCo 物理引擎下OMY/Nova5/Franka机械臂和ACT/Pi0/SmolVLA算法复现、Genie-Sim3教程、MotrixSim PBR teaser 渲染体验、HumanoidMimicGen 全身规划数据生成、PhysicsNeMo 物理 AI 求解器
+Isaac Lab 3.0 多后端与柔体操作、Isaac Sim 高级渲染、MuJoCo 物理引擎下OMY/Nova5/Franka机械臂和ACT/Pi0/SmolVLA算法复现、Genie-Sim3教程、MotrixSim PBR teaser 渲染体验、HumanoidMimicGen 全身规划数据生成、PhysicsNeMo 物理 AI 求解器
 
 ✅
 
@@ -447,13 +493,13 @@ Isaac Sim 高级渲染、MuJoCo 物理引擎下OMY/Nova5/Franka机械臂和ACT/P
 
 **9\. 具身智能benchmark和数据讲解**
 
-LIBERO、SimplerENV
+LIBERO、SimplerENV、Ego2Robot 第一视角视频转机器人数据
 
 ✅
 
 **10\. VLA 大模型**
 
-SmolVLA 训练和部署、OpenVLA部署、DiT4DiT-LIBERO 训练与评估、RT-1 / RT-2 / RT-X 论文解读与代码分析、EventVLA 视觉证据记忆、WALL-OSS 开源 VLA 模型、WALL-X 工程框架导航、3DVLA 三维空间实例增强 VLA、PhysBrain 1.0 物理常识增强 VLA、PRTS 强化学习原生 VLA、Galaxea G0.5 自回归 VLA、Dexora 高自由度双臂灵巧 VLA、LWD 真机机群强化学习、VisualThink-VLA 视觉证据推理、Agentic-VLA 在线适应、Dexbotic-RLinf 工程化 VLA 后训练、DM0.5 高性能推理与 OpenDM、EVA-Client 真机部署与评测、TurboVLA 轻量 VLA 精读 、SmolWAM 轻量世界动作模型
+RoboAPI 云端动作模型与仿真实测、SmolVLA 训练和部署、OpenVLA部署、DiT4DiT-LIBERO 训练与评估、RT-1 / RT-2 / RT-X 论文解读与代码分析、EventVLA 视觉证据记忆、WALL-OSS 开源 VLA 模型、WALL-X 工程框架导航、3DVLA 三维空间实例增强 VLA、PhysBrain 1.0 物理常识增强 VLA、PRTS 强化学习原生 VLA、Galaxea G0.5 自回归 VLA、Dexora 高自由度双臂灵巧 VLA、LWD 真机机群强化学习、VisualThink-VLA 视觉证据推理、Agentic-VLA 在线适应、Dexbotic-RLinf 工程化 VLA 后训练、DM0.5 高性能推理与 OpenDM、EVA-Client 真机部署与评测、TurboVLA 轻量 VLA 精读 、SmolWAM 轻量世界动作模型
 
 ✅
 

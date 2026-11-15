@@ -1,6 +1,6 @@
 ---
 project: ai-by-hand-excel
-stars: 6294
+stars: 6300
 description: null
 url: https://github.com/ImagineAILab/ai-by-hand-excel
 ---

@@ -1,6 +1,6 @@
 ---
 project: v2rayN
-stars: 120153
+stars: 120627
 description: A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
 url: https://github.com/2dust/v2rayN
 ---
@@ -56,6 +56,8 @@ riscv64
 
 loong64
 
+ppc64le
+
 Windows
 
 ✅
@@ -68,11 +70,15 @@ Windows
 
 \-
 
+\-
+
 Linux
 
 ✅
 
-\-
+✅
+
+✅
 
 ✅
 
@@ -87,6 +93,8 @@ macOS
 \-
 
 ✅
+
+\-
 
 \-
 

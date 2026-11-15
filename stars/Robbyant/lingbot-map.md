@@ -1,6 +1,6 @@
 ---
 project: lingbot-map
-stars: 18573
+stars: 18635
 description: [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction
 url: https://github.com/Robbyant/lingbot-map
 ---

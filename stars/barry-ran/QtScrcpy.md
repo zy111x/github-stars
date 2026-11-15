@@ -1,6 +1,6 @@
 ---
 project: QtScrcpy
-stars: 32761
+stars: 32847
 description: Android real-time display control software
 url: https://github.com/barry-ran/QtScrcpy
 ---

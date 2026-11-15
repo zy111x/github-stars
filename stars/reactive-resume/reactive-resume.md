@@ -1,6 +1,6 @@
 ---
 project: reactive-resume
-stars: 45452
+stars: 45761
 description: A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
 url: https://github.com/reactive-resume/reactive-resume
 ---
@@ -187,7 +187,7 @@ React 19 SPA, TanStack Router, and Vite
 
 Server
 
-Hono on Node.js 24 or Cloudflare Workers
+Hono on Node.js 26 or Cloudflare Workers
 
 Language
 

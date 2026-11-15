@@ -1,6 +1,6 @@
 ---
 project: ai-engineering-from-scratch
-stars: 77485
+stars: 78951
 description: Learn AI Engineering! Learn it. Build it. Ship it for others.
 url: https://github.com/rohitg00/ai-engineering-from-scratch
 ---
@@ -11,7 +11,7 @@ Implement model internals, retrieval pipelines, and agent runtimes. Test them, i
 
 Free, open source, MIT. Learn on the website, with a coding agent, or by running local code.
 
-> 542 lessons. 20 phases. Python, TypeScript, Rust, Julia.
+> 542 lessons. 20 phases. Python, TypeScript, Rust, Julia, Go.
 
 Read in your language
 
@@ -444,7 +444,7 @@ Dev Environment
 
 Build
 
-Python
+Python, TypeScript, Rust
 
 02
 
@@ -468,7 +468,7 @@ APIs & Keys
 
 Build
 
-Python
+Python, TypeScript
 
 05
 
@@ -540,7 +540,7 @@ Python for AI Engineering
 
 Build
 
-Python
+Python, TypeScript
 
 **Phase 1 — Math Foundations**  `22 lessons`  _The intuition behind every AI algorithm, through code._  
 
@@ -582,7 +582,7 @@ Calculus for ML: Derivatives & Gradients
 
 Learn
 
-Python
+Python, Julia
 
 05
 
@@ -590,7 +590,7 @@ Chain Rule & Automatic Differentiation
 
 Build
 
-Python
+Python, Julia
 
 06
 
@@ -598,7 +598,7 @@ Probability & Distributions
 
 Learn
 
-Python
+Python, Julia
 
 07
 
@@ -606,7 +606,7 @@ Bayes' Theorem & Statistical Thinking
 
 Build
 
-Python
+Python, TypeScript
 
 08
 
@@ -614,7 +614,7 @@ Optimization: Gradient Descent Family
 
 Build
 
-Python
+Python, Julia
 
 09
 
@@ -622,7 +622,7 @@ Information Theory: Entropy, KL Divergence
 
 Learn
 
-Python
+Python, TypeScript
 
 10
 
@@ -630,7 +630,7 @@ Dimensionality Reduction: PCA, t-SNE, UMAP
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 11
 
@@ -646,7 +646,7 @@ Tensor Operations
 
 Build
 
-Python
+Python, TypeScript
 
 13
 
@@ -654,7 +654,7 @@ Numerical Stability
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 14
 
@@ -662,7 +662,7 @@ Norms & Distances
 
 Build
 
-Python
+Python, TypeScript
 
 15
 
@@ -670,7 +670,7 @@ Statistics for ML
 
 Build
 
-Python
+Python, TypeScript
 
 16
 
@@ -678,7 +678,7 @@ Sampling Methods
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 17
 
@@ -686,7 +686,7 @@ Linear Systems
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 18
 
@@ -694,7 +694,7 @@ Convex Optimization
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 19
 
@@ -702,7 +702,7 @@ Complex Numbers for AI
 
 Learn
 
-Python
+Python, TypeScript
 
 20
 
@@ -710,7 +710,7 @@ The Fourier Transform
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 21
 
@@ -718,7 +718,7 @@ Graph Theory for ML
 
 Build
 
-Python
+Python, TypeScript
 
 22
 
@@ -726,7 +726,7 @@ Stochastic Processes
 
 Learn
 
-Python
+Python, Julia
 
 **Phase 2 — ML Fundamentals**  `21 lessons`  _Classical ML — still the backbone of most production AI._  
 
@@ -752,7 +752,7 @@ Linear Regression from Scratch
 
 Build
 
-Python
+Python, Rust, Julia
 
 03
 
@@ -760,7 +760,7 @@ Logistic Regression & Classification
 
 Build
 
-Python
+Python, Rust, Julia
 
 04
 
@@ -768,7 +768,7 @@ Decision Trees & Random Forests
 
 Build
 
-Python
+Python, TypeScript
 
 05
 
@@ -776,7 +776,7 @@ Support Vector Machines
 
 Build
 
-Python
+Python, Julia
 
 06
 
@@ -784,7 +784,7 @@ KNN & Distance Metrics
 
 Build
 
-Python
+Python, TypeScript
 
 07
 
@@ -792,7 +792,7 @@ Unsupervised Learning: K-Means, DBSCAN
 
 Build
 
-Python
+Python, TypeScript
 
 08
 
@@ -800,7 +800,7 @@ Feature Engineering & Selection
 
 Build
 
-Python
+Python, TypeScript
 
 09
 
@@ -808,7 +808,7 @@ Model Evaluation: Metrics, Cross-Validation
 
 Build
 
-Python
+Python, Julia
 
 10
 
@@ -888,7 +888,7 @@ ML System Design — From Problem to Deployed Model
 
 Build
 
-Python
+Python, TypeScript
 
 20
 
@@ -896,7 +896,7 @@ Monitoring Models in Production — Data Drift and Concept Drift
 
 Build
 
-Python
+Python, TypeScript
 
 21
 
@@ -904,7 +904,7 @@ Feature Stores and Training-Serving Skew
 
 Build
 
-Python
+Python, TypeScript
 
 **Phase 3 — Deep Learning Core**  `13 lessons`  _Neural networks from first principles. No frameworks until you build one._  
 
@@ -922,7 +922,7 @@ The Perceptron: Where It All Started
 
 Build
 
-Python
+Python, TypeScript, Rust, Julia
 
 02
 
@@ -930,7 +930,7 @@ Multi-Layer Networks & Forward Pass
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 03
 
@@ -938,7 +938,7 @@ Backpropagation from Scratch
 
 Build
 
-Python
+Python, TypeScript, Rust, Julia
 
 04
 
@@ -946,7 +946,7 @@ Activation Functions: ReLU, Sigmoid, GELU & Why
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 05
 
@@ -954,7 +954,7 @@ Loss Functions: MSE, Cross-Entropy, Contrastive
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 06
 
@@ -962,7 +962,7 @@ Optimizers: SGD, Momentum, Adam, AdamW
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 07
 
@@ -970,7 +970,7 @@ Regularization: Dropout, Weight Decay, BatchNorm
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 08
 
@@ -978,7 +978,7 @@ Weight Initialization & Training Stability
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 09
 
@@ -986,7 +986,7 @@ Learning Rate Schedules & Warmup
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 10
 
@@ -994,7 +994,7 @@ Build Your Own Mini Framework
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 11
 
@@ -1036,7 +1036,7 @@ Image Fundamentals: Pixels, Channels, Color Spaces
 
 Learn
 
-Python
+Python, Julia
 
 02
 
@@ -1044,7 +1044,7 @@ Convolutions from Scratch
 
 Build
 
-Python
+Python, Julia
 
 03
 
@@ -1148,7 +1148,7 @@ Real-Time Vision: Edge Deployment
 
 Build
 
-Python
+Python, Rust
 
 16
 
@@ -1244,7 +1244,7 @@ Multi-Object Tracking & Video Memory
 
 Build
 
-Python
+Python, Rust
 
 28
 
@@ -1270,7 +1270,7 @@ Text Processing: Tokenization, Stemming, Lemmatization
 
 Build
 
-Python
+Python, TypeScript
 
 02
 
@@ -1278,7 +1278,7 @@ Bag of Words, TF-IDF & Text Representation
 
 Build
 
-Python
+Python, TypeScript
 
 03
 
@@ -1286,7 +1286,7 @@ Word Embeddings: Word2Vec from Scratch
 
 Build
 
-Python
+Python, Julia
 
 04
 
@@ -1294,7 +1294,7 @@ GloVe, FastText & Subword Embeddings
 
 Build
 
-Python
+Python, TypeScript
 
 05
 
@@ -1302,7 +1302,7 @@ Sentiment Analysis
 
 Build
 
-Python
+Python, TypeScript
 
 06
 
@@ -1310,7 +1310,7 @@ Named Entity Recognition (NER)
 
 Build
 
-Python
+Python, TypeScript
 
 07
 
@@ -1318,7 +1318,7 @@ POS Tagging & Syntactic Parsing
 
 Build
 
-Python
+Python, TypeScript
 
 08
 
@@ -1326,7 +1326,7 @@ Text Classification — CNNs & RNNs for Text
 
 Build
 
-Python
+Python, TypeScript
 
 09
 
@@ -1334,7 +1334,7 @@ Sequence-to-Sequence Models
 
 Build
 
-Python
+Python, TypeScript
 
 10
 
@@ -1342,7 +1342,7 @@ Attention Mechanism — The Breakthrough
 
 Build
 
-Python
+Python, TypeScript
 
 11
 
@@ -1350,7 +1350,7 @@ Machine Translation
 
 Build
 
-Python
+Python, TypeScript
 
 12
 
@@ -1358,7 +1358,7 @@ Text Summarization
 
 Build
 
-Python
+Python, TypeScript
 
 13
 
@@ -1366,7 +1366,7 @@ Question Answering Systems
 
 Build
 
-Python
+Python, TypeScript
 
 14
 
@@ -1374,7 +1374,7 @@ Information Retrieval & Search
 
 Build
 
-Python
+Python, TypeScript, Rust
 
 15
 
@@ -1382,7 +1382,7 @@ Topic Modeling: LDA, BERTopic
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 16
 
@@ -1390,7 +1390,7 @@ Text Generation
 
 Build
 
-Python
+Python, TypeScript
 
 17
 
@@ -1398,7 +1398,7 @@ Chatbots: Rule-Based to Neural
 
 Build
 
-Python
+Python, TypeScript
 
 18
 
@@ -1406,7 +1406,7 @@ Multilingual NLP
 
 Build
 
-Python
+Python, TypeScript
 
 19
 
@@ -1414,7 +1414,7 @@ Subword Tokenization: BPE, WordPiece, Unigram, SentencePiece
 
 Learn
 
-Python
+Python, TypeScript, Rust
 
 20
 
@@ -1422,7 +1422,7 @@ Structured Outputs & Constrained Decoding
 
 Build
 
-Python
+Python, TypeScript, Rust
 
 21
 
@@ -1430,7 +1430,7 @@ NLI & Textual Entailment
 
 Learn
 
-Python
+Python, TypeScript
 
 22
 
@@ -1438,7 +1438,7 @@ Embedding Models Deep Dive
 
 Learn
 
-Python
+Python, TypeScript
 
 23
 
@@ -1446,7 +1446,7 @@ Chunking Strategies for RAG
 
 Build
 
-Python
+Python, TypeScript
 
 24
 
@@ -1454,7 +1454,7 @@ Coreference Resolution
 
 Learn
 
-Python
+Python, TypeScript
 
 25
 
@@ -1462,7 +1462,7 @@ Entity Linking & Disambiguation
 
 Build
 
-Python
+Python, TypeScript
 
 26
 
@@ -1470,7 +1470,7 @@ Relation Extraction & Knowledge Graph Construction
 
 Build
 
-Python
+Python, TypeScript
 
 27
 
@@ -1478,7 +1478,7 @@ LLM Evaluation: RAGAS, DeepEval, G-Eval
 
 Build
 
-Python
+Python, TypeScript
 
 28
 
@@ -1486,7 +1486,7 @@ Long-Context Evaluation: NIAH, RULER, LongBench, MRCR
 
 Learn
 
-Python
+Python, TypeScript
 
 29
 
@@ -1494,7 +1494,7 @@ Dialogue State Tracking
 
 Build
 
-Python
+Python, TypeScript
 
 **Phase 6 — Speech & Audio**  `17 lessons`  _Hear, understand, speak._  
 
@@ -1512,7 +1512,7 @@ Audio Fundamentals: Waveforms, Sampling, FFT
 
 Learn
 
-Python
+Python, TypeScript, Julia
 
 02
 
@@ -1520,7 +1520,7 @@ Spectrograms, Mel Scale & Audio Features
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 03
 
@@ -1528,7 +1528,7 @@ Audio Classification
 
 Build
 
-Python
+Python, TypeScript
 
 04
 
@@ -1536,7 +1536,7 @@ Speech Recognition (ASR)
 
 Build
 
-Python
+Python, TypeScript
 
 05
 
@@ -1544,7 +1544,7 @@ Whisper: Architecture & Fine-Tuning
 
 Build
 
-Python
+Python, TypeScript
 
 06
 
@@ -1552,7 +1552,7 @@ Speaker Recognition & Verification
 
 Build
 
-Python
+Python, TypeScript
 
 07
 
@@ -1560,7 +1560,7 @@ Text-to-Speech (TTS)
 
 Build
 
-Python
+Python, TypeScript
 
 08
 
@@ -1568,7 +1568,7 @@ Voice Cloning & Voice Conversion
 
 Build
 
-Python
+Python, TypeScript
 
 09
 
@@ -1576,7 +1576,7 @@ Music Generation
 
 Build
 
-Python
+Python, TypeScript
 
 10
 
@@ -1584,7 +1584,7 @@ Audio-Language Models
 
 Build
 
-Python
+Python, TypeScript
 
 11
 
@@ -1592,7 +1592,7 @@ Real-Time Audio Processing
 
 Build
 
-Python
+Python, Rust
 
 12
 
@@ -1600,7 +1600,7 @@ Build a Voice Assistant Pipeline
 
 Build
 
-Python
+Python, TypeScript
 
 13
 
@@ -1608,7 +1608,7 @@ Neural Audio Codecs — EnCodec, SNAC, Mimi, DAC
 
 Learn
 
-Python
+Python, TypeScript
 
 14
 
@@ -1616,7 +1616,7 @@ Voice Activity Detection & Turn-Taking
 
 Build
 
-Python
+Python, TypeScript, Rust
 
 15
 
@@ -1624,7 +1624,7 @@ Streaming Speech-to-Speech — Moshi, Hibiki
 
 Learn
 
-Python
+Python, TypeScript
 
 16
 
@@ -1632,7 +1632,7 @@ Voice Anti-Spoofing & Audio Watermarking
 
 Build
 
-Python
+Python, TypeScript
 
 17
 
@@ -1640,7 +1640,7 @@ Audio Evaluation — WER, MOS, MMAU, Leaderboards
 
 Learn
 
-Python
+Python, TypeScript
 
 **Phase 7 — Transformers Deep Dive**  `16 lessons`  _The architecture that changed everything._  
 
@@ -1658,7 +1658,7 @@ Why Transformers: The Problems with RNNs
 
 Learn
 
-Python
+Python, Julia
 
 02
 
@@ -1666,7 +1666,7 @@ Self-Attention from Scratch
 
 Build
 
-Python
+Python, Rust, Julia
 
 03
 
@@ -1674,7 +1674,7 @@ Multi-Head Attention
 
 Build
 
-Python
+Python, Rust
 
 04
 
@@ -1682,7 +1682,7 @@ Positional Encoding: Sinusoidal, RoPE, ALiBi
 
 Build
 
-Python
+Python, Rust, Julia
 
 05
 
@@ -1690,7 +1690,7 @@ The Full Transformer: Encoder + Decoder
 
 Build
 
-Python
+Python, Julia
 
 06
 
@@ -1698,7 +1698,7 @@ BERT — Masked Language Modeling
 
 Build
 
-Python
+Python, Rust
 
 07
 
@@ -1706,7 +1706,7 @@ GPT — Causal Language Modeling
 
 Build
 
-Python
+Python, Rust
 
 08
 
@@ -1714,7 +1714,7 @@ T5, BART — Encoder-Decoder Models
 
 Learn
 
-Python
+Python, Rust
 
 09
 
@@ -1722,7 +1722,7 @@ Vision Transformers (ViT)
 
 Build
 
-Python
+Python, Rust
 
 10
 
@@ -1730,7 +1730,7 @@ Audio Transformers — Whisper Architecture
 
 Learn
 
-Python
+Python, Rust
 
 11
 
@@ -1738,7 +1738,7 @@ Mixture of Experts (MoE)
 
 Build
 
-Python
+Python, Rust
 
 12
 
@@ -1746,7 +1746,7 @@ KV Cache, Flash Attention & Inference Optimization
 
 Build
 
-Python
+Python, Rust
 
 13
 
@@ -1754,7 +1754,7 @@ Scaling Laws
 
 Learn
 
-Python
+Python, Rust
 
 14
 
@@ -1770,7 +1770,7 @@ Attention Variants — Sliding Window, Sparse, Differential
 
 Build
 
-Python
+Python, Rust
 
 16
 
@@ -1778,7 +1778,7 @@ Speculative Decoding — Draft, Verify, Repeat
 
 Build
 
-Python
+Python, Rust
 
 **Phase 8 — Generative AI**  `15 lessons`  _Create images, video, audio, 3D, and more._  
 
@@ -1796,7 +1796,7 @@ Generative Models: Taxonomy & History
 
 Learn
 
-Python
+Python, TypeScript
 
 02
 
@@ -1804,7 +1804,7 @@ Autoencoders & VAE
 
 Build
 
-Python
+Python, TypeScript
 
 03
 
@@ -1812,7 +1812,7 @@ GANs: Generator vs Discriminator
 
 Build
 
-Python
+Python, TypeScript
 
 04
 
@@ -1820,7 +1820,7 @@ Conditional GANs & Pix2Pix
 
 Build
 
-Python
+Python, TypeScript
 
 05
 
@@ -1828,7 +1828,7 @@ StyleGAN
 
 Build
 
-Python
+Python, TypeScript
 
 06
 
@@ -1836,7 +1836,7 @@ Diffusion Models — DDPM from Scratch
 
 Build
 
-Python
+Python, TypeScript
 
 07
 
@@ -1844,7 +1844,7 @@ Latent Diffusion & Stable Diffusion
 
 Build
 
-Python
+Python, TypeScript
 
 08
 
@@ -1852,7 +1852,7 @@ ControlNet, LoRA & Conditioning
 
 Build
 
-Python
+Python, TypeScript
 
 09
 
@@ -1860,7 +1860,7 @@ Inpainting, Outpainting & Editing
 
 Build
 
-Python
+Python, TypeScript
 
 10
 
@@ -1868,7 +1868,7 @@ Video Generation
 
 Build
 
-Python
+Python, TypeScript
 
 11
 
@@ -1876,7 +1876,7 @@ Audio Generation
 
 Build
 
-Python
+Python, TypeScript
 
 12
 
@@ -1884,7 +1884,7 @@ Python
 
 Build
 
-Python
+Python, TypeScript
 
 13
 
@@ -1892,7 +1892,7 @@ Flow Matching & Rectified Flows
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 14
 
@@ -1900,7 +1900,7 @@ Evaluation: FID, CLIP Score
 
 Build
 
-Python
+Python, TypeScript
 
 19
 
@@ -1908,7 +1908,7 @@ Visual Autoregressive Modeling (VAR): Next-Scale Prediction
 
 Build
 
-Python
+Python, Julia
 
 **Phase 9 — Reinforcement Learning**  `12 lessons`  _The foundation of RLHF and game-playing AI._  
 
@@ -1926,7 +1926,7 @@ MDPs, States, Actions & Rewards
 
 Learn
 
-Python
+Python, TypeScript
 
 02
 
@@ -1934,7 +1934,7 @@ Dynamic Programming
 
 Build
 
-Python
+Python, TypeScript
 
 03
 
@@ -1942,7 +1942,7 @@ Monte Carlo Methods
 
 Build
 
-Python
+Python, TypeScript
 
 04
 
@@ -1950,7 +1950,7 @@ Q-Learning, SARSA
 
 Build
 
-Python
+Python, TypeScript
 
 05
 
@@ -1958,7 +1958,7 @@ Deep Q-Networks (DQN)
 
 Build
 
-Python
+Python, TypeScript
 
 06
 
@@ -1966,7 +1966,7 @@ Policy Gradients — REINFORCE
 
 Build
 
-Python
+Python, TypeScript
 
 07
 
@@ -1974,7 +1974,7 @@ Actor-Critic — A2C, A3C
 
 Build
 
-Python
+Python, TypeScript
 
 08
 
@@ -1982,7 +1982,7 @@ PPO
 
 Build
 
-Python
+Python, TypeScript
 
 09
 
@@ -1990,7 +1990,7 @@ Reward Modeling & RLHF
 
 Build
 
-Python
+Python, TypeScript
 
 10
 
@@ -1998,7 +1998,7 @@ Multi-Agent RL
 
 Build
 
-Python
+Python, TypeScript
 
 11
 
@@ -2006,7 +2006,7 @@ Sim-to-Real Transfer
 
 Build
 
-Python
+Python, TypeScript
 
 12
 
@@ -2014,7 +2014,7 @@ RL for Games
 
 Build
 
-Python
+Python, TypeScript
 
 **Phase 10 — LLMs from Scratch**  `24 lessons`  _Build, train, and understand large language models._  
 
@@ -2040,7 +2040,7 @@ Building a Tokenizer from Scratch
 
 Build
 
-Python
+Python, TypeScript
 
 03
 
@@ -2048,7 +2048,7 @@ Data Pipelines for Pre-Training
 
 Build
 
-Python
+Python, Rust
 
 04
 
@@ -2056,7 +2056,7 @@ Pre-Training a Mini GPT (124M)
 
 Build
 
-Python
+Python, Rust
 
 05
 
@@ -2112,7 +2112,7 @@ Quantization: INT8, GPTQ, AWQ, GGUF
 
 Build
 
-Python
+Python, Rust
 
 12
 
@@ -2120,7 +2120,7 @@ Inference Optimization
 
 Build
 
-Python
+Python, Rust
 
 13
 
@@ -2128,7 +2128,7 @@ Building a Complete LLM Pipeline
 
 Build
 
-Python
+Python, Rust
 
 14
 
@@ -2136,7 +2136,7 @@ Open Models: Architecture Walkthroughs
 
 Learn
 
-Python
+Python, Rust
 
 15
 
@@ -2144,7 +2144,7 @@ Speculative Decoding and EAGLE-3
 
 Build
 
-Python
+Python, Rust
 
 16
 
@@ -2152,7 +2152,7 @@ Differential Attention (V2)
 
 Build
 
-Python
+Python, Rust
 
 17
 
@@ -2160,7 +2160,7 @@ Native Sparse Attention (DeepSeek NSA)
 
 Build
 
-Python
+Python, Rust
 
 18
 
@@ -2168,7 +2168,7 @@ Multi-Token Prediction (MTP)
 
 Build
 
-Python
+Python, Rust
 
 19
 
@@ -2176,7 +2176,7 @@ DualPipe Parallelism
 
 Learn
 
-Python
+Python, Rust
 
 20
 
@@ -2184,7 +2184,7 @@ DeepSeek-V3 Architecture Walkthrough
 
 Learn
 
-Python
+Python, Rust
 
 21
 
@@ -2192,7 +2192,7 @@ Jamba — Hybrid SSM-Transformer
 
 Learn
 
-Python
+Python, Rust
 
 22
 
@@ -2200,7 +2200,7 @@ Async and Hogwild! Inference
 
 Build
 
-Python
+Python, Rust
 
 25
 
@@ -2234,7 +2234,7 @@ Prompt Engineering: Techniques & Patterns
 
 Build
 
-Python
+Python, TypeScript
 
 02
 
@@ -2250,7 +2250,7 @@ Structured Outputs
 
 Build
 
-Python
+Python, TypeScript
 
 04
 
@@ -2258,7 +2258,7 @@ Embeddings & Vector Representations
 
 Build
 
-Python
+Python, TypeScript
 
 05
 
@@ -2266,7 +2266,7 @@ Context Engineering
 
 Build
 
-Python
+Python, TypeScript
 
 06
 
@@ -2274,7 +2274,7 @@ RAG: Retrieval-Augmented Generation
 
 Build
 
-Python
+Python, TypeScript
 
 07
 
@@ -2282,7 +2282,7 @@ Advanced RAG: Chunking, Reranking
 
 Build
 
-Python
+Python, TypeScript
 
 08
 
@@ -2298,7 +2298,7 @@ Function Calling & Tool Use
 
 Build
 
-Python
+Python, TypeScript
 
 10
 
@@ -2306,7 +2306,7 @@ Evaluation & Testing
 
 Build
 
-Python
+Python, TypeScript
 
 11
 
@@ -2314,7 +2314,7 @@ Caching, Rate Limiting & Cost
 
 Build
 
-Python
+Python, TypeScript
 
 12
 
@@ -2322,7 +2322,7 @@ Guardrails & Safety
 
 Build
 
-Python
+Python, TypeScript
 
 13
 
@@ -2330,7 +2330,7 @@ Building a Production LLM App
 
 Build
 
-Python
+Python, TypeScript
 
 14
 
@@ -2338,7 +2338,7 @@ Model Context Protocol (MCP)
 
 Build
 
-Python
+Python, TypeScript, Go
 
 15
 
@@ -2346,7 +2346,7 @@ Prompt Caching & Context Caching
 
 Build
 
-Python
+Python, TypeScript
 
 16
 
@@ -2362,7 +2362,7 @@ Agent Framework Tradeoffs
 
 Learn
 
-Python
+Python, TypeScript
 
 **Phase 12 — Multimodal AI**  `25 lessons`  _See, hear, read, and reason across modalities — from ViT patches to computer-use agents._  
 
@@ -2380,7 +2380,7 @@ Vision Transformers and the Patch-Token Primitive
 
 Learn
 
-Python
+Python, TypeScript
 
 02
 
@@ -2388,7 +2388,7 @@ CLIP and Contrastive Vision-Language Pretraining
 
 Build
 
-Python
+Python, TypeScript
 
 03
 
@@ -2396,7 +2396,7 @@ BLIP-2 Q-Former as Modality Bridge
 
 Build
 
-Python
+Python, TypeScript
 
 04
 
@@ -2404,7 +2404,7 @@ Flamingo and Gated Cross-Attention
 
 Learn
 
-Python
+Python, TypeScript
 
 05
 
@@ -2412,7 +2412,7 @@ LLaVA and Visual Instruction Tuning
 
 Build
 
-Python
+Python, TypeScript
 
 06
 
@@ -2420,7 +2420,7 @@ Any-Resolution Vision — Patch-n'-Pack and NaFlex
 
 Build
 
-Python
+Python, TypeScript
 
 07
 
@@ -2428,7 +2428,7 @@ Open-Weight VLM Recipes: What Actually Matters
 
 Learn
 
-Python
+Python, TypeScript
 
 08
 
@@ -2436,7 +2436,7 @@ LLaVA-OneVision: Single, Multi, Video
 
 Build
 
-Python
+Python, TypeScript
 
 09
 
@@ -2444,7 +2444,7 @@ Qwen-VL Family and Dynamic-FPS Video
 
 Learn
 
-Python
+Python, TypeScript
 
 10
 
@@ -2452,7 +2452,7 @@ InternVL3 Native Multimodal Pretraining
 
 Learn
 
-Python
+Python, TypeScript
 
 11
 
@@ -2460,7 +2460,7 @@ Chameleon Early-Fusion Token-Only
 
 Build
 
-Python
+Python, TypeScript
 
 12
 
@@ -2468,7 +2468,7 @@ Emu3 Next-Token Prediction for Generation
 
 Learn
 
-Python
+Python, TypeScript
 
 13
 
@@ -2476,7 +2476,7 @@ Transfusion Autoregressive + Diffusion
 
 Build
 
-Python
+Python, TypeScript
 
 14
 
@@ -2484,7 +2484,7 @@ Show-o Discrete-Diffusion Unified
 
 Learn
 
-Python
+Python, TypeScript
 
 15
 
@@ -2492,7 +2492,7 @@ Janus-Pro Decoupled Encoders
 
 Build
 
-Python
+Python, TypeScript
 
 16
 
@@ -2500,7 +2500,7 @@ MIO Any-to-Any Streaming
 
 Learn
 
-Python
+Python, TypeScript
 
 17
 
@@ -2508,7 +2508,7 @@ Video-Language Temporal Grounding
 
 Build
 
-Python
+Python, TypeScript
 
 18
 
@@ -2516,7 +2516,7 @@ Long-Video at Million-Token Context
 
 Build
 
-Python
+Python, TypeScript
 
 19
 
@@ -2524,7 +2524,7 @@ Audio-Language Models: Whisper to AF3
 
 Build
 
-Python
+Python, TypeScript
 
 20
 
@@ -2532,7 +2532,7 @@ Omni Models: Thinker-Talker Streaming
 
 Build
 
-Python
+Python, TypeScript
 
 21
 
@@ -2540,7 +2540,7 @@ Embodied VLAs: RT-2, OpenVLA, π0, GR00T
 
 Learn
 
-Python
+Python, TypeScript
 
 22
 
@@ -2548,7 +2548,7 @@ Document and Diagram Understanding
 
 Build
 
-Python
+Python, TypeScript
 
 23
 
@@ -2556,7 +2556,7 @@ ColPali Vision-Native Document RAG
 
 Build
 
-Python
+Python, TypeScript
 
 24
 
@@ -2564,7 +2564,7 @@ Multimodal RAG and Cross-Modal Retrieval
 
 Build
 
-Python
+Python, TypeScript
 
 25
 
@@ -2572,7 +2572,7 @@ Multimodal Agents and Computer-Use (Capstone)
 
 Build
 
-Python
+Python, TypeScript
 
 **Phase 13 — Tools & Protocols**  `45 lessons`  _The interfaces between AI and the real world._  
 
@@ -2590,7 +2590,7 @@ The Tool Interface
 
 Learn
 
-Python
+Python, TypeScript
 
 02
 
@@ -2598,7 +2598,7 @@ Function Calling Deep Dive
 
 Build
 
-Python
+Python, TypeScript
 
 03
 
@@ -2606,7 +2606,7 @@ Parallel and Streaming Tool Calls
 
 Build
 
-Python
+Python, TypeScript, Go
 
 04
 
@@ -2614,7 +2614,7 @@ Structured Output
 
 Build
 
-Python
+Python, TypeScript
 
 05
 
@@ -2622,7 +2622,7 @@ Tool Schema Design
 
 Learn
 
-Python
+Python, TypeScript
 
 06
 
@@ -2630,7 +2630,7 @@ MCP Fundamentals: Stateless Requests and JSON-RPC
 
 Learn
 
-Python
+Python, TypeScript
 
 07
 
@@ -2638,7 +2638,7 @@ Building an MCP Server: Stateless Python and TypeScript
 
 Build
 
-Python, TypeScript
+Python, TypeScript, Go
 
 08
 
@@ -2646,7 +2646,7 @@ Building an MCP Client: Discovery, Routing, and Dual-Era Fallback
 
 Build
 
-Python
+Python, TypeScript
 
 09
 
@@ -2654,7 +2654,7 @@ MCP Transports: stdio and Stateless Streamable HTTP
 
 Learn
 
-Python
+Python, TypeScript, Go
 
 10
 
@@ -2662,7 +2662,7 @@ MCP Resources and Prompts: Addressable Context for Stateless Servers
 
 Build
 
-Python
+Python, TypeScript
 
 11
 
@@ -2670,7 +2670,7 @@ MCP Model Input: Sampling Migration and Stateless MRTR
 
 Build
 
-Python
+Python, TypeScript
 
 12
 
@@ -2678,7 +2678,7 @@ Explicit Scope and Stateless Elicitation
 
 Build
 
-Python
+Python, TypeScript
 
 13
 
@@ -2686,7 +2686,7 @@ MCP Tasks Extension: Durable Work on a Stateless Core
 
 Build
 
-Python
+Python, TypeScript
 
 14
 
@@ -2694,7 +2694,7 @@ MCP Apps on the Stateless Protocol
 
 Build
 
-Python
+Python, TypeScript
 
 15
 
@@ -2702,7 +2702,7 @@ MCP Security: Poisoned Metadata, Routing, and MRTR State
 
 Learn
 
-Python
+Python, TypeScript
 
 16
 
@@ -2710,7 +2710,7 @@ MCP Authorization: CIMD, Issuer Binding, PKCE, and Step-Up
 
 Build
 
-Python
+Python, TypeScript, Go
 
 17
 
@@ -2718,7 +2718,7 @@ Stateless MCP Gateways and Registry Admission
 
 Learn
 
-Python
+Python, TypeScript, Go
 
 18
 
@@ -2726,7 +2726,7 @@ MCP Auth in Production: Issuer-Bound Enrollment and Tokens
 
 Build
 
-Python
+Python, TypeScript, Go
 
 19
 
@@ -2734,7 +2734,7 @@ A2A Protocol
 
 Build
 
-Python
+Python, TypeScript, Go
 
 20
 
@@ -2742,7 +2742,7 @@ OpenTelemetry GenAI
 
 Build
 
-Python
+Python, TypeScript
 
 21
 
@@ -2750,7 +2750,7 @@ LLM Routing Layer
 
 Learn
 
-Python
+Python, TypeScript, Go
 
 22
 
@@ -2758,7 +2758,7 @@ Agent Skills: Portable Contract and Runtime Boundary
 
 Build
 
-Python
+Python, TypeScript
 
 23
 
@@ -2766,7 +2766,7 @@ Capstone: Stateless Tool Ecosystem
 
 Build
 
-Python
+Python, TypeScript
 
 24
 
@@ -2774,7 +2774,7 @@ Skill Discovery and Progressive Disclosure
 
 Build
 
-Python
+Python, TypeScript
 
 25
 
@@ -2782,7 +2782,7 @@ Skill Invocation and Routing
 
 Build
 
-Python
+Python, TypeScript
 
 26
 
@@ -2790,7 +2790,7 @@ Skill Permissions, Sandboxes, and Trust
 
 Build
 
-Python
+Python, TypeScript
 
 27
 
@@ -2798,7 +2798,7 @@ Skill Evals, Packaging, and Portability
 
 Build
 
-Python
+Python, TypeScript
 
 28
 
@@ -2806,7 +2806,7 @@ MCP Tool Contracts and Content
 
 Build
 
-Python
+Python, TypeScript
 
 29
 
@@ -2814,7 +2814,7 @@ MCP Reliability, Cancellation, and Flow Control
 
 Build
 
-Python
+Python, TypeScript
 
 30
 
@@ -2822,7 +2822,7 @@ MCP Registry Supply Chain: Admission, Drift, and Rollback
 
 Build
 
-Python
+Python, TypeScript
 
 31
 
@@ -2830,7 +2830,7 @@ MCP Conformance Engineering: Versioning, Evidence, and Operations
 
 Build
 
-Python
+Python, TypeScript
 
 32
 
@@ -2838,7 +2838,7 @@ Program Anatomy: An ELF Reader From Scratch
 
 Build
 
-Python
+Python, TypeScript, Rust
 
 33
 
@@ -2846,7 +2846,7 @@ Disassembly and Control Flow: From Bytes to a Graph You Can Check
 
 Build
 
-Python
+Python, TypeScript, Rust
 
 34
 
@@ -2854,7 +2854,7 @@ Lifting to Pseudocode: IR, SSA, and Structuring From Scratch
 
 Build
 
-Python
+Python, TypeScript
 
 35
 
@@ -2862,7 +2862,7 @@ Evidence, Confidence, and Unknowns in Binary Analysis
 
 Build
 
-Python
+Python, TypeScript
 
 36
 
@@ -2870,7 +2870,7 @@ Rebuild and Prove Equal: Differential Tests, Byte Comparison, and the Evidence L
 
 Build
 
-Python
+Python, TypeScript
 
 37
 
@@ -2878,7 +2878,7 @@ The Reverse Engineering Landscape: History, Tool Families, and How a Decompiler 
 
 Build
 
-Python
+Python, TypeScript
 
 38
 
@@ -2886,7 +2886,7 @@ Calling Conventions and Stack Frames: System V, Windows x64, and AArch64
 
 Build
 
-Python
+Python, TypeScript
 
 39
 
@@ -2894,7 +2894,7 @@ Compiler Idioms: What Optimization Does to Your Code and How to Read It Back
 
 Build
 
-Python
+Python, TypeScript
 
 40
 
@@ -2902,7 +2902,7 @@ Linking, Loading, and Stripped Binaries: PLT, GOT, Imports, Fixups, and Function
 
 Build
 
-Python
+Python, TypeScript, Rust
 
 41
 
@@ -2910,7 +2910,7 @@ Recovering Data and Types: Structs, Arrays, C++ Objects, and DWARF
 
 Build
 
-Python
+Python, TypeScript
 
 42
 
@@ -2918,7 +2918,7 @@ Dynamic Analysis of Your Own Program: Debuggers, Traces, and Confirming Static C
 
 Build
 
-Python
+Python, TypeScript
 
 43
 
@@ -2926,7 +2926,7 @@ Beyond Native Code: Python, JVM, .NET, and WebAssembly Bytecode
 
 Build
 
-Python
+Python, TypeScript
 
 44
 
@@ -2934,7 +2934,7 @@ Binary Diffing and Symbolic Execution: Matching Functions and Solving for Inputs
 
 Build
 
-Python
+Python, TypeScript
 
 45
 
@@ -2942,7 +2942,7 @@ AI-Assisted Reverse Engineering: LLM Decompilers, Analysis Agents, and Ground Tr
 
 Build
 
-Python
+Python, TypeScript
 
 Lessons 06-18 and 28-31 form the focused Model Context Protocol (MCP) path. Its manifest order is 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 18, 17, 28, 29, 30, 31. Start it with the host-specific `learn-mcp` invocation above. Lesson 23 is its only optional capstone and also requires Lessons 19 and 20.
 
@@ -2964,7 +2964,7 @@ The Agent Loop
 
 Build
 
-Python
+Python, TypeScript
 
 02
 
@@ -2972,7 +2972,7 @@ ReWOO and Plan-and-Execute
 
 Build
 
-Python
+Python, TypeScript
 
 03
 
@@ -2980,7 +2980,7 @@ Reflexion and Verbal Reinforcement Learning
 
 Build
 
-Python
+Python, TypeScript
 
 04
 
@@ -2988,7 +2988,7 @@ Tree of Thoughts and LATS
 
 Build
 
-Python
+Python, TypeScript
 
 05
 
@@ -2996,7 +2996,7 @@ Self-Refine and CRITIC
 
 Build
 
-Python
+Python, TypeScript
 
 06
 
@@ -3004,7 +3004,7 @@ Tool Use and Function Calling
 
 Build
 
-Python
+Python, TypeScript
 
 07
 
@@ -3012,7 +3012,7 @@ Agent Memory — Virtual Context and Memory Paging
 
 Build
 
-Python
+Python, TypeScript
 
 08
 
@@ -3020,7 +3020,7 @@ Memory Blocks and Sleep-Time Compute
 
 Build
 
-Python
+Python, TypeScript
 
 09
 
@@ -3028,7 +3028,7 @@ Hybrid Memory — Vector + Graph + KV
 
 Build
 
-Python
+Python, TypeScript
 
 10
 
@@ -3036,7 +3036,7 @@ Skill Libraries and Lifelong Learning (Voyager)
 
 Build
 
-Python
+Python, TypeScript
 
 11
 
@@ -3044,7 +3044,7 @@ Planning with HTN and Evolutionary Search
 
 Build
 
-Python
+Python, TypeScript
 
 12
 
@@ -3052,7 +3052,7 @@ Anthropic's Workflow Patterns
 
 Build
 
-Python
+Python, TypeScript
 
 13
 
@@ -3060,7 +3060,7 @@ Stateful Graph Orchestration — Durable Execution and Checkpoints
 
 Build
 
-Python
+Python, TypeScript
 
 14
 
@@ -3068,7 +3068,7 @@ The Actor Model for Agents
 
 Build
 
-Python
+Python, TypeScript
 
 15
 
@@ -3084,7 +3084,7 @@ OpenAI Agents SDK — Handoffs, Guardrails, Tracing
 
 Build
 
-Python
+Python, TypeScript
 
 17
 
@@ -3092,7 +3092,7 @@ The Harness as a Library — Subagents and Session Store
 
 Build
 
-Python
+Python, TypeScript
 
 18
 
@@ -3100,7 +3100,7 @@ Production Agent Runtimes
 
 Learn
 
-Python
+Python, TypeScript
 
 19
 
@@ -3108,7 +3108,7 @@ Benchmarks — SWE-bench, GAIA, AgentBench
 
 Learn
 
-Python
+Python, TypeScript
 
 20
 
@@ -3116,7 +3116,7 @@ Benchmarks — WebArena and OSWorld
 
 Learn
 
-Python
+Python, TypeScript
 
 21
 
@@ -3124,7 +3124,7 @@ Computer Use — Claude, OpenAI CUA, Gemini
 
 Build
 
-Python
+Python, TypeScript
 
 22
 
@@ -3132,7 +3132,7 @@ Voice Agents — Pipecat and LiveKit
 
 Build
 
-Python
+Python, TypeScript
 
 23
 
@@ -3140,7 +3140,7 @@ OpenTelemetry GenAI Semantic Conventions
 
 Build
 
-Python
+Python, TypeScript, Go
 
 24
 
@@ -3148,7 +3148,7 @@ Agent Observability — Langfuse, Phoenix, Opik
 
 Learn
 
-Python
+Python, TypeScript
 
 25
 
@@ -3156,7 +3156,7 @@ Multi-Agent Debate and Collaboration
 
 Build
 
-Python
+Python, TypeScript
 
 26
 
@@ -3164,7 +3164,7 @@ Failure Modes — Why Agents Break
 
 Build
 
-Python
+Python, TypeScript
 
 27
 
@@ -3172,7 +3172,7 @@ Prompt Injection and the PVE Defense
 
 Build
 
-Python
+Python, TypeScript
 
 28
 
@@ -3180,7 +3180,7 @@ Orchestration Patterns — Supervisor, Swarm, Hierarchical
 
 Build
 
-Python
+Python, TypeScript
 
 29
 
@@ -3188,7 +3188,7 @@ Production Runtimes — Queue, Event, Cron
 
 Learn
 
-Python
+Python, TypeScript, Go
 
 30
 
@@ -3196,7 +3196,7 @@ Eval-Driven Agent Development
 
 Build
 
-Python
+Python, TypeScript
 
 31
 
@@ -3204,7 +3204,7 @@ Agent Workbench: Why Capable Models Still Fail
 
 Learn
 
-Python
+Python, TypeScript
 
 32
 
@@ -3212,7 +3212,7 @@ The Minimal Agent Workbench
 
 Build
 
-Python
+Python, TypeScript
 
 33
 
@@ -3220,7 +3220,7 @@ Agent Instructions as Executable Constraints
 
 Build
 
-Python
+Python, TypeScript
 
 34
 
@@ -3228,7 +3228,7 @@ Repo Memory and Durable State
 
 Build
 
-Python
+Python, TypeScript
 
 35
 
@@ -3236,7 +3236,7 @@ Initialization Scripts for Agents
 
 Build
 
-Python
+Python, TypeScript
 
 36
 
@@ -3244,7 +3244,7 @@ Scope Contracts and Task Boundaries
 
 Build
 
-Python
+Python, TypeScript
 
 37
 
@@ -3252,7 +3252,7 @@ Runtime Feedback Loops
 
 Build
 
-Python
+Python, TypeScript
 
 38
 
@@ -3260,7 +3260,7 @@ Verification Gates
 
 Build
 
-Python
+Python, TypeScript
 
 39
 
@@ -3268,7 +3268,7 @@ Reviewer Agent: Separate Builder from Marker
 
 Build
 
-Python
+Python, TypeScript
 
 40
 
@@ -3276,7 +3276,7 @@ Multi-Session Handoff
 
 Build
 
-Python
+Python, TypeScript
 
 41
 
@@ -3284,7 +3284,7 @@ The Workbench on a Real Repo
 
 Build
 
-Python
+Python, TypeScript
 
 42
 
@@ -3292,7 +3292,7 @@ Capstone: Ship a Reusable Agent Workbench Pack
 
 Build
 
-Python
+Python, TypeScript
 
 43
 
@@ -3300,7 +3300,7 @@ Frame the Task Before the Agent Writes Code
 
 Build
 
-Python
+Python, TypeScript
 
 44
 
@@ -3308,7 +3308,7 @@ Build an Evidence-Backed Execution Plan
 
 Build
 
-Python
+Python, TypeScript
 
 45
 
@@ -3316,7 +3316,7 @@ Delegate Agent Work with Isolation and Merge Contracts
 
 Build
 
-Python
+Python, TypeScript
 
 46
 
@@ -3324,7 +3324,7 @@ Turn Every Agent Correction into a System Improvement
 
 Build
 
-Python
+Python, TypeScript
 
 47
 
@@ -3332,7 +3332,7 @@ Define the Outcome Before You Choose the Output
 
 Build
 
-Python
+Python, TypeScript
 
 48
 
@@ -3340,7 +3340,7 @@ Discover the Workflow People Actually Perform
 
 Build
 
-Python
+Python, TypeScript
 
 49
 
@@ -3348,7 +3348,7 @@ Map Assumptions and Resolve the Riskiest One First
 
 Build
 
-Python
+Python, TypeScript
 
 50
 
@@ -3356,7 +3356,7 @@ Choose the Smallest Slice That Can Change the Decision
 
 Build
 
-Python
+Python, TypeScript
 
 51
 
@@ -3364,7 +3364,7 @@ Write Specifications That Preserve Judgment
 
 Build
 
-Python
+Python, TypeScript
 
 52
 
@@ -3372,7 +3372,7 @@ Design Success Metrics Before the Result Exists
 
 Build
 
-Python
+Python, TypeScript
 
 53
 
@@ -3380,7 +3380,7 @@ Choose Prototype, Pilot, or Production Deliberately
 
 Build
 
-Python
+Python, TypeScript
 
 54
 
@@ -3388,7 +3388,7 @@ Build a Feedback Ratchet with Ownership and Retirement
 
 Build
 
-Python
+Python, TypeScript
 
 Each Phase 14 workbench lesson (31-42) ships a `mission.md` briefing the agent before it opens the full lesson docs.
 
@@ -3410,7 +3410,7 @@ From Chatbots to Long-Horizon Agents (METR)
 
 Learn
 
-Python
+Python, TypeScript
 
 02
 
@@ -3418,7 +3418,7 @@ STaR, V-STaR, Quiet-STaR: Self-Taught Reasoning
 
 Learn
 
-Python
+Python, TypeScript
 
 03
 
@@ -3426,7 +3426,7 @@ AlphaEvolve: Evolutionary Coding Agents
 
 Learn
 
-Python
+Python, TypeScript
 
 04
 
@@ -3434,7 +3434,7 @@ Darwin Gödel Machine: Self-Modifying Agents
 
 Learn
 
-Python
+Python, TypeScript
 
 05
 
@@ -3442,7 +3442,7 @@ AI Scientist v2: Workshop-Level Research
 
 Learn
 
-Python
+Python, TypeScript
 
 06
 
@@ -3450,7 +3450,7 @@ Automated Alignment Research (Anthropic AAR)
 
 Learn
 
-Python
+Python, TypeScript
 
 07
 
@@ -3458,7 +3458,7 @@ Recursive Self-Improvement: Capability vs Alignment
 
 Learn
 
-Python
+Python, TypeScript
 
 08
 
@@ -3466,7 +3466,7 @@ Bounded Self-Improvement Designs
 
 Learn
 
-Python
+Python, TypeScript
 
 09
 
@@ -3474,7 +3474,7 @@ Autonomous Coding Agent Landscape (SWE-bench, CodeAct)
 
 Learn
 
-Python
+Python, TypeScript
 
 10
 
@@ -3482,7 +3482,7 @@ Permission Modes for Autonomous Agents
 
 Learn
 
-Python
+Python, TypeScript
 
 11
 
@@ -3490,7 +3490,7 @@ Browser Agents and Indirect Prompt Injection
 
 Learn
 
-Python
+Python, TypeScript
 
 12
 
@@ -3498,7 +3498,7 @@ Durable Execution for Long-Running Agents
 
 Learn
 
-Python
+Python, TypeScript, Go
 
 13
 
@@ -3506,7 +3506,7 @@ Action Budgets, Iteration Caps, Cost Governors
 
 Learn
 
-Python
+Python, TypeScript
 
 14
 
@@ -3514,7 +3514,7 @@ Kill Switches, Circuit Breakers, Canary Tokens
 
 Learn
 
-Python
+Python, TypeScript
 
 15
 
@@ -3522,7 +3522,7 @@ HITL: Propose-Then-Commit
 
 Learn
 
-Python
+Python, TypeScript
 
 16
 
@@ -3530,7 +3530,7 @@ Checkpoints and Rollback
 
 Learn
 
-Python
+Python, TypeScript
 
 17
 
@@ -3538,7 +3538,7 @@ Constitutional AI and Rule Overrides
 
 Learn
 
-Python
+Python, TypeScript
 
 18
 
@@ -3546,7 +3546,7 @@ Llama Guard and Input/Output Classification
 
 Learn
 
-Python
+Python, TypeScript
 
 19
 
@@ -3554,7 +3554,7 @@ Anthropic Responsible Scaling Policy v3.0
 
 Learn
 
-Python
+Python, TypeScript
 
 20
 
@@ -3562,7 +3562,7 @@ OpenAI Preparedness Framework and DeepMind FSF
 
 Learn
 
-Python
+Python, TypeScript
 
 21
 
@@ -3570,7 +3570,7 @@ METR Time Horizons and External Evaluation
 
 Learn
 
-Python
+Python, TypeScript, Julia
 
 22
 
@@ -3578,7 +3578,7 @@ CAIS, CAISI, and Societal-Scale Risk
 
 Learn
 
-Python
+Python, TypeScript
 
 **Phase 16 — Multi-Agent & Swarms**  `25 lessons`  _Coordination, emergence, and collective intelligence._  
 
@@ -3604,7 +3604,7 @@ FIPA-ACL Heritage and Speech Acts
 
 Learn
 
-Python
+Python, TypeScript
 
 03
 
@@ -3620,7 +3620,7 @@ The Multi-Agent Primitive Model
 
 Learn
 
-Python
+Python, TypeScript
 
 05
 
@@ -3628,7 +3628,7 @@ Supervisor / Orchestrator-Worker Pattern
 
 Build
 
-Python
+Python, TypeScript
 
 06
 
@@ -3636,7 +3636,7 @@ Hierarchical Architecture and Decomposition Drift
 
 Learn
 
-Python
+Python, TypeScript
 
 07
 
@@ -3644,7 +3644,7 @@ Society of Mind and Multi-Agent Debate
 
 Build
 
-Python
+Python, TypeScript
 
 08
 
@@ -3652,7 +3652,7 @@ Role Specialization — Planner / Critic / Executor / Verifier
 
 Build
 
-Python
+Python, TypeScript
 
 09
 
@@ -3660,7 +3660,7 @@ Parallel Swarm and Networked Architectures
 
 Build
 
-Python
+Python, TypeScript, Go
 
 10
 
@@ -3668,7 +3668,7 @@ Group Chat and Speaker Selection
 
 Build
 
-Python
+Python, TypeScript
 
 11
 
@@ -3676,7 +3676,7 @@ Handoffs and Routines (Stateless Orchestration)
 
 Build
 
-Python
+Python, TypeScript
 
 12
 
@@ -3684,7 +3684,7 @@ A2A — The Agent-to-Agent Protocol
 
 Build
 
-Python
+Python, TypeScript, Go
 
 13
 
@@ -3692,7 +3692,7 @@ Shared Memory and Blackboard Patterns
 
 Build
 
-Python
+Python, TypeScript
 
 14
 
@@ -3700,7 +3700,7 @@ Consensus and Byzantine Fault Tolerance
 
 Build
 
-Python
+Python, TypeScript
 
 15
 
@@ -3708,7 +3708,7 @@ Voting, Self-Consistency, and Debate Topology
 
 Build
 
-Python
+Python, TypeScript
 
 16
 
@@ -3716,7 +3716,7 @@ Negotiation and Bargaining
 
 Build
 
-Python
+Python, TypeScript
 
 17
 
@@ -3724,7 +3724,7 @@ Generative Agents and Emergent Simulation
 
 Build
 
-Python
+Python, TypeScript
 
 18
 
@@ -3732,7 +3732,7 @@ Theory of Mind and Emergent Coordination
 
 Build
 
-Python
+Python, TypeScript
 
 19
 
@@ -3740,7 +3740,7 @@ Swarm Optimization (PSO, ACO)
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 20
 
@@ -3748,7 +3748,7 @@ MARL — MADDPG, QMIX, MAPPO
 
 Learn
 
-Python
+Python, TypeScript
 
 21
 
@@ -3756,7 +3756,7 @@ Agent Economies, Token Incentives, Reputation
 
 Learn
 
-Python
+Python, TypeScript
 
 22
 
@@ -3764,7 +3764,7 @@ Production Scaling — Queues, Checkpoints, Durability
 
 Build
 
-Python
+Python, TypeScript
 
 23
 
@@ -3772,7 +3772,7 @@ Failure Modes — MAST, Groupthink, Monoculture
 
 Learn
 
-Python
+Python, TypeScript
 
 24
 
@@ -3780,7 +3780,7 @@ Evaluation and Coordination Benchmarks
 
 Learn
 
-Python
+Python, TypeScript
 
 25
 
@@ -3788,7 +3788,7 @@ Case Studies and 2026 State of the Art
 
 Learn
 
-Python
+Python, TypeScript
 
 **Phase 17 — Infrastructure & Production**  `29 lessons`  _Ship AI to the real world._  
 
@@ -3806,7 +3806,7 @@ Managed LLM Platforms — Bedrock, Azure OpenAI, Vertex AI
 
 Learn
 
-Python
+Python, TypeScript
 
 02
 
@@ -3814,7 +3814,7 @@ Inference Platform Economics — Fireworks, Together, Baseten, Modal
 
 Learn
 
-Python
+Python, TypeScript
 
 03
 
@@ -3822,7 +3822,7 @@ GPU Autoscaling on Kubernetes — Karpenter, KAI Scheduler
 
 Learn
 
-Python
+Python, TypeScript
 
 04
 
@@ -3830,7 +3830,7 @@ Serving Engine Internals — PagedAttention, Continuous Batching, Chunked Prefil
 
 Learn
 
-Python
+Python, TypeScript, Rust
 
 05
 
@@ -3838,7 +3838,7 @@ EAGLE-3 Speculative Decoding in Production
 
 Learn
 
-Python
+Python, TypeScript
 
 06
 
@@ -3846,7 +3846,7 @@ Prefix-Cache Serving — RadixAttention and KV Reuse
 
 Learn
 
-Python
+Python, TypeScript, Rust
 
 07
 
@@ -3854,7 +3854,7 @@ Hardware-Specialized Inference Compilation — FP8 and NVFP4 on Blackwell
 
 Learn
 
-Python
+Python, TypeScript
 
 08
 
@@ -3862,7 +3862,7 @@ Inference Metrics — TTFT, TPOT, ITL, Goodput, P99
 
 Learn
 
-Python
+Python, TypeScript
 
 09
 
@@ -3870,7 +3870,7 @@ Production Quantization — AWQ, GPTQ, GGUF, FP8, NVFP4
 
 Learn
 
-Python
+Python, TypeScript
 
 10
 
@@ -3878,7 +3878,7 @@ Cold Start Mitigation for Serverless LLMs
 
 Learn
 
-Python
+Python, TypeScript
 
 11
 
@@ -3886,7 +3886,7 @@ Multi-Region LLM Serving and KV Cache Locality
 
 Learn
 
-Python
+Python, TypeScript
 
 12
 
@@ -3894,7 +3894,7 @@ Edge Inference — ANE, Hexagon, WebGPU, Jetson
 
 Learn
 
-Python
+Python, TypeScript
 
 13
 
@@ -3902,7 +3902,7 @@ LLM Observability Stack Selection
 
 Learn
 
-Python
+Python, TypeScript
 
 14
 
@@ -3910,7 +3910,7 @@ Prompt Caching and Semantic Caching Economics
 
 Learn
 
-Python
+Python, TypeScript
 
 15
 
@@ -3918,7 +3918,7 @@ Batch APIs — the 50% Discount as Industry Standard
 
 Learn
 
-Python
+Python, TypeScript
 
 16
 
@@ -3926,7 +3926,7 @@ Model Routing as a Cost-Reduction Primitive
 
 Learn
 
-Python
+Python, TypeScript
 
 17
 
@@ -3934,7 +3934,7 @@ Disaggregated Prefill/Decode — NVIDIA Dynamo and llm-d
 
 Learn
 
-Python
+Python, TypeScript
 
 18
 
@@ -3942,7 +3942,7 @@ Production Serving Stack — KV Offloading and Cache-Aware Routing
 
 Learn
 
-Python
+Python, TypeScript
 
 19
 
@@ -3950,7 +3950,7 @@ AI Gateways — LiteLLM, Portkey, Kong, Bifrost
 
 Learn
 
-Python
+Python, TypeScript
 
 20
 
@@ -3958,7 +3958,7 @@ Shadow, Canary, and Progressive Deployment
 
 Learn
 
-Python
+Python, TypeScript
 
 21
 
@@ -3966,7 +3966,7 @@ A/B Testing LLM Features — GrowthBook and Statsig
 
 Learn
 
-Python
+Python, TypeScript, Julia
 
 22
 
@@ -3974,7 +3974,7 @@ Load Testing LLM APIs — k6, LLMPerf, GenAI-Perf
 
 Build
 
-Python
+Python, TypeScript
 
 23
 
@@ -3982,7 +3982,7 @@ SRE for AI — Multi-Agent Incident Response
 
 Learn
 
-Python
+Python, TypeScript
 
 24
 
@@ -3990,7 +3990,7 @@ Chaos Engineering for LLM Production
 
 Learn
 
-Python
+Python, TypeScript
 
 25
 
@@ -3998,7 +3998,7 @@ Security — Secrets, PII Scrubbing, Audit Logs
 
 Learn
 
-Python
+Python, TypeScript
 
 26
 
@@ -4006,7 +4006,7 @@ Compliance — SOC 2, HIPAA, GDPR, EU AI Act, ISO 42001
 
 Learn
 
-Python
+Python, TypeScript
 
 27
 
@@ -4014,7 +4014,7 @@ FinOps for LLMs — Unit Economics and Multi-Tenant Attribution
 
 Learn
 
-Python
+Python, TypeScript
 
 28
 
@@ -4022,7 +4022,7 @@ Self-Hosted Serving Selection — Matching Engine to Hardware and Scale
 
 Learn
 
-Python
+Python, TypeScript
 
 29
 
@@ -4030,7 +4030,7 @@ Model Demo Interfaces — From a Function to a Shareable App
 
 Build
 
-Python
+Python, TypeScript
 
 **Phase 18 — Ethics, Safety & Alignment**  `30 lessons`  _Build AI that helps humanity. Not optional._  
 
@@ -4048,7 +4048,7 @@ Instruction-Following as Alignment Signal
 
 Learn
 
-Python
+Python, TypeScript
 
 02
 
@@ -4056,7 +4056,7 @@ Reward Hacking & Goodhart's Law
 
 Learn
 
-Python
+Python, TypeScript
 
 03
 
@@ -4064,7 +4064,7 @@ Direct Preference Optimization Family
 
 Learn
 
-Python
+Python, TypeScript
 
 04
 
@@ -4072,7 +4072,7 @@ Sycophancy as RLHF Amplification
 
 Learn
 
-Python
+Python, TypeScript
 
 05
 
@@ -4080,7 +4080,7 @@ Constitutional AI & RLAIF
 
 Learn
 
-Python
+Python, TypeScript
 
 06
 
@@ -4088,7 +4088,7 @@ Mesa-Optimization & Deceptive Alignment
 
 Learn
 
-Python
+Python, TypeScript
 
 07
 
@@ -4096,7 +4096,7 @@ Sleeper Agents — Persistent Deception
 
 Learn
 
-Python
+Python, TypeScript
 
 08
 
@@ -4104,7 +4104,7 @@ In-Context Scheming in Frontier Models
 
 Learn
 
-Python
+Python, TypeScript
 
 09
 
@@ -4112,7 +4112,7 @@ Alignment Faking
 
 Learn
 
-Python
+Python, TypeScript
 
 10
 
@@ -4120,7 +4120,7 @@ AI Control — Safety Despite Subversion
 
 Learn
 
-Python
+Python, TypeScript
 
 11
 
@@ -4128,7 +4128,7 @@ Scalable Oversight & Weak-to-Strong
 
 Learn
 
-Python
+Python, TypeScript
 
 12
 
@@ -4136,7 +4136,7 @@ Red-Teaming: PAIR & Automated Attacks
 
 Build
 
-Python
+Python, TypeScript
 
 13
 
@@ -4144,7 +4144,7 @@ Many-Shot Jailbreaking
 
 Learn
 
-Python
+Python, TypeScript
 
 14
 
@@ -4152,7 +4152,7 @@ ASCII Art & Visual Jailbreaks
 
 Build
 
-Python
+Python, TypeScript
 
 15
 
@@ -4160,7 +4160,7 @@ Indirect Prompt Injection
 
 Build
 
-Python
+Python, TypeScript
 
 16
 
@@ -4168,7 +4168,7 @@ Red-Team Tooling: Garak, Llama Guard, PyRIT
 
 Build
 
-Python
+Python, TypeScript
 
 17
 
@@ -4176,7 +4176,7 @@ WMDP & Dual-Use Capability Evaluation
 
 Learn
 
-Python
+Python, TypeScript
 
 18
 
@@ -4184,7 +4184,7 @@ Frontier Safety Frameworks — RSP, PF, FSF
 
 Learn
 
-Python
+Python, TypeScript
 
 19
 
@@ -4192,7 +4192,7 @@ Model Welfare Research
 
 Learn
 
-Python
+Python, TypeScript
 
 20
 
@@ -4200,7 +4200,7 @@ Bias & Representational Harm
 
 Build
 
-Python
+Python, TypeScript
 
 21
 
@@ -4208,7 +4208,7 @@ Fairness Criteria: Group, Individual, Counterfactual
 
 Learn
 
-Python
+Python, TypeScript
 
 22
 
@@ -4216,7 +4216,7 @@ Differential Privacy for LLMs
 
 Build
 
-Python
+Python, TypeScript, Julia
 
 23
 
@@ -4224,7 +4224,7 @@ Watermarking: SynthID, Stable Signature, C2PA
 
 Build
 
-Python
+Python, TypeScript
 
 24
 
@@ -4232,7 +4232,7 @@ Regulatory Frameworks: EU, US, UK, Korea
 
 Learn
 
-Python
+Python, TypeScript
 
 25
 
@@ -4240,7 +4240,7 @@ EchoLeak & CVEs for AI
 
 Learn
 
-Python
+Python, TypeScript
 
 26
 
@@ -4248,7 +4248,7 @@ Model, System & Dataset Cards
 
 Build
 
-Python
+Python, TypeScript
 
 27
 
@@ -4256,7 +4256,7 @@ Data Provenance & Training-Data Governance
 
 Learn
 
-Python
+Python, TypeScript
 
 28
 
@@ -4264,7 +4264,7 @@ Alignment Research Ecosystem: MATS, Redwood, Apollo, METR
 
 Learn
 
-Python
+Python, TypeScript
 
 29
 
@@ -4272,7 +4272,7 @@ Moderation Systems: OpenAI, Perspective, Llama Guard
 
 Build
 
-Python
+Python, TypeScript
 
 30
 
@@ -4280,7 +4280,7 @@ Dual-Use Risk: Cyber, Bio, Chem, Nuclear
 
 Learn
 
-Python
+Python, TypeScript
 
 **Phase 19 — Capstone Projects**  `85 lessons`  _17 end-to-end products + 9 deep-build tracks. 20-40 hours per project; 4-12 lessons per track._  
 
@@ -4298,7 +4298,7 @@ Terminal-Native Coding Agent
 
 P0 P5 P7 P10 P11 P13 P14 P15 P17 P18
 
-Python
+Python, TypeScript
 
 02
 
@@ -4306,7 +4306,7 @@ RAG over Codebase (Cross-Repo Semantic Search)
 
 P5 P7 P11 P13 P17
 
-Python
+Python, TypeScript
 
 03
 
@@ -4314,7 +4314,7 @@ Real-Time Voice Assistant (ASR → LLM → TTS)
 
 P6 P7 P11 P13 P14 P17
 
-Python
+Python, TypeScript
 
 04
 
@@ -4322,7 +4322,7 @@ Multimodal Document QA (Vision-First)
 
 P4 P5 P7 P11 P12 P17
 
-Python
+Python, TypeScript
 
 05
 
@@ -4330,7 +4330,7 @@ Autonomous Research Agent (AI-Scientist Class)
 
 P0 P2 P3 P7 P10 P14 P15 P16 P18
 
-Python
+Python, TypeScript
 
 06
 
@@ -4338,7 +4338,7 @@ DevOps Troubleshooting Agent for Kubernetes
 
 P11 P13 P14 P15 P17 P18
 
-Python
+Python, TypeScript
 
 07
 
@@ -4346,7 +4346,7 @@ End-to-End Fine-Tuning Pipeline
 
 P2 P3 P7 P10 P11 P17 P18
 
-Python
+Python, TypeScript
 
 08
 
@@ -4354,7 +4354,7 @@ Production RAG Chatbot (Regulated Vertical)
 
 P5 P7 P11 P12 P17 P18
 
-Python
+Python, TypeScript
 
 09
 
@@ -4362,7 +4362,7 @@ Code Migration Agent (Repo-Level Upgrade)
 
 P5 P7 P11 P13 P14 P15 P17
 
-Python
+Python, TypeScript
 
 10
 
@@ -4370,7 +4370,7 @@ Multi-Agent Software Engineering Team
 
 P11 P13 P14 P15 P16 P17
 
-Python
+Python, TypeScript
 
 11
 
@@ -4378,7 +4378,7 @@ LLM Observability & Eval Dashboard
 
 P11 P13 P17 P18
 
-Python
+Python, TypeScript, Go
 
 12
 
@@ -4386,7 +4386,7 @@ Video Understanding Pipeline (Scene → QA)
 
 P4 P6 P7 P11 P12 P17
 
-Python
+Python, TypeScript
 
 13
 
@@ -4394,7 +4394,7 @@ Stateless MCP Server with Registry and Governance
 
 P11 P13 P14 P17 P18
 
-Python
+Python, TypeScript, Go
 
 14
 
@@ -4402,7 +4402,7 @@ Speculative-Decoding Inference Server
 
 P3 P7 P10 P17
 
-Python
+Python, TypeScript
 
 15
 
@@ -4410,7 +4410,7 @@ Constitutional Safety Harness + Red-Team Range
 
 P10 P11 P13 P14 P18
 
-Python
+Python, TypeScript
 
 16
 
@@ -4418,7 +4418,7 @@ GitHub Issue-to-PR Autonomous Agent
 
 P11 P13 P14 P15 P17
 
-Python
+Python, TypeScript
 
 17
 
@@ -4426,7 +4426,7 @@ Personal AI Tutor (Adaptive, Multimodal)
 
 P5 P6 P11 P12 P14 P17 P18
 
-Python
+Python, TypeScript
 
 **Deep-build tracks** — multi-lesson series that build a complete subsystem from scratch.
 
@@ -4444,7 +4444,7 @@ Agent Harness Loop Contract
 
 A. Agent harness
 
-Python
+Python, TypeScript
 
 21
 
@@ -4452,7 +4452,7 @@ Tool Registry with Schema Validation
 
 A. Agent harness
 
-Python
+Python, TypeScript
 
 22
 
@@ -4460,7 +4460,7 @@ JSON-RPC 2.0 Over Newline-Delimited Stdio
 
 A. Agent harness
 
-Python
+Python, TypeScript
 
 23
 
@@ -4468,7 +4468,7 @@ Function Call Dispatcher
 
 A. Agent harness
 
-Python
+Python, TypeScript
 
 24
 
@@ -4476,7 +4476,7 @@ Plan-Execute Control Flow
 
 A. Agent harness
 
-Python
+Python, TypeScript
 
 25
 
@@ -4484,7 +4484,7 @@ Verification Gates and Observation Budget
 
 A. Agent harness
 
-Python
+Python, TypeScript
 
 26
 
@@ -4492,7 +4492,7 @@ Sandbox Runner with Denylist and Path Jail
 
 A. Agent harness
 
-Python
+Python, TypeScript
 
 27
 
@@ -4500,7 +4500,7 @@ Eval Harness with Fixture Tasks
 
 A. Agent harness
 
-Python
+Python, TypeScript
 
 28
 
@@ -4508,7 +4508,7 @@ Observability with OTel GenAI Spans and Prometheus Metrics
 
 A. Agent harness
 
-Python
+Python, TypeScript
 
 29
 
@@ -4516,7 +4516,7 @@ End-to-End Coding Agent on the Harness
 
 A. Agent harness
 
-Python
+Python, TypeScript
 
 30
 
@@ -4524,7 +4524,7 @@ BPE Tokenizer From Scratch
 
 B. NLP LLM
 
-Python
+Python, TypeScript, Rust
 
 31
 
@@ -4620,7 +4620,7 @@ Large Corpus Downloader
 
 C. Train end-to-end
 
-Python
+Python, TypeScript
 
 43
 
@@ -4676,7 +4676,7 @@ Language Model Evaluation Harness
 
 C. Train end-to-end
 
-Python
+Python, TypeScript
 
 50
 
@@ -4684,7 +4684,7 @@ Hypothesis Generator
 
 D. Auto research
 
-Python
+Python, TypeScript
 
 51
 
@@ -4692,7 +4692,7 @@ Literature Retrieval
 
 D. Auto research
 
-Python
+Python, TypeScript
 
 52
 
@@ -4700,7 +4700,7 @@ Experiment Runner
 
 D. Auto research
 
-Python
+Python, TypeScript
 
 53
 
@@ -4716,7 +4716,7 @@ Paper Writer
 
 D. Auto research
 
-Python
+Python, TypeScript
 
 55
 
@@ -4724,7 +4724,7 @@ Critic Loop
 
 D. Auto research
 
-Python
+Python, TypeScript
 
 56
 
@@ -4732,7 +4732,7 @@ Iteration Scheduler
 
 D. Auto research
 
-Python
+Python, TypeScript
 
 57
 
@@ -4740,7 +4740,7 @@ End-to-End Research Demo
 
 D. Auto research
 
-Python
+Python, TypeScript
 
 58
 
@@ -4796,7 +4796,7 @@ Chunking Strategies, Compared
 
 F. Advanced RAG
 
-Python
+Python, TypeScript
 
 65
 
@@ -4804,7 +4804,7 @@ Hybrid Retrieval with BM25 and Dense Embeddings
 
 F. Advanced RAG
 
-Python
+Python, TypeScript
 
 66
 
@@ -4820,7 +4820,7 @@ Query Rewriting: HyDE, Multi-Query, and Decomposition
 
 F. Advanced RAG
 
-Python
+Python, TypeScript
 
 68
 
@@ -4828,7 +4828,7 @@ RAG Evaluation: Precision, Recall, MRR, nDCG, Faithfulness, Answer Relevance
 
 F. Advanced RAG
 
-Python
+Python, TypeScript
 
 69
 
@@ -4844,7 +4844,7 @@ Task Spec Format
 
 G. Eval framework
 
-Python
+Python, TypeScript
 
 71
 
@@ -4852,7 +4852,7 @@ Classical Metrics
 
 G. Eval framework
 
-Python
+Python, TypeScript
 
 72
 
@@ -4860,7 +4860,7 @@ Code Exec Metric
 
 G. Eval framework
 
-Python
+Python, TypeScript
 
 73
 
@@ -4868,7 +4868,7 @@ Perplexity and Calibration
 
 G. Eval framework
 
-Python
+Python, TypeScript
 
 74
 
@@ -4876,7 +4876,7 @@ Leaderboard Aggregation
 
 G. Eval framework
 
-Python
+Python, TypeScript
 
 75
 
@@ -4884,7 +4884,7 @@ End-to-End Eval Runner
 
 G. Eval framework
 
-Python
+Python, TypeScript
 
 76
 
@@ -4948,7 +4948,7 @@ Prompt Injection Detector
 
 I. Safety harness
 
-Python
+Python, TypeScript
 
 84
 
@@ -4964,7 +4964,7 @@ Content Classifier Integration
 
 I. Safety harness
 
-Python
+Python, TypeScript
 
 86
 
@@ -4972,7 +4972,7 @@ Constitutional Rules Engine
 
 I. Safety harness
 
-Python, YAML
+Python
 
 87
 
@@ -4980,7 +4980,7 @@ End-to-End Safety Gate
 
 I. Safety harness
 
-Python
+Python, TypeScript
 
 Books and certifications
 ------------------------
@@ -5079,7 +5079,7 @@ Each lesson lives in its own folder, with the same structure across the entire c
 
 ```
 phases/<NN>-<phase-name>/<NN>-<lesson-name>/
-├── code/      runnable implementations (Python, TypeScript, Rust, Julia)
+├── code/      runnable implementations (Python, TypeScript, Rust, Julia, Go)
 ├── docs/
 │   └── en.md  lesson narrative
 └── outputs/   prompts, skills, agents, or MCP servers this lesson produces

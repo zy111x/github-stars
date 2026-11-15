@@ -1,6 +1,6 @@
 ---
 project: spytify
-stars: 2402
+stars: 2410
 description: null
 url: https://github.com/spytify/spytify
 ---
