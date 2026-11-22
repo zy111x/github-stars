@@ -1,6 +1,6 @@
 ---
 project: Fooocus
-stars: 53928
+stars: 53970
 description: Focus on prompting and generating
 url: https://github.com/lllyasviel/Fooocus
 ---

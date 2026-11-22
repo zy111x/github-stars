@@ -1,6 +1,6 @@
 ---
 project: shot-easy-website
-stars: 1169
+stars: 1168
 description: Take a screenshot online and compresses images in browser with Webassembly
 url: https://github.com/CH563/shot-easy-website
 ---
@@ -96,6 +96,8 @@ Environment variables
 ```
 // request secret key
 PUBLIC_SECRET_KEY=
+// server-side only, used by POST /api/screenshot; set it in the Vercel dashboard for production
+ADSCRAWL_API_KEY=
 ```
 
 🧞 Commands

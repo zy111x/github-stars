@@ -1,6 +1,6 @@
 ---
 project: AI-For-Beginners
-stars: 70791
+stars: 71137
 description: 12 Weeks, 24 Lessons, AI for All!
 url: https://github.com/microsoft/AI-For-Beginners
 ---

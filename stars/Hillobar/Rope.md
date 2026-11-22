@@ -1,6 +1,6 @@
 ---
 project: Rope
-stars: 5411
+stars: 5417
 description: GUI-focused roop
 url: https://github.com/Hillobar/Rope
 ---

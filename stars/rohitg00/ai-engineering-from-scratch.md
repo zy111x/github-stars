@@ -1,6 +1,6 @@
 ---
 project: ai-engineering-from-scratch
-stars: 78951
+stars: 79771
 description: Learn AI Engineering! Learn it. Build it. Ship it for others.
 url: https://github.com/rohitg00/ai-engineering-from-scratch
 ---
@@ -13,6 +13,10 @@ Free, open source, MIT. Learn on the website, with a coding agent, or by running
 
 > 542 lessons. 20 phases. Python, TypeScript, Rust, Julia, Go.
 
+Turn your coding agent into a tutor with one command:
+
+npx skills add rohitg00/ai-engineering-from-scratch
+
 Read in your language
 
 🇬🇧 English · 🇨🇳 简体中文 · 🇹🇼 繁體中文（台灣） · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇵🇹 Português · 🇧🇷 Português (Brasil) · 🇪🇸 Español · 🇩🇪 Deutsch · 🇫🇷 Français · 🇮🇹 Italiano · 🇳🇱 Nederlands · 🇵🇱 Polski · 🇨🇿 Čeština · 🇷🇴 Română · 🇭🇺 Magyar · 🇬🇷 Ελληνικά · 🇸🇪 Svenska · 🇩🇰 Dansk · 🇳🇴 Norsk · 🇫🇮 Suomi · 🇷🇺 Русский · 🇺🇦 Українська · 🇹🇷 Türkçe · 🇮🇱 עברית · 🇸🇦 العربية · 🇮🇷 فارسی · 🇮🇳 हिन्दी · 🇧🇩 বাংলা · 🇵🇰 اردو · 🇹🇭 ไทย · 🇻🇳 Tiếng Việt · 🇮🇩 Bahasa Indonesia · 🇵🇭 Tagalog
@@ -20,6 +24,18 @@ Read in your language
 ### Sponsors
 
 Your support keeps every lesson free and open source. See all supporters · Become a sponsor
+
+Why build it from scratch
+-------------------------
+
+A framework call hides the part that breaks. When a loss turns into NaN or an agent repeats the same tool call, the person who wrote the small version knows where to look. Most lessons have you write that small version first and run it, then show where production tools do the same work.
+
+Text version
+
+-   **01 · THE PROBLEM**: An LLM returns text. It cannot act.
+-   **02 · BUILD IT**: A ReAct loop in stdlib Python.
+-   **03 · USE IT**: Where agent SDKs run the same loop.
+-   **04 · SHIP IT**: skill-agent-loop.md, ready for your agent.
 
 Learning paths
 --------------
@@ -392,6 +408,8 @@ The shape of the curriculum
 ---------------------------
 
 Twenty phases stack on top of each other. Math is the floor. Agents and production are the roof. Skip ahead if you already know the lower layers, but don't skip and then wonder why something at the top is breaking.
+
+Phase dependency graph
 
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#fafaf5','primaryTextColor':'#1a1a1a','primaryBorderColor':'#3553ff','lineColor':'#3553ff','fontFamily':'JetBrains Mono','fontSize':'12px'}}}%%
 flowchart TB

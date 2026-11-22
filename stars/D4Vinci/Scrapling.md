@@ -1,6 +1,6 @@
 ---
 project: Scrapling
-stars: 102959
+stars: 104837
 description: 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
 url: https://github.com/D4Vinci/Scrapling
 ---
@@ -73,8 +73,6 @@ TikHub.io provides 900+ stable APIs across 16+ platforms including TikTok, X, Yo
 Also offers DISCOUNTED AI models - Claude, GPT, GEMINI & more up to 71% off.
 
 Read a full review of Scrapling on The Web Scraping Club (Nov 2025), the #1 newsletter dedicated to Web Scraping.
-
-Swiftproxy provides scalable residential proxies with 80M+ IPs across 195+ countries, delivering fast, reliable connections, automatic rotation, and strong anti-block performance. Free trial available.
 
 Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code SCRAPLING10: 10% off residential proxies.
 

@@ -1,6 +1,6 @@
 ---
 project: PhotoMaker
-stars: 10081
+stars: 10082
 description: PhotoMaker [CVPR 2024]
 url: https://github.com/TencentARC/PhotoMaker
 ---
