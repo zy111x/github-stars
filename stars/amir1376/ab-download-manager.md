@@ -1,6 +1,6 @@
 ---
 project: ab-download-manager
-stars: 19445
+stars: 19605
 description: A Download Manager that speeds up your downloads
 url: https://github.com/amir1376/ab-download-manager
 ---

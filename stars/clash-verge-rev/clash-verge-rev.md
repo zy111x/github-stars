@@ -1,6 +1,6 @@
 ---
 project: clash-verge-rev
-stars: 159794
+stars: 161317
 description: A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience
 url: https://github.com/clash-verge-rev/clash-verge-rev
 ---
@@ -121,7 +121,7 @@ pnpm i
 pnpm run prebuild
 pnpm dev
 
-`pnpm dev` preserves the Development Channel's installed service state: an existing service is used, while a previously uninstalled service remains uninstalled and the app starts in Sidecar mode. Use `pnpm dev:service` to explicitly install or update the isolated development service before launch, or `pnpm dev:sidecar` to force the unprivileged Sidecar workflow.
+`pnpm dev` runs the desktop app in debug mode against the single Service channel: an installed service is reused, and an uninstalled one keeps the app in Sidecar mode. Debug sessions keep their profiles and settings in the isolated `.dev` application data directory.
 
 Contributions
 -------------

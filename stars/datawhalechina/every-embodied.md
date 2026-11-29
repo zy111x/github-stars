@@ -1,6 +1,6 @@
 ---
 project: every-embodied
-stars: 4538
+stars: 4598
 description: 仅需Python基础，从0构建自己的具身智能机器人；从0逐步构建VLA/OpenVLA/SmolVLA/Pi0， 深入理解具身智能
 url: https://github.com/datawhalechina/every-embodied
 ---
@@ -528,6 +528,12 @@ VLN概念基础、ETPNav、NBS 主动感知路径规划
 关键内容
 
 状态
+
+**星海图 G0.5 仿真复现专题**
+
+专题首页、双手弹琴、叠衣服与桌面整理、万圣节收纳
+
+✅
 
 **Aura 交互机器人与具身 Agent**
 

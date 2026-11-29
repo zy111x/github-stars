@@ -1,6 +1,6 @@
 ---
 project: spytify
-stars: 2416
+stars: 2422
 description: Records an application's audio, splits it into tracks and tags them.
 url: https://github.com/spytify/spytify
 ---

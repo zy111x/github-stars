@@ -1,6 +1,6 @@
 ---
 project: my-tv
-stars: 31945
+stars: 31952
 description: 我的电视 电视直播软件，安装即可使用
 url: https://github.com/lizongying/my-tv
 ---

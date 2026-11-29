@@ -1,6 +1,6 @@
 ---
 project: markitdown
-stars: 197575
+stars: 198883
 description: Python tool for converting files and office documents to Markdown.
 url: https://github.com/microsoft/markitdown
 ---

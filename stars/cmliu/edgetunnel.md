@@ -1,6 +1,6 @@
 ---
 project: edgetunnel
-stars: 49825
+stars: 50130
 description: edgetunnel2 VLESS/Trojan/SS 多功能面板
 url: https://github.com/cmliu/edgetunnel
 ---
@@ -312,6 +312,7 @@ ClashBox
 -   1345695
 -   ToiCF/GrainTCP
 -   xream
+-   ToiCF/CF-Workers-TGProxy
 
 * * *
 
