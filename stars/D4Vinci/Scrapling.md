@@ -1,6 +1,6 @@
 ---
 project: Scrapling
-stars: 106861
+stars: 108181
 description: 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
 url: https://github.com/D4Vinci/Scrapling
 ---
@@ -64,15 +64,15 @@ Platinum Sponsors
 
 NodeMaven - The most efficient proxy provider for Web Scraping and Automation with the Highest Quality IP on the market. SCRAPLING2X - 2X traffic for Black Friday
 
-String: web search and fetch for AI agents. 98.6% success on 100 bot-protected sites, first of 17 APIs in our own benchmark.
-
-Scrapling handles Cloudflare Turnstile. For enterprise-grade protection, **Hyper Solutions** provides API endpoints that generate valid antibot tokens for **Akamai**, **DataDome**, **Kasada**, and **Incapsula**. Simple API calls, no browser automation required.
+TikHub.io provides 900+ stable APIs across 16+ platforms including TikTok, X, YouTube & Instagram, with 40M+ datasets.  
+Also offers DISCOUNTED AI models - Claude, GPT, GEMINI & more up to 71% off.
 
 **Evomi** : residential proxies from $0.49/GB. Scraping browser with fully spoofed Chromium, residential IPs, auto CAPTCHA solving, and anti-bot bypass.  
 **Scraper API for hassle-free results. MCP and N8N integrations are available.**
 
-TikHub.io provides 900+ stable APIs across 16+ platforms including TikTok, X, YouTube & Instagram, with 40M+ datasets.  
-Also offers DISCOUNTED AI models - Claude, GPT, GEMINI & more up to 71% off.
+String: web search and fetch for AI agents. 99.8% success on 100 bot-protected sites, first of 17 APIs in our own benchmark.
+
+Scrapling handles Cloudflare Turnstile. For enterprise-grade protection, **Hyper Solutions** provides API endpoints that generate valid antibot tokens for **Akamai**, **DataDome**, **Kasada**, and **Incapsula**. Simple API calls, no browser automation required.
 
 Read a full review of Scrapling on The Web Scraping Club (Nov 2025), the #1 newsletter dedicated to Web Scraping.
 
@@ -82,7 +82,7 @@ LundProxy: Stop paying per GB. Unlimited residential traffic, 100M+ IPs, 190+ co
 
 Resolvr: Scraping at scale means CAPTCHAs at scale. Resolvr solves reCAPTCHA and Cloudflare challenges on real devices through one API. Free beta access is available now.
 
-hCaptcha in your Scrapling runs? NoneCap returns valid hCaptcha tokens, Enterprise sitekeys included, through one API. 1,300 free credits on signup.
+GoProxies powers your projects with 80M+ residential IPs across 200+ locations, delivering fast, reliable connections, precise geo-targeting, and flexible plans for businesses of every size.
 
 $1/GB at DataImpulse. Ethical first-party proxies. 90M+ IPs, 195+ countries. Residential, datacenter, mobile. Pay-as-you-go = no subscription. Traffic never expires.
 
@@ -124,7 +124,7 @@ Key Features
 -   **Proxy Rotation**: Built-in `ProxyRotator` with cyclic or custom rotation strategies across all session types, plus per-request proxy overrides.
 -   **Domain & Ad Blocking**: Block requests to specific domains (and their subdomains) or enable built-in ad blocking (~3,500 known ad/tracker domains) in browser-based fetchers.
 -   **DNS Leak Prevention**: Optional DNS-over-HTTPS support to route DNS queries through Cloudflare's DoH, preventing DNS leaks when using proxies.
--   **Remote Browsers**: Instead of launching a browser locally, connect to one that's already running through CDP with `cdp_url`, whether it's on the same machine, another host, or a managed browser provider. You can also point any browser fetcher at your own Chromium build with `executable_path`.
+-   **Remote Browsers**: Instead of launching a browser locally, connect to one that's already running through CDP with `cdp_url`, whether it's on the same machine, another host, or a managed browser provider. You can also point any browser fetcher at your own Chromium build with the `SCRAPLING_EXECUTABLE_PATH` environment variable.
 -   **Background API Capture**: Enable `record_requests=True` on a browser session, then search its saved responses with `session.network.search(limit=None)`. Read API data and HTTP errors across page loads without sending requests again. History is bounded and saves text response bodies.
 -   **Async Support**: Complete async support across all fetchers and dedicated async session classes.
 
@@ -456,6 +456,24 @@ pip install scrapling
 Important
 
 This installation only includes the parser engine and its dependencies, without any fetchers or commandline dependencies. So importing anything from `scrapling.fetchers` or `scrapling.spiders`, like in the examples above, will raise `ModuleNotFoundError` with this installation alone. If you are going to use any of the fetchers or spiders, install the fetchers' dependencies first as shown below.
+
+### Set up Scrapling with your AI agent
+
+Paste this prompt into Claude Code, Codex, Hermes, Openclaw, or any agent with shell access:
+
+```
+Install scrapling[ai] from https://pypi.org/project/scrapling/ in this project's
+virtual environment. Run `scrapling install` for browser support.
+
+Download the official skill ZIP and extract it into this agent's skills directory.
+https://github.com/D4Vinci/Scrapling/raw/refs/heads/main/agent-skill/Scrapling-Skill.zip
+
+Register the full path to this environment's scrapling-mcp in this agent's MCP
+settings. Call Scrapling's list_sessions tool to verify the connection. Tell me
+the result or if I need to restart the app.
+```
+
+The agent handles the installation of Scrapling, its Agent Skill, and its MCP server.
 
 ### Optional Dependencies
 

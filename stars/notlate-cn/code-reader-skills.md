@@ -1,6 +1,6 @@
 ---
 project: code-reader-skills
-stars: 189
+stars: 190
 description: 🧠 Cognitive science-based Claude Skills for deep code understanding | 基于认知科学的源代码深度理解工具
 url: https://github.com/notlate-cn/code-reader-skills
 ---
@@ -53,9 +53,11 @@ code-reader-skills/
 
 #### 1\. 下载 Skill 文件
 
+```
 # 克隆仓库
 git clone https://github.com/notlate-cn/code-reader-skills.git
 cd code-reader-skills
+```
 
 #### 2\. 三种分析模式
 
@@ -101,6 +103,7 @@ cd code-reader-skills
 
 **方式一：复制到 Claude 目录（推荐）**
 
+```
 # 中文版
 mkdir -p ~/.claude/skills
 cp -r code-reader-zh ~/.claude/skills
@@ -108,31 +111,36 @@ cp -r code-reader-zh ~/.claude/skills
 # 英文版
 mkdir -p ~/.claude/skills
 cp -r code-reader-en ~/.claude/skills
+```
 
 **方式二：直接在对话中使用**
 
+```
 # 在分析代码前，直接粘贴 skill 内容
 cat code-reader-zh/SKILL.md | pbcopy  # macOS
 # 或者在对话中输入 @文件路径
+```
 
 **方式三：使用 API 的开发者**
 
 如果你通过 Claude API 调用，可以将 skill 内容作为 System Prompt：
 
+```
 import anthropic
 
-\# 读取 skill 内容（中文版）
-with open('code-reader-zh/SKILL.md', 'r', encoding\='utf-8') as f:
-    skill\_content \= f.read()
+# 读取 skill 内容（中文版）
+with open('code-reader-zh/SKILL.md', 'r', encoding='utf-8') as f:
+    skill_content = f.read()
 
-client \= anthropic.Anthropic()
-message \= client.messages.create(
-    model\="claude-sonnet-4-20250514",  \# 或使用最新可用模型
-    system\=skill\_content,  \# 将 skill 作为系统提示
-    messages\=\[
-        {"role": "user", "content": "深入分析这段代码：\\n\\n\[你的代码\]"}
-    \]
+client = anthropic.Anthropic()
+message = client.messages.create(
+    model="claude-sonnet-4-20250514",  # 或使用最新可用模型
+    system=skill_content,  # 将 skill 作为系统提示
+    messages=[
+        {"role": "user", "content": "深入分析这段代码：\n\n[你的代码]"}
+    ]
 )
+```
 
 #### 4\. 开始使用
 
@@ -208,26 +216,30 @@ message \= client.messages.create(
 
 **输入：**
 
-def authenticate\_user(username, password):
-    user \= db.find\_user(username)
+```
+def authenticate_user(username, password):
+    user = db.find_user(username)
     if not user:
         return None
-    if verify\_password(password, user.password\_hash):
-        return generate\_token(user.id)
+    if verify_password(password, user.password_hash):
+        return generate_token(user.id)
     return None
+```
 
 **输出（节选）：**
 
-\## 背景与动机分析
+```
+## 背景与动机分析
 
-\*\*WHY 需要这段代码？\*\*
-\- 系统需要验证用户身份，保护未授权访问
+**WHY 需要这段代码？**
+- 系统需要验证用户身份，保护未授权访问
 
-\*\*WHY 选择 JWT 方案？\*\*
-\- 无状态认证，服务器不需要存储 Session
+**WHY 选择 JWT 方案？**
+- 无状态认证，服务器不需要存储 Session
 
-\*\*WHY 不用 Session？\*\*
-\- Session 需要服务器存储，不利于水平扩展
+**WHY 不用 Session？**
+- Session 需要服务器存储，不利于水平扩展
+```
 
 ### 🔬 研究基础
 
@@ -400,9 +412,11 @@ code-reader-skills/
 
 #### 1\. Download Skill Files
 
+```
 # Clone repository
 git clone https://github.com/notlate-cn/code-reader-skills.git
 cd code-reader-skills
+```
 
 #### 2\. Three Analysis Modes
 
@@ -446,6 +460,7 @@ Deep mastery, large projects 🚀
 
 **Method 1: Copy to Claude directory (Recommended)**
 
+```
 # English version
 mkdir -p ~/.claude/skills
 cp -r code-reader-en ~/.claude/skills
@@ -453,31 +468,36 @@ cp -r code-reader-en ~/.claude/skills
 # Chinese version
 mkdir -p ~/.claude/skills
 cp -r code-reader-zh ~/.claude/skills
+```
 
 **Method 2: Use directly in conversation**
 
+```
 # Paste skill content before analyzing code
 cat code-reader-en/SKILL.md | pbcopy  # macOS
 # Or use @file-path in conversation
+```
 
 **Method 3: For API Users**
 
 If you're using Claude API, pass skill content as System Prompt:
 
+```
 import anthropic
 
-\# Read skill content (English version)
-with open('code-reader-en/SKILL.md', 'r', encoding\='utf-8') as f:
-    skill\_content \= f.read()
+# Read skill content (English version)
+with open('code-reader-en/SKILL.md', 'r', encoding='utf-8') as f:
+    skill_content = f.read()
 
-client \= anthropic.Anthropic()
-message \= client.messages.create(
-    model\="claude-sonnet-4-20250514",
-    system\=skill\_content,  \# Use skill as system prompt
-    messages\=\[
-        {"role": "user", "content": "Deeply analyze this code:\\n\\n\[Your code\]"}
-    \]
+client = anthropic.Anthropic()
+message = client.messages.create(
+    model="claude-sonnet-4-20250514",
+    system=skill_content,  # Use skill as system prompt
+    messages=[
+        {"role": "user", "content": "Deeply analyze this code:\n\n[Your code]"}
+    ]
 )
+```
 
 #### 4\. Getting Started
 

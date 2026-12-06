@@ -1,6 +1,6 @@
 ---
 project: v2rayN
-stars: 121684
+stars: 122216
 description: A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
 url: https://github.com/2dust/v2rayN
 ---
@@ -99,6 +99,8 @@ macOS
 \-
 
 \-
+
+Linux x64, ARM64, and PPC64LE builds require **glibc 2.39 or later** for the bundled SQLite library.
 
 Minimum OS requirements: Release files introduction / 最低系统要求：发布文件介绍
 

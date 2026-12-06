@@ -1,6 +1,6 @@
 ---
 project: bark
-stars: 39424
+stars: 39417
 description: 🔊 Text-Prompted Generative Audio Model
 url: https://github.com/suno-ai/bark
 ---

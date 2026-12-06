@@ -1,6 +1,6 @@
 ---
 project: -lip-
-stars: 375
+stars: 407
 description: null
 url: https://github.com/skJack/-lip-
 ---
@@ -257,6 +257,16 @@ RTC、训练时 RTC、VLASH、A2C2、realtime-vla、阻抗和插值（Dream Mach
 UMI、State-free、BYOVLA、CUPID、HG-DAgger、RaC、CR-DAgger（外加好示范的八条标准）
 
 `23-第50期-真机部署方法总结(下)-训练前与数据侧-相对动作-State-free-UMI-DAgger/`
+
+第 53 期
+
+Robotic Agent 详解
+
+Robotic Agent 详解：大模型怎么控制机器人
+
+RoboProbe、SOLVE、PEAR、Harness VLA、ForceHarness、OpenRUA、COAP 等 25 篇
+
+`24-第53期-Robotic-Agent详解-直接控制-调技能-写程序/`
 
 目录结构
 ----

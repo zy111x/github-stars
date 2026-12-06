@@ -1,6 +1,6 @@
 ---
 project: lingbot-map
-stars: 19217
+stars: 19543
 description: [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction
 url: https://github.com/Robbyant/lingbot-map
 ---
@@ -17,7 +17,12 @@ Important
 🎉 LingBot-Map 2.0 Geometric Streaming Base Model is now available!
 -------------------------------------------------------------------
 
-**👉 Please try our latest model:** **https://github.com/Robbyant/lingbot-map-v2**
+**👉 Please try our latest model and demo:** **https://github.com/Robbyant/lingbot-map-v2** **https://huggingface.co/spaces/robbyant/lingbot-v2-space**
+
+🎉 Map2SLAM (Real-Time SLAM built on LingBot-Map) is now available!
+-------------------------------------------------------------------
+
+**👉 Please try our latest slam system:** **https://github.com/robbyant-research/Map2SLAM**
 
 * * *
 
@@ -58,6 +63,7 @@ Click to expand
 📰 News
 -------
 
+-   **2026-11-27** — Release Lingbot Map 2.0 base streaming model and Map2SLAM system.
 -   **2026-06-28** — Fixed an SDPA KV cache bug. **The SDPA backend now performs better on long sequences**. We still recommend the FlashInfer backend for the best performance.
 -   **2026-05-25** — 📊 **Evaluation benchmark released**. We released the evaluation scripts for KITTI and Oxford Spires — see benchmark/ for the pipeline, and run `preprocess/oxford.py` to prepare Oxford Spires data before evaluation.
 -   **2026-04-29** — 📹 **Long-video demo released**. We released a very-long-video example (~25 000 frames, 13-minute indoor walkthrough) rendered with the offline pipeline — see Worked Example for the command, flag rationale, and rendered output.

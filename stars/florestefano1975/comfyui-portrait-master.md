@@ -1,6 +1,6 @@
 ---
 project: comfyui-portrait-master
-stars: 1251
+stars: 1250
 description: This node was designed to help AI image creators to generate prompts for human portraits.
 url: https://github.com/florestefano1975/comfyui-portrait-master
 ---

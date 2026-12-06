@@ -1,7 +1,7 @@
 ---
 project: shot-easy-website
-stars: 1168
-description: Take a screenshot online and compresses images in browser with Webassembly
+stars: 1169
+description: Free, open-source browser tools for screenshots, images, PDFs, QR codes and documents — everything runs locally in your browser, no uploads, no sign-up. Available in 14 languages.
 url: https://github.com/CH563/shot-easy-website
 ---
 

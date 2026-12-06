@@ -1,6 +1,6 @@
 ---
 project: ai-engineering-from-scratch
-stars: 81059
+stars: 81752
 description: Learn AI Engineering! Learn it. Build it. Ship it for others.
 url: https://github.com/rohitg00/ai-engineering-from-scratch
 ---
@@ -3592,7 +3592,7 @@ Python, TypeScript, Julia
 
 22
 
-CAIS, CAISI, and Societal-Scale Risk
+CAIS, CAISSI (formerly CAISI), and Societal-Scale Risk
 
 Learn
 
