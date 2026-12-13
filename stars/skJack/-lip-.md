@@ -1,6 +1,6 @@
 ---
 project: -lip-
-stars: 407
+stars: 437
 description: null
 url: https://github.com/skJack/-lip-
 ---
@@ -267,6 +267,16 @@ Robotic Agent 详解：大模型怎么控制机器人
 RoboProbe、SOLVE、PEAR、Harness VLA、ForceHarness、OpenRUA、COAP 等 25 篇
 
 `24-第53期-Robotic-Agent详解-直接控制-调技能-写程序/`
+
+第 58 期
+
+灵巧手（一）
+
+灵巧手（一）：结构与抓取
+
+DexGraspNet、DexGraspNet 2.0、UniDexGrasp、DextrAH-G、D(R,O) Grasp 等
+
+`25-第58期-灵巧手(一)-结构与抓取-直驱腱绳连杆-DexGraspNet/`
 
 目录结构
 ----

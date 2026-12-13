@@ -1,6 +1,6 @@
 ---
 project: free-programming-books
-stars: 403277
+stars: 403722
 description: :books: Freely available programming books
 url: https://github.com/EbookFoundation/free-programming-books
 ---

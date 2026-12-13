@@ -1,6 +1,6 @@
 ---
 project: hackingtool
-stars: 82377
+stars: 82651
 description: ALL IN ONE Hacking Tool For Hackers
 url: https://github.com/Z4nzu/hackingtool
 ---
@@ -10,16 +10,6 @@ url: https://github.com/Z4nzu/hackingtool
 **219 curated tools across 21 categories** — recon, OSINT, web, wireless, phishing, forensics, post-exploitation and more — with an **AI layer that turns plain English into the right tool and the exact command**.
 
 **Built for** penetration testers · red teamers · blue-team/SOC and DFIR analysts · OSINT researchers · bug-bounty hunters · CTF players · security researchers and students — all working **legally, on systems they own or are authorised to test**.
-
-Sponsored by  
-  
-  
-_**Go beyond manual recon.** WebVetted turns an email, phone or username into a complete identity investigation with deep OSINT enrichment, breach intel, AI analysis, and an interactive identity graph._  
-  
-**Start an Investigation →**
-
-  
-  
 
   
 

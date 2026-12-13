@@ -1,6 +1,6 @@
 ---
 project: CLI-Anything
-stars: 71302
+stars: 73048
 description: "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
 url: https://github.com/HKUDS/CLI-Anything
 ---

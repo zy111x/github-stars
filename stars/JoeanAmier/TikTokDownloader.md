@@ -1,6 +1,6 @@
 ---
 project: TikTokDownloader
-stars: 17930
+stars: 18060
 description: 抖音 / TikTok 平台作品下载/数据采集工具
 url: https://github.com/JoeanAmier/TikTokDownloader
 ---

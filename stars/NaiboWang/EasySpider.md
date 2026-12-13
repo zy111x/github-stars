@@ -1,6 +1,6 @@
 ---
 project: EasySpider
-stars: 44821
+stars: 44840
 description: A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/网页爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。
 url: https://github.com/NaiboWang/EasySpider
 ---
@@ -70,6 +70,14 @@ PuraRoute提供稳定、实惠的住宅代理服务，适用于网页采集、�
 **PuraRoute: Reliable, Affordable Residential Proxies**
 
 PuraRoute provides reliable, affordable residential proxies for web scraping, large-scale data collection, and automation. With residential IPs across 195+ countries and regions, flexible IP rotation, precise geo-targeting, and HTTP(S)/SOCKS5 support, PuraRoute makes it easier to collect web data from different locations and scale your scraping projects. Residential proxies start at just $1.19/GB. Use the exclusive code **EASYSPIDER10** for an extra 10% off and keep your scraping costs down!
+
+**坦克代理 TankProxy**
+
+坦克代理为 EasySpider 用户提供 1G 免费试用住宅代理 IP，覆盖全球 200+ 国家和地区，支持个人/企业定制。住宅代理低至 $0.15/GB。我们没有过多的介绍，您的需求，联系客服，我们都能满足。
+
+**TankProxy**
+
+TankProxy offers EasySpider users 1GB of free trial residential proxy IPs, covering 200+ countries and regions worldwide, with customization available for individuals and businesses. Residential proxies start at just $0.15/GB. Keep it simple — whatever you need, just contact our support team and we'll make it work.
 
 官方网站/Official Website
 ---------------------

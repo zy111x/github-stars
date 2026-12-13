@@ -1,6 +1,6 @@
 ---
 project: AI-For-Beginners
-stars: 71592
+stars: 71774
 description: 12 Weeks, 24 Lessons, AI for All!
 url: https://github.com/microsoft/AI-For-Beginners
 ---
@@ -12,11 +12,13 @@ AI For Beginners - _Sketchnote by @girlie\_mac_
 
 Explore the world of **Artificial Intelligence** (AI) with our 12-week, 24-lesson curriculum! It includes practical lessons, quizzes, and labs. The curriculum is beginner-friendly and covers tools like TensorFlow and PyTorch, as well as ethics in AI
 
+Not sure where to start? The study guide helps you choose a path (new to AI, fast track, no GPU, TensorFlow or PyTorch), shows planning times for each stage, and lists common problems.
+
 ### 🌐 Multi-Language Support
 
 #### Translations maintained with Co-op Translator
 
-Arabic | Bengali | Bulgarian | Burmese (Myanmar) | Chinese (Simplified) | Chinese (Traditional, Hong Kong) | Chinese (Traditional, Macau) | Chinese (Traditional, Taiwan) | Croatian | Czech | Danish | Dutch | Estonian | Finnish | French | German | Greek | Hebrew | Hindi | Hungarian | Indonesian | Italian | Japanese | Kannada | Khmer | Korean | Lithuanian | Malay | Malayalam | Marathi | Nepali | Nigerian Pidgin | Norwegian | Persian (Farsi) | Polish | Portuguese (Brazil) | Portuguese (Portugal) | Punjabi (Gurmukhi) | Romanian | Russian | Serbian (Cyrillic) | Slovak | Slovenian | Spanish | Swahili | Swedish | Tagalog (Filipino) | Tamil | Telugu | Thai | Turkish | Ukrainian | Urdu | Vietnamese
+Arabic | Bengali | Bulgarian | Burmese (Myanmar) | Chinese (Simplified) | Chinese (Traditional, Hong Kong) | Chinese (Traditional, Macau) | Chinese (Traditional, Taiwan) | Croatian | Czech | Danish | Dutch | Estonian | Finnish | French | German | Greek | Hebrew | Hindi | Hungarian | Indonesian | Italian | Japanese | Kannada | Khmer | Korean | Lithuanian | Malay | Malayalam | Manipuri (Meitei Mayek) | Marathi | Nepali | Nigerian Pidgin | Norwegian | Persian (Farsi) | Polish | Portuguese (Brazil) | Portuguese (Portugal) | Punjabi (Gurmukhi) | Romanian | Russian | Serbian (Cyrillic) | Slovak | Slovenian | Spanish | Swahili | Swedish | Tagalog (Filipino) | Tamil | Telugu | Thai | Turkish | Ukrainian | Urdu | Vietnamese
 
 > **Prefer to Clone Locally?**
 > 
@@ -37,6 +39,8 @@ Arabic | Bengali | Bulgarian | Burmese (Myanmar) | Chinese (Simplified) | Chines
 > This gives you everything you need to complete the course with a much faster download.
 
 **If you wish to have additional translations languages supported are listed here**
+
+Translations are completed automatically by Microsoft Co-op Translator, so please do not edit them by hand. If you find a problem in a language, open an issue in Azure/co-op-translator. If the mistake is in the English text, fix it here and the translations will follow.
 
 Join the Community
 ------------------
@@ -64,12 +68,48 @@ What we will not cover in this curriculum:
 
 -   Business cases of using **AI in Business**. Consider taking Introduction to AI for business users learning path on Microsoft Learn, or AI Business School, developed in cooperation with INSEAD.
 -   **Classic Machine Learning**, which is well described in our Machine Learning for Beginners Curriculum.
--   Practical AI applications built using **Cognitive Services**. For this, we recommend that you start with modules Microsoft Learn for vision, natural language processing, **Generative AI with Azure OpenAI Service** and others.
+-   Practical AI applications built using **Foundry Tools** (formerly Azure Cognitive Services). For this, we recommend that you start with modules on Microsoft Learn for vision, natural language processing, **generative AI apps in Microsoft Foundry** and others.
 -   Specific ML **Cloud Frameworks**, such as Azure Machine Learning, Microsoft Fabric, or Azure Databricks. Consider using Build and operate machine learning solutions with Azure Machine Learning and Build and Operate Machine Learning Solutions with Azure Databricks learning paths.
 -   **Conversational AI** and **Chat Bots**. There is a separate Create conversational AI solutions learning path, and you can also refer to this blog post for more detail.
 -   **Deep Mathematics** behind deep learning. For this, we would recommend Deep Learning by Ian Goodfellow, Yoshua Bengio and Aaron Courville, which is also available online at https://www.deeplearningbook.org/.
 
-For a gentle introduction to _AI in the Cloud_ topics you may consider taking the Get started with artificial intelligence on Azure Learning Path.
+For a gentle introduction to _AI in the Cloud_ topics you may consider taking the Get started with AI applications and agents on Azure Learning Path.
+
+### Choose your route: local or hosted AI models
+
+The lessons are designed to run on your own computer with the free tools in How to run the code. **That route needs no Azure account, subscription or model API key.** If you also want to try a language model next to the lessons, there are two optional routes:
+
+What differs
+
+Local route (start here)
+
+Hosted route (optional)
+
+Where the model runs
+
+On your own computer
+
+In your own Microsoft Foundry project, as a _deployment_ (a named model endpoint that you create and call by name)
+
+What you need
+
+No Azure account, subscription or API key
+
+An Azure subscription and a Microsoft Entra ID sign-in (Azure's identity service); usage may cost money
+
+Who looks after the model
+
+You do
+
+The service does, and it retires models on a published retirement schedule
+
+Where to start
+
+Foundry Local extra
+
+Microsoft Foundry extra
+
+The difference in one sentence: a local model runs on hardware you control, while a hosted model runs on a cloud service that manages the hardware and the model lifecycle and can bill your subscription. The lessons do not depend on either extra. Older models that the lessons mention are historical examples of how the field developed, not recommendations of a model to use today.
 
 Content
 =======
@@ -140,7 +180,7 @@ IV
 
 **Computer Vision**
 
-PyTorch / TensorFlow
+TensorFlow
 
 Explore Computer Vision on Microsoft Azure
 
@@ -184,7 +224,7 @@ PyTorch / TensorFlow
 
 Object Detection
 
-TensorFlow
+PyTorch / TensorFlow
 
 Lab
 
@@ -194,11 +234,19 @@ Semantic Segmentation. U-Net
 
 PyTorch / TensorFlow
 
+Lab
+
+12a
+
+Optional: generate and edit images with an MAI image model (hosted, costs money)
+
+Notebook
+
 V
 
 **Natural Language Processing**
 
-PyTorch /TensorFlow
+TensorFlow
 
 Explore Natural Language Processing on Microsoft Azure
 
@@ -286,9 +334,9 @@ VII
 
 AI Ethics and Responsible AI
 
-Microsoft Learn: Responsible AI Principles
+Microsoft Learn: Embrace responsible AI principles and practices
 
-IX
+VIII
 
 **Extras**
 
@@ -336,14 +384,14 @@ Don't forget to star (🌟) this repo to find it easier later.
 Meet other Learners
 -------------------
 
-Join our official AI Discord server to meet and network with other learners taking this course and get support.
+Join our official Microsoft Foundry Discord server to meet and network with other learners taking this course and get support.
 
-If you have product feedback or questions whilst building visit our Azure AI Foundry Developer Forum
+If you have product feedback or questions whilst building visit our Microsoft Foundry Developer Forum
 
 Quizzes
 -------
 
-> **A note about quizzes**: All quizzes are contained in the Quiz-app folder in etc\\quiz-app, or Online Here They are linked from within the lessons the quiz app can be run locally or deployed to Azure; follow the instruction in the `quiz-app` folder. They are gradually being localized.
+> **A note about quizzes**: All quizzes are contained in the Quiz-app folder in `etc/quiz-app`, or online here. They are linked from within the lessons. The quiz app can be run locally or deployed to Azure; follow the instructions in the `quiz-app` folder. They are gradually being localized.
 
 Help Wanted
 -----------

@@ -1,6 +1,6 @@
 ---
 project: edgetunnel
-stars: 50432
+stars: 50719
 description: edgetunnel2 VLESS/Trojan/SS 多功能面板
 url: https://github.com/cmliu/edgetunnel
 ---
