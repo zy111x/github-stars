@@ -1,6 +1,6 @@
 ---
 project: tippyjs
-stars: 12221
+stars: 12218
 description: |-
     Tooltip, popover, dropdown, and menu library
 url: https://github.com/atomiks/tippyjs

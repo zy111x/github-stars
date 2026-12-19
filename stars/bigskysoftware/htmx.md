@@ -1,6 +1,6 @@
 ---
 project: htmx
-stars: 49685
+stars: 49699
 description: |-
     </> htmx - high power tools for HTML
 url: https://github.com/bigskysoftware/htmx

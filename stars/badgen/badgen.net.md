@@ -1,6 +1,6 @@
 ---
 project: badgen.net
-stars: 1572
+stars: 1571
 description: |-
     Fast badge service
 url: https://github.com/badgen/badgen.net
@@ -137,6 +137,10 @@ Supported environment variables for managing a Badgen instance.
 - `GITLAB_API` - GitLab REST API endpoint. Default: `https://gitlab.com/api/v4`
 - `WAPM_API_GRAPHQL` - WAPM GraphQL API endpoint. Default: `https://registry.wapm.io/graphql`
 - `BADGE_STYLE` - Use `flat` for the flat design.
+
+Badge requests use public HTTPS endpoints and check each redirect before connecting.
+Operator-configured upstream endpoints can use private addresses on their configured origin.
+Upstream response bodies are limited to 4 MiB after decompression, with a 256 KiB limit for remote icons.
 
 ## Contributors
 

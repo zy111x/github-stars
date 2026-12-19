@@ -1,6 +1,6 @@
 ---
 project: pierre
-stars: 6750
+stars: 6775
 description: |-
     pierre’s open source code
 url: https://github.com/pierrecomputer/pierre

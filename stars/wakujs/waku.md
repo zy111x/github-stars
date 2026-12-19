@@ -1,6 +1,6 @@
 ---
 project: waku
-stars: 6507
+stars: 6510
 description: |-
     ⛩️ The minimal React framework
 url: https://github.com/wakujs/waku
@@ -229,7 +229,7 @@ export const getConfig = async () => {
 
 ### Pages
 
-Pages render a single route, segment route, or catch-all route based on the file system path (conventions below). All page components automatically receive two props related to the rendered route: `path` (string) and `query` (string).
+Pages render a single route, segment route, or catch-all route based on the file system path (conventions below). All page components automatically receive props related to the rendered route: `path` (string), `params` (an object of the route's params, empty for a single route) and, on dynamic pages, `query` (string, empty when the URL has none).
 
 #### Single routes
 
@@ -269,7 +269,7 @@ export const getConfig = async () => {
 
 Segment routes (e.g., `[slug].tsx` or `[slug]/index.tsx`) are marked with brackets.
 
-The rendered React component automatically receives a prop named by the segment (e.g., `slug`) with the value of the rendered segment (e.g., `'introducing-waku'`).
+The rendered React component receives the segment values in its `params` prop, keyed by segment name (e.g., `params.slug` is `'introducing-waku'`).
 
 If statically prerendering a segment route at build time, a `staticPaths` array must also be provided.
 
@@ -279,7 +279,7 @@ import type { PageProps } from 'waku/router';
 
 // Create blog article pages
 export default async function BlogArticlePage({
-  slug,
+  params: { slug },
 }: PageProps<'/blog/[slug]'>) {
   const data = await getData(slug);
 
@@ -304,7 +304,7 @@ import type { PageProps } from 'waku/router';
 
 // Create product category pages
 export default async function ProductCategoryPage({
-  category,
+  params: { category },
 }: PageProps<'/shop/[category]'>) {
   const data = await getData(category);
 
@@ -330,7 +330,7 @@ import type { PageProps } from 'waku/router';
 
 // Create blog article pages
 export default async function BlogArticlePage({
-  slug,
+  params: { slug },
 }: PageProps<'/blog/[slug]'>) {
   const data = await getData(slug);
 
@@ -365,8 +365,7 @@ import type { PageProps } from 'waku/router';
 
 // Create product category pages
 export default async function ProductDetailPage({
-  category,
-  product,
+  params: { category, product },
 }: PageProps<'/shop/[category]/[product]'>) {
   return <>{/* ...*/}</>;
 }
@@ -386,8 +385,7 @@ import type { PageProps } from 'waku/router';
 
 // Create product detail pages
 export default async function ProductDetailPage({
-  category,
-  product,
+  params: { category, product },
 }: PageProps<'/shop/[category]/[product]'>) {
   return <>{/* ...*/}</>;
 }
@@ -407,7 +405,7 @@ export const getConfig = async () => {
 
 Catch-all or "wildcard" segment routes (e.g., `/app/[...catchAll]`) are marked with an ellipsis before the name and have indefinite segments.
 
-Wildcard routes receive a prop with segment values as an ordered array. For example, the `/app/profile/settings` route would receive a `catchAll` prop with the value `['profile', 'settings']`. These values can then be used to determine what to render in the component.
+Wildcard routes receive the segment values as an ordered array. For example, the `/app/profile/settings` route would receive `params.catchAll` with the value `['profile', 'settings']`. These values can then be used to determine what to render in the component.
 
 ```tsx
 // ./src/pages/app/[...catchAll].tsx
@@ -415,7 +413,7 @@ import type { PageProps } from 'waku/router';
 
 // Create dashboard page
 export default async function DashboardPage({
-  catchAll,
+  params: { catchAll },
 }: PageProps<'/app/[...catchAll]'>) {
   return <>{/* ...*/}</>;
 }
@@ -551,15 +549,17 @@ pages/
 
 ### Router paths type safety
 
-Import `PageProps` from `waku/router` for type-safe access to route parameters (as shown in the examples above). The type provides `path`, `query`, and all segment parameters:
+Import `PageProps` from `waku/router` for type-safe access to route parameters (as shown in the examples above). The type provides `path`, the segment parameters in `params`, and, on dynamic pages, `query`:
 
 ```ts
 PageProps<'/blog/[slug]'>;
-// => { path: string; slug: string; query: string }
+// static => { path: string; params: { slug: string } }
 
 PageProps<'/shop/[category]/[product]'>;
-// => { path: string; category: string; product: string; query: string }
+// dynamic => { path: string; params: { category: string; product: string }; query: string }
 ```
+
+`query` follows the page's render mode: a `string` on a dynamic page, absent on a static page (the default without `getConfig`), and optional when the mode is unknown, such as when `getConfig` doesn't return its config `as const`.
 
 ### Layouts
 
@@ -637,21 +637,29 @@ export const getConfig = async () => {
 
 ### Root element
 
-The attributes of `<html>`, `<head>`, or `<body>` elements can be customized with the root element API. Create a special `_root.tsx` file in the `./src/pages` directory that accepts a `children` prop of type `ReactNode`.
+The attributes of `<html>`, `<head>`, or `<body>` elements can be customized with the root element API. Create a special `_root.tsx` file in the `./src/pages` directory that accepts a `children` prop of type `ReactNode`. It replaces Waku's default root, so keep its `ErrorBoundary`; without it, a render error leaves a blank page.
 
 ```tsx
 // ./src/pages/_root.tsx
+import type { ReactNode } from 'react';
+import { ErrorBoundary } from 'waku/router/client';
 
 // Create root element
-export default async function RootElement({ children }) {
+export default async function RootElement({
+  children,
+}: {
+  children: ReactNode;
+}) {
   return (
-    <html lang="en">
-      <head>
-        <meta charSet="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-      </head>
-      <body data-version="1.0">{children}</body>
-    </html>
+    <ErrorBoundary>
+      <html lang="en">
+        <head>
+          <meta charSet="utf-8" />
+          <meta name="viewport" content="width=device-width, initial-scale=1" />
+        </head>
+        <body data-version="1.0">{children}</body>
+      </html>
+    </ErrorBoundary>
   );
 }
 
@@ -665,6 +673,8 @@ export const getConfig = async () => {
 ### Slices
 
 Slices are reusable components that are defined in the `src/pages/_slices` directory. They allow you to compose pages by assembling components like normal React components while specifying alternate rendering patterns.
+
+Any client can request a slice by its ID, whether or not a page renders it. Check access inside a slice that shows private data, as you would in a page.
 
 #### Creating slices
 
@@ -1042,6 +1052,8 @@ export const getConfig = async () => {
 };
 ```
 
+Read these files at runtime, as above. Importing one as an asset, such as `import url from '../../private/report.pdf?url'` in a page, publishes it: the build copies it to the public output, or inlines a small file in the page.
+
 ## Middleware
 
 In the default Waku setup, files in `./src/middleware` are automatically loaded as [Hono middleware](https://hono.dev/docs/guides/middleware). Each file should default export a function that returns a `MiddlewareHandler`.
@@ -1096,7 +1108,7 @@ import { MDX } from '../../components/mdx';
 import { getArticle, getStaticPaths } from '../../lib/blog';
 
 export default async function BlogArticlePage({
-  slug,
+  params: { slug },
 }: PageProps<'/blog/[slug]'>) {
   const article = await getArticle(slug);
 
@@ -1447,6 +1459,8 @@ By default all environment variables are considered private and are accessible o
 
 A special `WAKU_PUBLIC_` prefix is required to make an environment variable public and accessible in client components. They will be present as cleartext in the production JavaScript bundle sent to users' browsers.
 
+Vite also exposes variables that start with `VITE_` to client code, so they are public too. Don't give a secret that prefix.
+
 ### Runtime agnostic (recommended)
 
 Environment variables are available on the server via the Waku `getEnv` function and on the client via `import.meta.env`.
@@ -1478,6 +1492,8 @@ export const ClientComponent = () => {
 In Node.js environments, `process.env` may also be used.
 
 ## Deployment
+
+Some targets below use your own `./src/waku.server.tsx`, which does not load `./src/middleware` on its own; see [Middleware](https://waku.gg/guides/middleware) to pass it to the adapter.
 
 ### Node.js (default)
 

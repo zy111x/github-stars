@@ -1,6 +1,6 @@
 ---
 project: image-webp
-stars: 86
+stars: 87
 description: |-
     null
 url: https://github.com/image-rs/image-webp

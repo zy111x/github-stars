@@ -1,6 +1,6 @@
 ---
 project: evilcharts
-stars: 3221
+stars: 3284
 description: |-
     EvilCharts is an open-source chart UI website built with shadcn and Recharts, beautifully designed and handcrafted.
 url: https://github.com/legions-developer/evilcharts

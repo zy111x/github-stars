@@ -1,6 +1,6 @@
 ---
 project: Magnific-Popup
-stars: 11289
+stars: 11290
 description: |-
     Light and responsive lightbox script with focus on performance.
 url: https://github.com/dimsemenov/Magnific-Popup

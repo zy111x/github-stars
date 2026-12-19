@@ -1,8 +1,8 @@
 ---
 project: dapr-agents
-stars: 782
+stars: 784
 description: |-
-    Build durable, autonomous, resilient and observable AI agents with built-in workflow orchestration, security, statefulness and telemetry.
+    Build agentic AI that survives failures. Dapr Agents is a Python framework for AI agents and multi-agent systems, with durable agentic workflows, agent memory, AI agent orchestration, MCP support, and built-in observability. Runs on Kubernetes.
 url: https://github.com/dapr/dapr-agents
 ---
 

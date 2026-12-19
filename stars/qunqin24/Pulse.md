@@ -1,6 +1,6 @@
 ---
 project: Pulse
-stars: 700
+stars: 706
 description: |-
     Know how much Claude Code, Codex, Cursor, Copilot and 70+ other AI coding tools you have left — a free, open-source macOS monitor on the edge of your screen.
 url: https://github.com/qunqin24/Pulse

@@ -1,6 +1,6 @@
 ---
 project: vue-content-loader
-stars: 3022
+stars: 3021
 description: |-
     SVG component to create placeholder loading, like Facebook cards loading.
 url: https://github.com/egoist/vue-content-loader

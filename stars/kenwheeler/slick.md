@@ -1,6 +1,6 @@
 ---
 project: slick
-stars: 28503
+stars: 28496
 description: |-
     the last carousel you'll ever need
 url: https://github.com/kenwheeler/slick

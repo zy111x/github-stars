@@ -1,6 +1,6 @@
 ---
 project: web-push
-stars: 3590
+stars: 3592
 description: |-
     Web Push library for Node.js
 url: https://github.com/web-push-libs/web-push

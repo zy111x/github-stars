@@ -1,6 +1,6 @@
 ---
 project: nprogress
-stars: 26311
+stars: 26303
 description: |-
     For slim progress bars like on YouTube, Medium, etc
 url: https://github.com/rstacruz/nprogress

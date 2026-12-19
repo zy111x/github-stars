@@ -1,6 +1,6 @@
 ---
 project: metascraper
-stars: 2757
+stars: 2759
 description: |-
     Scrape metadata from any URL using Open Graph, JSON-LD, HTML meta tags, and smart fallbacks.
 url: https://github.com/microlinkhq/metascraper

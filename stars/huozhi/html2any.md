@@ -1,6 +1,6 @@
 ---
 project: html2any
-stars: 94
+stars: 95
 description: |-
     🌀 convert html to anything
 url: https://github.com/huozhi/html2any

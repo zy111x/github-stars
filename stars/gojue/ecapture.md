@@ -1,6 +1,6 @@
 ---
 project: ecapture
-stars: 15604
+stars: 15633
 description: |-
     Capture SSL/TLS plaintext with eBPF—no MITM proxy or custom CA installation. Supports Linux and Android on x86_64\arm64 and loong64.
 url: https://github.com/gojue/ecapture
@@ -172,6 +172,10 @@ flags are removed without compatibility aliases. See the
 select a capture interface when `-i` is omitted. All three accept `--text-source hook`
 for function-hook capture. GoTLS still requires `--elfpath` to identify the target binary.
 
+For raw IP traffic on a VPN or cellular interface, select it explicitly with
+`-i tun0` or `-i rmnet_data3`. Both live decryption and saved pcapng files use
+the interface's link type. Automatic selection still considers only Ethernet interfaces.
+
 Use `-m text --text-source=pcapng` with `tls`, `gotls`, or `gnutls` to reconstruct complete
 HTTP/1.1 and HTTP/2 messages from the captured network stream. Each message
 includes direction, timestamp, IP/port tuple, connection identity, and an
@@ -190,6 +194,17 @@ sudo ecapture gnutls -m text --text-source=pcapng --gnutls /path/to/libgnutls.so
 The decryptor waits for TLS secrets that may appear in a DSB after the
 corresponding packets. HTTP/3 over QUIC v1/v2 has GoTLS test fixtures;
 support depends on the TLS backend supplying the required secrets.
+
+On shutdown, eCapture warns if some connections could not be fully decoded.
+That warning alone allows a successful exit after the remaining events drain.
+Input failures, output failures and drain timeouts still cause a nonzero exit.
+
+For a running native OpenSSL QUIC server, use
+`ecapture tls --model text --text-source pcapng -i <interface>` on the interface
+carrying its UDP traffic. In the OpenSSL 3.5.5 QUIC v1 multistream test, eCapture
+showed the request and response on both streams of each new connection. See
+[Keylog mode](#keylog-mode) for the single-exchange capture limitation.
+
 The following options require text mode with the pcapng source:
 
 | Option | Output / selection |
@@ -262,7 +277,7 @@ This command saves captured network packets and TLS secrets in a pcapng file. Wi
 
 You can specify `-m keylog` or `-m key` together with the `--keylogfile` option. `--keylogfile` must name an explicit local artifact file; there is no default filename.
 
-The captured OpenSSL TLS master secret is saved to `--keylogfile`. You can also enable `tcpdump` capture and then open the file in Wireshark, setting the master secret path to view plaintext packets.
+The NSS keylog contains the TLS 1.2 master secret or TLS 1.3 traffic secrets for each captured connection. For native OpenSSL 3.5.5, the file decrypted both directions of new QUIC v1 connections in a multi-stream HTTP/3 test. A short, single-exchange QUIC server test produced both handshake secrets but missed the first client application traffic secret. An incomplete file cannot decrypt all application traffic.
 
 ```shell
 sudo ecapture tls -m keylog --keylogfile=openssl_keylog.log
@@ -314,8 +329,15 @@ Modules such as `bash`, `mysqld`, and `postgres` can also be used. You can view 
 
 ## Videos
 
-* YouTube video: [How to use eCapture v0.1.0](https://www.youtube.com/watch?v=CoDIjEQCvvA "eCapture User Manual")
-* [eCapture: supports capturing plaintext of Go TLS/HTTPS traffic](https://medium.com/@cfc4ncs/ecapture-supports-capturing-plaintext-of-golang-tls-https-traffic-f16874048269)
+### Tracing HTTPS requests with eCapture and eCaptureQ
+
+Capture HTTPS plaintext with eCapture on a rooted Android device, then use eCaptureQ to identify the sending process and destination. On Linux, compare the TLS handshakes of two clients downloading the same file.
+
+[![Watch the eCapture and eCaptureQ demo (10:00)](https://image.mux.com/02vnfrrpJRxnPt4QHn4wKwIHPLZ00xYsHdd6ESRCBmaiA/thumbnail.jpg?time=0&width=480)](https://player.mux.com/02vnfrrpJRxnPt4QHn4wKwIHPLZ00xYsHdd6ESRCBmaiA)
+
+### Related article
+
+[eCapture: supports capturing plaintext of Go TLS/HTTPS traffic](https://medium.com/@cfc4ncs/ecapture-supports-capturing-plaintext-of-golang-tls-https-traffic-f16874048269)
 
 ## eCaptureQ GUI application
 
@@ -331,15 +353,11 @@ This eCapture version requires a client with Protobuf v2 support and the
 the [receiver contract](docs/event-forward-api.md#receiving-v2); older v1
 clients cannot connect without an update.
 
+🔗 [GitHub repository](https://github.com/gojue/ecaptureq)
+
 ### Event forwarding
 
 [Event forwarding projects](./docs/event-forward.md)
-
-### Video demonstration
-
-https://github.com/user-attachments/assets/c8b7a84d-58eb-4fdb-9843-f775c97bdbfb
-
-🔗 [GitHub repository](https://github.com/gojue/ecaptureq)
 
 ### Protobuf protocols
 

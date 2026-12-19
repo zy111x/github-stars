@@ -1,6 +1,6 @@
 ---
 project: wenk
-stars: 681
+stars: 682
 description: |-
     :wink: Lightweight pure CSS tooltip for the greater good
 url: https://github.com/tiaanduplessis/wenk

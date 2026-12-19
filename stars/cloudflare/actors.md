@@ -1,6 +1,6 @@
 ---
 project: actors
-stars: 465
+stars: 466
 description: |-
     An easier way to build with Cloudflare Durable Objects
 url: https://github.com/cloudflare/actors

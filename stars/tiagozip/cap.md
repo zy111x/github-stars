@@ -1,6 +1,6 @@
 ---
 project: cap
-stars: 8702
+stars: 8767
 description: |-
     The open-source, privacy-friendly CAPTCHA you host yourself. Bots and AI agents out, people in.
 url: https://github.com/tiagozip/cap
@@ -30,6 +30,8 @@ cap is a self-hosted and privacy-first captcha alternative that doesn't force yo
 instead, the user's browser quietly solves a few small challenges in the background, such as gpu-resistant proof-of-work and instrumentation, which can also be configured to stop autonomous AI agents from using up your resources.
 
 it has no dependencies by default, is 200x smaller than hCaptcha, and you can run it with docker, on workers or on railway. it's already used in production by large companies like [bunny.net](https://bunny.net) and [adguard](https://adguard.com).
+
+cap is free with no paid tier, sets no cookies and does no tracking. any language can verify a token with one POST to `/siteverify`, and [cap gate](https://trycap.dev/guide/gate/other-languages) has clients for go, rust, python, php, ruby, java, .net and wordpress. [llms.txt](https://trycap.dev/llms.txt) lists every docs page for AI assistants.
 
 <img src="./assets/shots/overview-light.png" alt="Cap Standalone" width="100%" />
 

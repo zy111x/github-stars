@@ -1,6 +1,6 @@
 ---
 project: lima
-stars: 22640
+stars: 22691
 description: |-
     Linux virtual machines, with a focus on running containers
 url: https://github.com/lima-vm/lima

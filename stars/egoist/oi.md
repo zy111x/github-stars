@@ -1,6 +1,6 @@
 ---
 project: oi
-stars: 179
+stars: 190
 description: |-
     oi coding agent
 url: https://github.com/egoist/oi

@@ -1,6 +1,6 @@
 ---
 project: rime-ice
-stars: 20649
+stars: 20786
 description: |-
     Rime 配置：雾凇拼音 | 长期维护的简体词库
 url: https://github.com/iDvel/rime-ice

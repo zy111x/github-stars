@@ -1,6 +1,6 @@
 ---
 project: mattermost
-stars: 39848
+stars: 39882
 description: |-
     Mattermost is an open source platform for secure collaboration across the entire software development lifecycle..
 url: https://github.com/mattermost/mattermost

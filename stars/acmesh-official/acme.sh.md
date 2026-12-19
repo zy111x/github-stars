@@ -1,6 +1,6 @@
 ---
 project: acme.sh
-stars: 48048
+stars: 48070
 description: |-
     A pure Unix shell script ACME client for SSL / TLS certificate automation
 url: https://github.com/acmesh-official/acme.sh
@@ -552,6 +552,18 @@ The sandbox example uses an ECDSA P-384 account key. The [DigiCert Sandbox workf
 acme.sh stores ML-DSA domain files in a separate `<domain>_mldsa` directory under the certificate home. Use `--mldsa` to select the stored certificate for commands such as `--info`, `--install-cert`, and `--remove`. Without a selector, acme.sh uses the ML-DSA certificate only when the domain has no RSA or ECC certificate.
 
 The DigiCert MTC sandbox rejects any CSR that carries an extended key usage extension, so acme.sh leaves it out for that server unless `--extended-key-usage` is given; the sandbox then issues a serverAuth certificate.
+
+#### Merkle Tree Certificate with Let's Encrypt staging
+
+Let's Encrypt staging issues [Merkle Tree Certificates](https://community.letsencrypt.org/t/merkle-tree-certificates-in-staging/254759) with the `mtcshortlived` profile, which accepts only ML-DSA-44 domain keys:
+
+```bash
+acme.sh --issue --server letsencrypt_test \
+  -d pq.example.com -w /home/wwwroot/pq.example.com \
+  --keylength mldsa-44 --cert-profile mtcshortlived
+```
+
+The CA sends the leaf certificate only, so `fullchain.cer` holds just that certificate and `ca.cer` is empty.
 
 When creating an account, use `--accountkeylength` to select the account key independently. Its default is `ec-384`. The three ML-DSA values also work with ACME servers that accept ML-DSA account keys.
 

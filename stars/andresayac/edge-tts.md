@@ -11,15 +11,16 @@ url: https://github.com/andresayac/edge-tts
 
 **Edge TTS** is a powerful Text-to-Speech (TTS) package that leverages Microsoft's Edge capabilities. This package allows you to synthesize speech from text and manage voice options easily through a command-line interface (CLI).
 
-## Available in three languages
+## Available in four languages
 
-The same library for the Edge text-to-speech service, in Node.js, PHP and Go:
+The same library for the Edge text-to-speech service, in Node.js, PHP, Go and Rust:
 
 | Language | Install | Repository |
 | --- | --- | --- |
 | **Node.js and browsers** (this one) | `npm install @andresaya/edge-tts` | [andresayac/edge-tts](https://github.com/andresayac/edge-tts) |
 | PHP | `composer require afaya/edge-tts` | [andresayac/edge-tts-php](https://github.com/andresayac/edge-tts-php) |
 | Go | `go get github.com/andresayac/edge-tts-go` | [andresayac/edge-tts-go](https://github.com/andresayac/edge-tts-go) |
+| Rust | `cargo add edge-tts` | [andresayac/edge-tts-rust](https://github.com/andresayac/edge-tts-rust) |
 
 ## Features
 
@@ -188,7 +189,7 @@ Every option is optional. The defaults come from `Constants`, so when Microsoft 
 const tts = new EdgeTTS({
     wssUrl: 'wss://api.msedgeservices.com/tts/cognitiveservices/websocket/v1',
     voicesUrl: 'https://speech.platform.bing.com/consumer/speech/synthesize/readaloud/voices/list',
-    secMsGecVersion: '1-155.0.4283.45',
+    secMsGecVersion: '1-159.0.4402.55',
     headers: { 'User-Agent': '...' },   // Node.js only, added to the default headers
     timeout: 30000,                     // ms without data before giving up
     voicesCacheTtl: 600000,             // ms to reuse the voice list, 0 to always fetch it
@@ -196,6 +197,8 @@ const tts = new EdgeTTS({
 ```
 
 If the computer's clock is off, the service refuses the connection. In Node.js the library then reads the time from the server and retries once.
+
+The defaults match Edge 159. Edge 159 reads the voice list from `https://api.msedgeservices.com/tts/cognitiveservices/voices/list`, and since 1.9.2 `voicesUrl` can point there too. The default stays on `speech.platform.bing.com` because the new list describes the voices differently: other `VoiceTag` values, often empty, and names such as "Andrew Multilingual" instead of "AndrewMultilingual".
 
 ## API Reference
 

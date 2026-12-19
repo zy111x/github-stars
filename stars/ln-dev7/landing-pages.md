@@ -1,6 +1,6 @@
 ---
 project: landing-pages
-stars: 365
+stars: 533
 description: |-
     Open-source landing pages with a personality of their own.
 url: https://github.com/ln-dev7/landing-pages
@@ -20,11 +20,15 @@ clone, run and make your own.
 
 | Preview | Project | Concept |
 | --- | --- | --- |
-| [![Kudo](www/showcase/kudo.jpg)](https://kudo-lndev.vercel.app) | **[Kudo](landing-pages/kudo)** · [Live](https://kudo-lndev.vercel.app) | Six creator apps on one dithered page |
-| [![Mesa](www/showcase/mesa.jpg)](https://mesa-lndev.vercel.app) | **[Mesa](landing-pages/mesa)** · [Live](https://mesa-lndev.vercel.app) | Restaurant apps with a live floor plan |
+| [![Argot](www/showcase/argot.jpg)](https://argot-lndev.vercel.app) | **[Argot](landing-pages/argot)** · [Live](https://argot-lndev.vercel.app) | A localization agent that ships every language |
+| [![Larder](www/showcase/larder.jpg)](https://larder-lndev.vercel.app) | **[Larder](landing-pages/larder)** · [Live](https://larder-lndev.vercel.app) | Shop stock on a dashboard, with a sidebar for a header |
 | [![Keel](www/showcase/keel.jpg)](https://keel-lndev.vercel.app) | **[Keel](landing-pages/keel)** · [Live](https://keel-lndev.vercel.app) | An issue tracker that lives on the keyboard |
-| [![Folio](www/showcase/folio.jpg)](https://folio-lndev.vercel.app) | **[Folio](landing-pages/folio)** · [Live](https://folio-lndev.vercel.app) | Docs and wikis with an assistant that read every page |
+| [![Kudo](www/showcase/kudo.jpg)](https://kudo-lndev.vercel.app) | **[Kudo](landing-pages/kudo)** · [Live](https://kudo-lndev.vercel.app) | Six creator apps on one dithered page |
+| [![Lapse](www/showcase/lapse.jpg)](https://lapse-lndev.vercel.app) | **[Lapse](landing-pages/lapse)** · [Live](https://lapse-lndev.vercel.app) | Failed payments recovered on a flow you can test |
+| [![Tock](www/showcase/tock.jpg)](https://tock-lndev.vercel.app) | **[Tock](landing-pages/tock)** · [Live](https://tock-lndev.vercel.app) | Cron jobs under a dial that turns as you scroll |
 | [![Hum](www/showcase/hum.jpg)](https://hum-lndev.vercel.app) | **[Hum](landing-pages/hum)** · [Live](https://hum-lndev.vercel.app) | Team chat with a catch-up that reads the backlog |
+| [![Mesa](www/showcase/mesa.jpg)](https://mesa-lndev.vercel.app) | **[Mesa](landing-pages/mesa)** · [Live](https://mesa-lndev.vercel.app) | Restaurant apps with a live floor plan |
+| [![Folio](www/showcase/folio.jpg)](https://folio-lndev.vercel.app) | **[Folio](landing-pages/folio)** · [Live](https://folio-lndev.vercel.app) | Docs and wikis with an assistant that read every page |
 | [![Wren](www/showcase/wren.jpg)](https://wren-lndev.vercel.app) | **[Wren](landing-pages/wren)** · [Live](https://wren-lndev.vercel.app) | An AI thinking partner that writes alongside you |
 | [![Vesper](www/showcase/vesper.jpg)](https://vesper-lndev.vercel.app) | **[Vesper](landing-pages/vesper)** · [Live](https://vesper-lndev.vercel.app) | A team digest that fills as the sun goes down |
 | [![Tenth](www/showcase/tenth.jpg)](https://tenth-lndev.vercel.app) | **[Tenth](landing-pages/tenth)** · [Live](https://tenth-lndev.vercel.app) | A freelancer card that sets tax aside |
@@ -67,17 +71,38 @@ See each project's README for its configuration.
 
 ## Showcase
 
-`www/` is the collection website, built with HTML, CSS and JavaScript: the collection on `/` (`projects.js`) and the
-community pages on `/community` (`community.js`). No dependencies or build step.
+`www/` is the collection website: a selection of four pages on `/`, the whole collection on `/collection` with search
+and filters by style, one page per landing page on `/landing-pages/<slug>` (live preview in a frame, source,
+commands, typefaces, palette) and the community pages on `/community`. Plain HTML, CSS and JavaScript, light and dark,
+no dependencies and no build step on Vercel.
 
-Shadcn Pages Pro is prepared but hidden: `www/pro.js` holds `live: false`. Setting it to `true` adds a Pro link to the
-header (in place of "The idea") and the footer, the "Need the whole site?" section after the collection (covers in
-`www/showcase/pro/`), and a "The full site, every page" link on the free pages listed in `fullSites`. The header logic
-for Community and Pro lives in `www/site-nav.js`. From the repository root:
+The pages are written from the data by a script, and committed:
+
+- `www/projects.js` lists the landing pages in collection order (`PROJECTS`) and the four on the home page (`FEATURED`).
+- `www/pro.js` holds Shadcn Pages Pro: `live: true` shows the "Get Pro" button, the "Need the whole site?" block, the
+  Pro strip in the collection and a "Full site in Pro" tag on the free pages listed in `fullSites`; `false` hides all of it.
+- `www/community.js` lists the community pages, each with its own page at `/community/<slug>`.
+
+After changing `projects.js`, `pro.js`, `community.js` or the script, run it and commit the result (a GitHub check fails otherwise):
 
 ```bash
-cd www
-python3 -m http.server 8000
+node scripts/build-site.mjs          # writes index, collection, community, 404, landing-pages/*, community/*, sitemap, manifest
+node scripts/build-site.mjs --check  # what the GitHub check runs
+```
+
+Each landing page has two pictures: its cover in `www/showcase/` (the page in a browser frame, used here in the README
+and for social previews) and the page alone in `www/showcase/shots/`, which the site shows. After adding or replacing a
+cover:
+
+```bash
+python3 scripts/make-shots.py <slug>   # needs Pillow; without a slug it redoes every page
+node scripts/build-site.mjs
+```
+
+To look at the site locally, with the same clean addresses as in production:
+
+```bash
+npx serve www
 ```
 
 ## Deploy
@@ -99,11 +124,17 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening one.
 
 Publishing a merged community page (maintainer):
 
-1. Deploy it on Vercel: a new project with Root Directory `community/<slug>` (the domain `<slug>-community.vercel.app`
+1. Deploy it on Vercel: a new project named `<slug>-lndev-community` with Root Directory `community/<slug>` (the domain `<slug>-lndev-community.vercel.app`
    is the default the site expects).
 2. Add a 1600×900 screenshot as `www/showcase/community/<slug>.jpg`.
 3. Add its entry at the top of `window.COMMUNITY` in `www/community.js` (the fields are documented at the top of the
-   file). The page sorts, numbers and counts entries by itself, and shows an empty state while the list is empty.
+   file), then run `node scripts/build-site.mjs` and commit the result: it writes the card and the page
+   `/community/<slug>`, with the live preview, the commands and the credit.
+
+When the maintainer reworks a contribution instead of merging it as it is, the entry gets a `redesign` field and the card
+reads "Original concept by <author>, redesign by LN". The first two community pages work this way: **Inkling** (a
+journal that asks one question a day) and **Lull** (a bedtime wind-down app), redesigned by LN from Miguel Fosso's
+pull request #3.
 
 ## Need the whole site?
 

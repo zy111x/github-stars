@@ -1,6 +1,6 @@
 ---
 project: Rocket-Form
-stars: 56
+stars: 55
 description: |-
     A universal form module.
 url: https://github.com/chrishumboldt/Rocket-Form

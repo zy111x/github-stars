@@ -1,6 +1,6 @@
 ---
 project: poster-design
-stars: 5062
+stars: 5073
 description: |-
     迅排设计 - 图片编辑器、AI 在线海报设计，仿稿定设计，适用于多种场景：海报生成、电商产品图、文章长图、视频/公众号封面等。A beautiful online image designer, suitable for various scenarios like generate posters, making design easier!
 url: https://github.com/palxiao/poster-design
@@ -246,12 +246,6 @@ npm run serve
 | LeaferJS |
 | --- |
 | <a href="https://www.leaferjs.com/"> <img style="height: 64px" src="https://github.com/user-attachments/assets/def32ec0-67ff-486e-a5ca-16f95dab290b" /></a> |
-
-### 友情链接
-
-| APIMart |
-| --- |
-| <a href="https://go.apimart.ai/tw-poster-design"> <img style="height: 92px" alt="image" src="https://github.com/user-attachments/assets/731a2d96-f42d-405d-999e-67b9f246c9ed" /></a> |
 
 ### `LICENSE`
 

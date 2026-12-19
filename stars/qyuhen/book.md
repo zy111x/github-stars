@@ -1,6 +1,6 @@
 ---
 project: book
-stars: 12505
+stars: 12502
 description: |-
     学习笔记
 url: https://github.com/qyuhen/book

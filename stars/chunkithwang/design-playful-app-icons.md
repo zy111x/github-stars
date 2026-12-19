@@ -1,6 +1,6 @@
 ---
 project: design-playful-app-icons
-stars: 651
+stars: 653
 description: |-
     null
 url: https://github.com/chunkithwang/design-playful-app-icons

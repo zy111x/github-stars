@@ -1,6 +1,6 @@
 ---
 project: deepwiki-mcp
-stars: 1395
+stars: 1398
 description: |-
     📖 MCP server for fetch deepwiki.com and get latest knowledge in Cursor and other Code Editors
 url: https://github.com/regenrek/deepwiki-mcp

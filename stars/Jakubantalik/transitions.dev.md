@@ -1,6 +1,6 @@
 ---
 project: transitions.dev
-stars: 6849
+stars: 6965
 description: |-
     UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
 url: https://github.com/Jakubantalik/transitions.dev

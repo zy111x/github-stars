@@ -1,6 +1,6 @@
 ---
 project: favico.js
-stars: 8653
+stars: 8652
 description: |-
     Make use of your favicon with badges, images or videos
 url: https://github.com/ejci/favico.js

@@ -1,6 +1,6 @@
 ---
 project: Musish
-stars: 3230
+stars: 3225
 description: |-
     Apple Music...ish 
 url: https://github.com/Musish/Musish

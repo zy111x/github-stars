@@ -1,6 +1,6 @@
 ---
 project: stylefmt
-stars: 2075
+stars: 2072
 description: |-
     stylefmt is a tool that automatically formats stylesheets.
 url: https://github.com/msaktype/stylefmt

@@ -1,6 +1,6 @@
 ---
 project: mcpmark
-stars: 478
+stars: 479
 description: |-
     MCPMark is a comprehensive, stress-testing MCP benchmark designed to evaluate model and agent capabilities in real-world MCP use.
 url: https://github.com/eval-sys/mcpmark

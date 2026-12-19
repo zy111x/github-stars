@@ -1,6 +1,6 @@
 ---
 project: mcphub
-stars: 2873
+stars: 2917
 description: |-
     Self-hosted MCP gateway and control plane for connecting, controlling, and operating MCP servers.
 url: https://github.com/samanhappy/mcphub
@@ -16,8 +16,9 @@ url: https://github.com/samanhappy/mcphub
 [![License](https://img.shields.io/github/license/samanhappy/mcphub)](LICENSE)
 [![Discord](https://img.shields.io/badge/discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/2BJehJZVH5)
 [![GitHub stars](https://img.shields.io/github/stars/samanhappy/mcphub?style=social)](https://github.com/samanhappy/mcphub/stargazers)
+[![Enterprise](https://img.shields.io/badge/Enterprise-Early_Access-0f62fe)](https://www.mcphub.app/pricing)
 
-English | [Français](README.fr.md) | [中文版](README.zh.md) | [日本語](README.ja.md) | [Русский](README.ru.md)
+English | [Français](README.fr.md) | [中文版](README.zh.md) | [日本語](README.ja.md) | [Русский](README.ru.md) | [Tiếng Việt](README.vi.md)
 
 MCPHub provides a unified control point between AI clients and MCP servers. Connect local and remote MCP servers once, organize and route their capabilities through stable endpoints, control access with authentication, scoped credentials, and per-user visibility, and operate everything with centralized logs, activity tracking, and health monitoring.
 
@@ -30,6 +31,7 @@ It works with MCP clients such as Claude Code, Cursor, Cherry Studio, OpenWebUI,
 - **Website**: [mcphub.app](https://www.mcphub.app/)
 - **Documentation**: [docs.mcphub.app](https://docs.mcphub.app/)
 - **Demo Environment**: [demo.mcphub.app](https://demo.mcphub.app/)
+- **Enterprise (Early Access)**: [MCPHub Enterprise](https://www.mcphub.app/pricing) — Management-plane RBAC, Identity Federation (Entra ID, Keycloak, Casdoor), full source & perpetual org license ($499 one-time)
 
 ## 🚀 Features
 
@@ -68,7 +70,7 @@ It works with MCP clients such as Claude Code, Cursor, Cherry Studio, OpenWebUI,
 ### Prerequisites
 
 - **Docker** (recommended) — the fastest way to run MCPHub; all commands below use it
-- **Node.js** `>=22.0.0` and **pnpm** `10.12.4` — only needed to run from source or develop locally (see [Local Development](#local-development))
+- **Node.js** `>=22.0.0` and **pnpm** `10.34.9` — only needed to run from source or develop locally (see [Local Development](#local-development))
 
 ### Start with Docker
 
@@ -113,6 +115,8 @@ Two image variants are published under `samanhappy/mcphub`:
 - **`latest-full`** — the extended image. Adds Rust toolchain (Cargo/rustc), Docker Engine, and Playwright browsers (Chrome + Firefox, amd64 only). Use this for Rust-based servers or container-in-container workflows. Larger download.
 
 See [Docker Setup](https://docs.mcphub.app/configuration/docker-setup) for build options and Docker-in-Docker configuration.
+
+[Self-host on a VPS with Docker Compose and Caddy (Simafri guide)](https://www.simafri.com/en/guides/self-host-mcphub/): a step-by-step walkthrough that sets `ADMIN_PASSWORD`, `JWT_SECRET` and `MCPHUB_CREDENTIAL_ENCRYPTION_KEY` before the first start, serves HTTPS through Caddy, and covers backups and upgrades.
 
 ### One-Click Deploy
 
@@ -191,14 +195,16 @@ Local development uses `admin` / `admin123` and stores its writable settings cop
 - **Auth**: JWT + bcrypt for local accounts, with optional passkeys (WebAuthn); bearer keys; built-in OAuth 2.0 server (`@node-oauth/oauth2-server`); optional Better Auth for GitHub/Google login
 - **Protocol**: Model Context Protocol SDK
 
-## 🏢 Production Support
+## 🏢 MCPHub Enterprise
 
-Running MCPHub in production?
+MCPHub Community Edition stays free and open source under Apache 2.0. **MCPHub Enterprise v1.0.0 (Early Access)** is available now as a **$499 USD one-time perpetual commercial license** for a single organization's internal self-hosted use — with no per-seat, per-instance, or tool-call limits.
 
-Work directly with the maintainer on production architecture, OAuth/OIDC,
-identity and access control, credential management, audit, Kubernetes, and HA readiness.
+- **Management-plane RBAC & custom roles** ([Docs](https://docs.mcphub.app/features/rbac)) — Delegate MCP group management, prompts/resources/skills maintenance, or audit log access without granting full admin rights.
+- **Enterprise Identity Federation** ([Docs](https://docs.mcphub.app/features/identity-federation)) — OIDC Group Mapping (Microsoft Entra ID reference integration) and OAuth 2.0 Token Exchange (RFC 8693, verified on Keycloak 26.2+ and Casdoor v4.32+; Microsoft Entra ID OBO in Beta).
+- **Full source & private multi-arch images** — Buildable Enterprise source code, private `linux/amd64` + `linux/arm64` GHCR images with SBOMs and `SHA256SUMS`, and Docker Compose templates.
+- **Direct maintainer access** — Technical assistance on Enterprise deployments (reasonable availability, no SLA; separate terms for OEM, embedded/SaaS, or custom development).
 
-[Discuss a production pilot →](https://www.mcphub.app/pricing)
+[Explore & Buy Early Access →](https://www.mcphub.app/pricing) · [Enterprise Roadmap →](https://www.mcphub.app/roadmap) · [Design Partner Program →](https://www.mcphub.app/pricing/apply) · [Launch Announcement →](https://github.com/samanhappy/mcphub/discussions/1829)
 
 ## 👥 Contributing
 

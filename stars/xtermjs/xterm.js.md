@@ -1,6 +1,6 @@
 ---
 project: xterm.js
-stars: 21429
+stars: 21445
 description: |-
     A terminal for the web
 url: https://github.com/xtermjs/xterm.js

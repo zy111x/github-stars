@@ -1,6 +1,6 @@
 ---
 project: craft-agents-oss
-stars: 7352
+stars: 7360
 description: |-
     null
 url: https://github.com/craft-ai-agents/craft-agents-oss
@@ -311,7 +311,7 @@ For TLS connections (`wss://`), use `--tls-ca <path>` for self-signed certificat
 | `--no-cleanup` | `false` | Skip session deletion on exit |
 | `--server-entry <path>` | — | Custom server entry point |
 | `--provider <name>` | `anthropic` | LLM provider (`anthropic`, `openai`, `google`, `openrouter`, `groq`, `mistral`, `xai`, etc.) |
-| `--model <id>` | (provider default) | Model ID (e.g., `claude-sonnet-4-5-20250929`, `gpt-4o`, `gemini-2.0-flash`) |
+| `--model <id>` | (provider default) | Model ID (e.g., `claude-sonnet-4-5-20250929`, `gpt-4o`, `gemini-3.8-flash`) |
 | `--api-key <key>` | — | API key (or `$LLM_API_KEY`, or provider-specific env var) |
 | `--base-url <url>` | — | Custom API endpoint for proxies or self-hosted models |
 
@@ -341,7 +341,7 @@ craft-cli run --workspace-dir ./my-project --source github "List open PRs"
 
 # Multi-provider support
 craft-cli run --provider openai --model gpt-4o "Summarize this repo"
-GOOGLE_API_KEY=... craft-cli run --provider google --model gemini-2.0-flash "Hello"
+GOOGLE_API_KEY=... craft-cli run --provider google --model gemini-3.8-flash "Hello"
 craft-cli run --provider anthropic --base-url https://openrouter.ai/api/v1 --api-key $OR_KEY "Hello"
 
 # Validate the server (auto-spawns if no --url)

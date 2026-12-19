@@ -1,6 +1,6 @@
 ---
 project: skills
-stars: 14050
+stars: 14327
 description: |-
     A collection of agent skills that help you build great interfaces.
 url: https://github.com/jakubkrehel/skills

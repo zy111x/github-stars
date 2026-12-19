@@ -1,6 +1,6 @@
 ---
 project: tweakcn
-stars: 10640
+stars: 10662
 description: |-
     A visual no-code theme editor for shadcn/ui components
 url: https://github.com/jnsahaj/tweakcn

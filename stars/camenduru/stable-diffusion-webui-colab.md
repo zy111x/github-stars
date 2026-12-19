@@ -1,6 +1,6 @@
 ---
 project: stable-diffusion-webui-colab
-stars: 15875
+stars: 15873
 description: |-
     stable diffusion webui colab
 url: https://github.com/camenduru/stable-diffusion-webui-colab

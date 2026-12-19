@@ -1,6 +1,6 @@
 ---
 project: valibot
-stars: 9221
+stars: 9176
 description: |-
     The modular and type safe schema library for validating structural data 🤖
 url: https://github.com/open-circle/valibot

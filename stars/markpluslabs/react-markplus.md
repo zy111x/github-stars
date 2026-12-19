@@ -1,6 +1,6 @@
 ---
 project: react-markplus
-stars: 2115
+stars: 2116
 description: |-
     A React markdown editor and previewer.
 url: https://github.com/markpluslabs/react-markplus

@@ -1,6 +1,6 @@
 ---
 project: exo
-stars: 48788
+stars: 48878
 description: |-
     Run frontier AI locally.
 url: https://github.com/exo-explore/exo

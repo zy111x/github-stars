@@ -1,6 +1,6 @@
 ---
 project: apexcharts.js
-stars: 15200
+stars: 15203
 description: |-
     📊 Interactive JavaScript Charts built on SVG
 url: https://github.com/apexcharts/apexcharts.js

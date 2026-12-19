@@ -1,6 +1,6 @@
 ---
 project: magic-portfolio
-stars: 1434
+stars: 1436
 description: |-
     ⚡ Build your timeless portfolio with Once UI's Magic Portfolio
 url: https://github.com/once-ui-system/magic-portfolio

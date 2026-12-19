@@ -1,6 +1,6 @@
 ---
 project: waline
-stars: 3171
+stars: 3170
 description: |-
     💬 A Simple, Safe Comment System
 url: https://github.com/walinejs/waline

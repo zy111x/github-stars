@@ -1,6 +1,6 @@
 ---
 project: llamafile
-stars: 26869
+stars: 26935
 description: |-
     Distribute and run LLMs with a single file.
 url: https://github.com/mozilla-ai/llamafile

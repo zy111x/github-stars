@@ -1,6 +1,6 @@
 ---
 project: chalk
-stars: 23348
+stars: 23342
 description: |-
     🖍 Terminal string styling done right
 url: https://github.com/chalk/chalk
@@ -155,6 +155,8 @@ Both the `level` option and the `level` property throw for anything that is not 
 Detect whether the terminal [supports color](https://github.com/chalk/supports-color). Used internally and handled for you, but exposed for convenience.
 
 Can be overridden by the user with the flags `--color` and `--no-color`. For situations where using `--color` is not possible, use the environment variable `FORCE_COLOR=1` (level 1), `FORCE_COLOR=2` (level 2), or `FORCE_COLOR=3` (level 3) to forcefully enable color, or `FORCE_COLOR=0` to forcefully disable. A numeric `FORCE_COLOR` overrides the detected color support and sets the level directly, meaning the terminal cannot raise it to a higher level. Use `FORCE_COLOR=true` to instead only enable color and let the level be detected.
+
+Color is disabled when the output is not a terminal, for example, when it is piped. This is also the case in most CI environments, so use `FORCE_COLOR=true` to enable color there.
 
 Explicit 256/Truecolor mode can be enabled using the `--color=256` and `--color=16m` flags, respectively. These take precedence over a non-zero numeric `FORCE_COLOR`.
 

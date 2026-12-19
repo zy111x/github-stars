@@ -1,6 +1,6 @@
 ---
 project: siriwave
-stars: 1732
+stars: 1731
 description: |-
     The Apple® Siri wave-form replicated in a JS library.
 url: https://github.com/kopiro/siriwave

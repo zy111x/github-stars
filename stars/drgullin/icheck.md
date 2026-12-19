@@ -1,6 +1,6 @@
 ---
 project: icheck
-stars: 7272
+stars: 7271
 description: |-
     Highly customizable checkboxes and radio buttons (jQuery & Zepto)
 url: https://github.com/drgullin/icheck

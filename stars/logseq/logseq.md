@@ -1,6 +1,6 @@
 ---
 project: logseq
-stars: 45869
+stars: 45944
 description: |-
     A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV
 url: https://github.com/logseq/logseq
@@ -127,7 +127,12 @@ That's it! You can now enjoy the benefits of using Logseq to streamline your wor
 
    # For user-specific installation (no root required)
    curl -fsSL https://raw.githubusercontent.com/logseq/logseq/master/scripts/install-linux.sh | bash -s -- --user
+
+   # Install the latest nightly version
+   curl -fsSL https://raw.githubusercontent.com/logseq/logseq/master/scripts/install-linux.sh | bash -s -- nightly --user
    ```
+
+On [Ubuntu 24.04 and later](https://documentation.ubuntu.com/release-notes/24.04/#unprivileged-user-namespace-restrictions), AppArmor can restrict the user namespaces needed by Electron’s sandbox. For a per-user installation, ask your administrator to approve an AppArmor profile for the installed Logseq executable. Alternatively, have an administrator run the installer system-wide without `--user`. The desktop shortcut and terminal command both use the sandbox.
 
 ## 📚 Learn more
 

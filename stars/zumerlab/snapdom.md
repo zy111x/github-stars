@@ -1,6 +1,6 @@
 ---
 project: snapdom
-stars: 8270
+stars: 8282
 description: |-
     High-performance engine for capturing, modifying, and converting DOM elements into any format.
 url: https://github.com/zumerlab/snapdom
@@ -23,6 +23,9 @@ url: https://github.com/zumerlab/snapdom
   </a>
   <a href="https://chromewebstore.google.com/detail/snapstudio/alhbgenkncnogdpfgjbldjgohhfodohm">
     <img alt="SnapStudio on the Chrome Web Store" src="https://img.shields.io/chrome-web-store/v/alhbgenkncnogdpfgjbldjgohhfodohm?style=flat-square&label=SnapStudio&logo=googlechrome&logoColor=white">
+  </a>
+  <a href="https://addons.mozilla.org/firefox/addon/snapstudio/">
+    <img alt="SnapStudio on Firefox Add-ons" src="https://img.shields.io/amo/v/snapstudio?style=flat-square&label=SnapStudio&logo=firefoxbrowser&logoColor=white">
   </a>
   <a href="https://www.npmjs.com/package/@zumer/snapdom">
     <img alt="NPM weekly downloads" src="https://img.shields.io/npm/dw/@zumer/snapdom?style=flat-square&label=Downloads">
@@ -51,7 +54,7 @@ url: https://github.com/zumerlab/snapdom
 
 SnapDOM is a high-performance DOM engine that captures a rendered element in the browser and exports it as PNG, SVG or canvas. Plugins turn the same capture into self-contained HTML, PDF, editable vectors, GIF, video or context for agents. Everything runs in the page, with no core dependencies.
 
-[Documentation and demos](https://snapdom.dev/) · [Technical features](FEATURES.md) · [Official plugins](packages/plugins/README.md) · [SnapStudio for Chrome](https://snapdom.dev/snapstudio/) · [简体中文](README_CN.md)
+[Documentation and demos](https://snapdom.dev/) · [Technical features](FEATURES.md) · [Official plugins](packages/plugins/README.md) · [SnapStudio for Chrome and Firefox](https://snapdom.dev/snapstudio/) · [简体中文](README_CN.md)
 
 ## Why SnapDOM
 
@@ -106,21 +109,23 @@ Image, HTML and context exports use the captured state. GIF and video plugins re
 
 Products, each with its own landing page and reference:
 
-- [PDF](https://snapdom.dev/plugins/pdf/): a searchable, paginated PDF export with selectable text, links and optional form fields.
-- [Vector](https://snapdom.dev/plugins/vector/): editable SVG and Figma clipboard export.
-- [Stream](https://snapdom.dev/plugins/stream/): a live element as a canvas that repaints only what changed, for WebGL textures and video overlays.
+- [PDF](https://snapdom.dev/plugins/pdf/): a searchable, paginated PDF export with selectable text, links and optional form fields. Source: [zumerlab/snapdom-pdf](https://github.com/zumerlab/snapdom-pdf).
+- [Vector](https://snapdom.dev/plugins/vector/): editable SVG and Figma clipboard export. Source: [zumerlab/snapdom-vector](https://github.com/zumerlab/snapdom-vector).
+- [Stream](https://snapdom.dev/plugins/stream/): a live canvas for WebGL textures and video overlays. [Try the scoreboard](https://snapdom.dev/plugins/stream/#stream-demo) or see the [Stream reference](packages/stream/README.md).
 
 Toolbox: the [twelve smaller plugins](https://snapdom.dev/plugins/) are `redact-inputs`, `timestamp-overlay`, `replace-text`, `filter`, `color-tint`, `html-export`, `ascii-export`, `jxl`, `gif-export`, `video-export`, `context-export` and `agent-map`.
 
 Browser extension:
 
-- [SnapStudio](https://snapdom.dev/snapstudio/): SnapDOM and its plugins in a Chrome side panel. Click any part of a page and save it as an image, a PDF, an editable SVG, a GIF or a video, with no code. It can also show the capture as SnapDOM code to paste into your project. Free, and nothing leaves the browser.
+- [SnapStudio](https://snapdom.dev/snapstudio/): SnapDOM and its plugins in a side panel, for Chrome and Firefox. Click any part of a page and save it as an image, a PDF, an editable SVG, a GIF or a video, with no code. It can also show the capture as SnapDOM code to paste into your project. Free, and nothing leaves the browser.
 
 <p align="center">
   <a href="https://chromewebstore.google.com/detail/snapstudio/alhbgenkncnogdpfgjbldjgohhfodohm">
     <img src="https://raw.githubusercontent.com/zumerlab/snapdom/main/docs/assets/snapstudio/marquee.webp" alt="SnapStudio: capture any part of a web page. Add it to Chrome." width="80%">
   </a>
 </p>
+
+<p align="center"><a href="https://chromewebstore.google.com/detail/snapstudio/alhbgenkncnogdpfgjbldjgohhfodohm">Add to Chrome</a> · <a href="https://addons.mozilla.org/firefox/addon/snapstudio/">Add to Firefox</a></p>
 
 Tools built on SnapDOM:
 
@@ -139,7 +144,7 @@ npm i @zumer/snapdom@latest @zumer/snapdom-plugins@latest
 npm i @zumer/snapdom-pdf@latest   # or @zumer/snapdom-vector, @zumer/snapdom-stream
 ```
 
-The toolbox requires SnapDOM 3.9.0 or newer within 3.x, Stream 3.4.0, PDF and Vector 3.8.3. `@zumer/snapdom-plugins` 5.x is the toolbox of twelve smaller plugins; PDF, Vector and Stream are their own packages. All MIT, with sources under `packages/`.
+The toolbox requires SnapDOM 3.9.0 or newer within 3.x, Stream 3.4.0, PDF and Vector 3.8.3. `@zumer/snapdom-plugins` 6.x contains twelve plugins. PDF, Vector and Stream have separate npm packages. All MIT. The toolbox and Stream live under `packages/`; PDF and Vector have their own repositories, [snapdom-pdf](https://github.com/zumerlab/snapdom-pdf) and [snapdom-vector](https://github.com/zumerlab/snapdom-vector), each with its own issues.
 
 Or load it in a browser:
 
@@ -291,7 +296,7 @@ const svg = await artwork.toVector();
 copyButton.addEventListener('click', () => artwork.toFigma());
 ```
 
-Pass PDF capture settings to `pdf()` and paper, margin and download settings to `toPdf()`. `toFigma()` returns `Promise<void>` and needs the async clipboard API on HTTPS or localhost, called from a user action. Vector requires a connected source element; unsupported paint is diagnosed by the engine. See the [PDF options](packages/pdf/README.md) and the [Vector contract](packages/vector/CONTRACT.md).
+Pass PDF capture settings to `pdf()` and paper, margin and download settings to `toPdf()`. `toFigma()` returns `Promise<void>` and needs the async clipboard API on HTTPS or localhost, called from a user action. Vector requires a connected source element; unsupported paint is diagnosed by the engine. See the [PDF options](https://github.com/zumerlab/snapdom-pdf#readme) and the [Vector README](https://github.com/zumerlab/snapdom-vector#readme).
 
 ### Capture HTML strings
 
@@ -446,9 +451,11 @@ From this checkout:
 npm install
 npx playwright install
 npm test            # Chromium; test:firefox, test:webkit, or test:full for all three
+npm run test:plugins:local  # Stream, toolbox and integration tests. Set BROWSER=all for all engines.
+npm run test:plugins        # Also run ../snapdom-pdf and ../snapdom-vector with this build.
 ```
 
-Every test script runs `npm run check` (lint, types, release checks, bundle) and then the browser suite, visual demos included. Visual baselines live in `__snapshots__/`, which is not committed: on a fresh clone, record them once with `node scripts/vitest.mjs run --browser.headless` before relying on `npm test`. `npm run site` serves the docs with the local build. `npm test` never changes files; use `npm run lint:fix` to apply lint fixes. See [ARCHITECTURE.md](ARCHITECTURE.md) for implementation notes.
+The main test commands (`npm test`, `test:firefox`, `test:webkit` and `test:full`) run `npm run check` (lint, types, release checks, bundle) and then the browser suite, visual demos included. Visual baselines live in `__snapshots__/`, which is not committed: on a fresh clone, record them once with `node scripts/vitest.mjs run --browser.headless` before relying on `npm test`. `npm run site` serves the docs with the local build. `npm test` never changes files; use `npm run lint:fix` to apply lint fixes. See [ARCHITECTURE.md](ARCHITECTURE.md) for implementation notes.
 
 ## Contributors
 
@@ -476,6 +483,7 @@ Every test script runs `npm run check` (lint, types, release checks, bundle) and
 <a href="https://github.com/CHOYSEN" title="CHOYSEN"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F25995358%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="CHOYSEN"/></a>
 <a href="https://github.com/pedrocateexte" title="pedrocateexte"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F207524750%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="pedrocateexte"/></a>
 <a href="https://github.com/domialex" title="domialex"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F4694217%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="domialex"/></a>
+<a href="https://github.com/gourangasatapathyvit" title="gourangasatapathyvit"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F29521030%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="gourangasatapathyvit"/></a>
 <a href="https://github.com/stypr" title="stypr"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F6625978%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="stypr"/></a>
 <a href="https://github.com/jamalkamaladdin" title="jamalkamaladdin"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F256541632%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="jamalkamaladdin"/></a>
 <a href="https://github.com/chakki-the-potato" title="chakki-the-potato"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F50545102%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="chakki-the-potato"/></a>
@@ -488,6 +496,7 @@ Every test script runs `npm run check` (lint, types, release checks, bundle) and
 <a href="https://github.com/simon1uo" title="simon1uo"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F60037549%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="simon1uo"/></a>
 <a href="https://github.com/titoBouzout" title="titoBouzout"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F64156%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="titoBouzout"/></a>
 <a href="https://github.com/ZiuChen" title="ZiuChen"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F64892985%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="ZiuChen"/></a>
+<a href="https://github.com/laotoutou" title="laotoutou"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F21292149%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="laotoutou"/></a>
 <a href="https://github.com/adajoy" title="adajoy"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F26210079%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="adajoy"/></a>
 <a href="https://github.com/hjl12345" title="hjl12345"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170017602%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="hjl12345"/></a>
 <a href="https://github.com/siddartha018" title="siddartha018"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147021873%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="siddartha018"/></a>
@@ -498,6 +507,7 @@ Every test script runs `npm run check` (lint, types, release checks, bundle) and
 <a href="https://github.com/xiaobai-web715" title="xiaobai-web715"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F81091224%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="xiaobai-web715"/></a>
 <a href="https://github.com/miusuncle" title="miusuncle"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F7549857%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="miusuncle"/></a>
 <a href="https://github.com/rbbydotdev" title="rbbydotdev"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101137670%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="rbbydotdev"/></a>
+<a href="https://github.com/slvs26" title="slvs26"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F295205420%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="slvs26"/></a>
 <a href="https://github.com/stefanofa" title="stefanofa"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F9802152%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="stefanofa"/></a>
 <a href="https://github.com/venkateshwarreddyr" title="venkateshwarreddyr"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F51945078%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="venkateshwarreddyr"/></a>
 <a href="https://github.com/zhanghaotian2018" title="zhanghaotian2018"><img src="https://images.weserv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F169218899%3Fv%3D4%26s%3D80&amp;w=80&amp;h=80&amp;fit=cover&amp;mask=circle&amp;output=png&amp;maxage=7d" width="40" height="40" alt="zhanghaotian2018"/></a>

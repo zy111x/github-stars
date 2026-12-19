@@ -1,6 +1,6 @@
 ---
 project: python.js
-stars: 185
+stars: 184
 description: |-
     Call python code from node.js
 url: https://github.com/monkeycz/python.js

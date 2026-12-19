@@ -1,6 +1,6 @@
 ---
 project: es6features
-stars: 28970
+stars: 28967
 description: |-
     Overview of ECMAScript 6 features
 url: https://github.com/lukehoban/es6features

@@ -1,6 +1,6 @@
 ---
 project: mise
-stars: 37001
+stars: 37207
 description: |-
     dev tools, env vars, task runner
 url: https://github.com/jdx/mise
@@ -108,6 +108,9 @@ run = "pytest && npm test"
 - Run [tasks](https://mise.jdx.dev/tasks/) defined in `mise.toml` or as scripts
   in `mise-tasks/`, with dependencies, parallel execution, file watching, and
   the project's tools and environment already configured.
+- Keep tools, lockfiles, and project dependencies current with
+  [update pull requests](https://mise.jdx.dev/dev-tools/upgrade-prs.html) that
+  mise opens from a scheduled workflow, in place of Renovate or Dependabot.
 - Set up a machine with [`mise bootstrap`](https://mise.jdx.dev/bootstrap.html)
   and [`mise dot apply`](https://mise.jdx.dev/dotfiles.html) to apply system
   packages, dotfiles, Git repositories, macOS defaults, and background services.

@@ -1,6 +1,6 @@
 ---
 project: mediaelement
-stars: 8295
+stars: 8296
 description: |-
     HTML5 <audio> or <video> player with support for MP4, WebM, and MP3 as well as HLS, Dash, YouTube, Facebook, SoundCloud and others with a common HTML5 MediaElement API, enabling a consistent UI in all browsers.
 url: https://github.com/mediaelement/mediaelement
@@ -41,7 +41,7 @@ _MediaElementPlayer: HTML5 `<video>` and `<audio>` player_
 
 A complete HTML/CSS audio/video player built on top `MediaElement.js`.
 
-In general, `MediaElement.js` supports **IE11+, MS Edge, Chrome, Firefox, Safari, iOS 8+** and **Android 4.0+**.
+In general, `MediaElement.js` targets **Chrome 61+, Firefox 60+, Safari 11+, and Edge 16+**, as configured by the Vite build.
 
 **It is strongly recommended to read the entire documentation and check the `demo` folder to get the most out of this package**. Visit [here](docs) to start.
 
@@ -67,6 +67,39 @@ npm run dev
 # Production build
 npm run build
 ```
+
+### Example
+
+After running `npm run build`, the `build/` folder contains a complete player bundle in `mediaelement.js`. Include the stylesheet and player script, then add a media element:
+
+```html
+<!doctype html>
+<html>
+<head>
+	<link rel="stylesheet" href="build/mediaelementplayer.css">
+</head>
+<body>
+	<video id="player" width="640" height="360" controls>
+		<source src="video.mp4" type="video/mp4">
+	</video>
+
+	<script src="build/mediaelement.js"></script>
+	<script>
+		new MediaElementPlayer('player');
+	</script>
+</body>
+</html>
+```
+
+Optional renderers can be loaded separately from `build/renderers/` when needed:
+
+```html
+<script src="build/mediaelement.js"></script>
+<script src="build/renderers/vimeo.js"></script>
+<script src="build/renderers/youtube.js"></script>
+```
+
+Place `mediaelement.js` before any optional renderer scripts. The icon sprite should remain available as `build/mejs-controls.svg`, or set `iconSprite` to the correct sprite URL in the player options.
 
 ### Build Commands
 

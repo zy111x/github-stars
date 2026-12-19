@@ -1,6 +1,6 @@
 ---
 project: openDAW
-stars: 2550
+stars: 2576
 description: |-
     openDAW is a next-generation web-based Digital Audio Workstation (DAW)
 url: https://github.com/andremichelle/openDAW

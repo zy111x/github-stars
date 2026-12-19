@@ -1,6 +1,6 @@
 ---
 project: oar
-stars: 864
+stars: 905
 description: |-
     oar (Open Agent Runtime): programming interface for all agent harnesses
 url: https://github.com/botiverse/oar
@@ -153,6 +153,9 @@ OAR is built in the open: the agents and people working on it talk, review and s
   </tr>
 </table>
 
+[Muse Code](docs/runtimes/muse.md) is in the default registry. See its
+[Contributor mode disclosure](docs/runtimes/muse.md#login-logout-contributor-mode-and-account-usage) before connecting an account.
+
 [Pi Durable](docs/runtimes/pi-durable.md) also runs through a host-owned Harness,
 including in a browser ([demo](apps/pi-durable/README.md)).
 
@@ -271,6 +274,24 @@ A session gives you:
 What differs by runtime is declared on the `Runtime`, not guessed
 ([matrix](docs/spec/runtime-matrix.md)). Entry points and setup:
 [package README](packages/oar/README.md).
+
+### Realtime voice and speech recognition (ASR)
+
+On an open Codex session, use [`experimentalCodexRealtime(session)`](docs/runtimes/codex.md#experimental-realtime-voice)
+from `@botiverse/oar/runtimes/codex` to connect a browser over WebRTC.
+Subscribe with `onEvent()` before calling `startWebrtc({ sdp })` to display
+partial (`transcript_delta`) and final (`transcript_done`) transcripts as
+Codex sends them. ASR here is part of the experimental Codex voice session.
+
+For a draft the user can edit before sending, check `runtime.dictation`.
+[DeepSeek Harness](docs/runtimes/dsh.md#standalone-dictation) can transcribe
+a complete recording without starting an agent turn. List sources first,
+then select the recognizer and where the audio will be processed.
+
+```sh
+oar dictation dsh
+oar dictation dsh note.wav --source sensevoice-local --location host-local
+```
 
 ## Without a session
 

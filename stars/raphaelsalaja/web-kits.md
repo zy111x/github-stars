@@ -1,6 +1,6 @@
 ---
 project: web-kits
-stars: 614
+stars: 618
 description: |-
     Interface kits for the web
 url: https://github.com/raphaelsalaja/web-kits

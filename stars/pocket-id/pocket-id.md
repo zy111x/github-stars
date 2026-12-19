@@ -1,6 +1,6 @@
 ---
 project: pocket-id
-stars: 10871
+stars: 11083
 description: |-
     The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.
 url: https://github.com/pocket-id/pocket-id

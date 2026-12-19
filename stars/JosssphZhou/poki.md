@@ -1,6 +1,6 @@
 ---
 project: poki
-stars: 2577
+stars: 2837
 description: |-
     Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.
 url: https://github.com/JosssphZhou/poki
@@ -21,7 +21,7 @@ Install Poki on my iPhone from https://github.com/JosssphZhou/poki
 <!-- badges:start -->
 <p align="center">
   <a href="https://github.com/JosssphZhou/poki/stargazers"><img src="https://img.shields.io/github/stars/JosssphZhou/poki" alt="GitHub stars"></a>
-  <a href="https://github.com/JosssphZhou/poki/releases/tag/app-0.5.3"><img src="https://img.shields.io/badge/Poki_App-0.5.3-blue" alt="Poki App 0.5.3"></a>
+  <a href="https://github.com/JosssphZhou/poki/releases/tag/app-0.5.5"><img src="https://img.shields.io/badge/Poki_App-0.5.5-blue" alt="Poki App 0.5.5"></a>
   <img src="https://img.shields.io/badge/platform-iOS%20%7C%20macOS%20%7C%20Windows-lightgrey" alt="Platform: iOS, macOS and Windows">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-blue" alt="License: AGPL-3.0-only"></a>
 </p>

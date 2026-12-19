@@ -1,6 +1,6 @@
 ---
 project: stalwart
-stars: 16892
+stars: 17019
 description: |-
     All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).
 url: https://github.com/stalwartlabs/stalwart
@@ -71,6 +71,9 @@ Key features:
   - Calendaring and scheduling:
     - [CalDAV](https://datatracker.ietf.org/doc/html/rfc4791) and [CalDAV Scheduling](https://datatracker.ietf.org/doc/html/rfc6638) support.
     - [JMAP for Calendars](https://datatracker.ietf.org/doc/html/draft-ietf-jmap-calendars-32) support.
+    - Booking pages for one-on-one, collective, round-robin, group and resource meetings, with schedules, approval, reminders and self-service rescheduling.
+    - Meeting polls to find a time that works for everyone, then invite the participants to the chosen time.
+    - Video meetings with Zoom, BigBlueButton, Jitsi, MiroTalk and OpenVidu rooms created automatically for bookings and polls.
   - Contact management:
     - [CardDAV](https://datatracker.ietf.org/doc/html/rfc6352) support.
     - [JMAP for Contacts](https://datatracker.ietf.org/doc/html/rfc9610) support.
@@ -146,6 +149,7 @@ Key features:
 - **Web-based administration**:
   - Dashboard with real-time statistics and monitoring.
   - Account, domain, group and mailing list management.
+  - Booking pages, bookings and meeting polls management.
   - SMTP queue management for messages and outbound DMARC and TLS reports.
   - Report visualization interface for received DMARC, TLS-RPT and Failure (ARF) reports.
   - Configuration of every aspect of the mail server.

@@ -1,6 +1,6 @@
 ---
 project: nextjs-billing
-stars: 743
+stars: 742
 description: |-
     Next.js billing app with Lemon Squeezy
 url: https://github.com/lmsqueezy/nextjs-billing

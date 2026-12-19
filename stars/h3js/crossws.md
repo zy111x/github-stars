@@ -1,6 +1,6 @@
 ---
 project: crossws
-stars: 745
+stars: 744
 description: |-
     🔌   Cross-platform WebSocket Servers for Node.js, Deno, Bun and Cloudflare Workers.
 url: https://github.com/h3js/crossws

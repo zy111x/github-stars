@@ -1,6 +1,6 @@
 ---
 project: x-spreadsheet
-stars: 14567
+stars: 14565
 description: |-
     The project has been migrated to @wolf-table/table https://github.com/wolf-table/table
 url: https://github.com/myliang/x-spreadsheet

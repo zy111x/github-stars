@@ -1,6 +1,6 @@
 ---
 project: extension.js
-stars: 5231
+stars: 5239
 description: |-
     The cross-browser extension framework.
 url: https://github.com/extension-js/extension.js

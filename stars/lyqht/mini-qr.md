@@ -1,6 +1,6 @@
 ---
 project: mini-qr
-stars: 2472
+stars: 2480
 description: |-
     Create & scan cute qr codes easily 👾
 url: https://github.com/lyqht/mini-qr

@@ -1,6 +1,6 @@
 ---
 project: superjson
-stars: 5290
+stars: 5292
 description: |-
     Safely serialize JavaScript expressions to a superset of JSON, which includes Dates, BigInts, and more.
 url: https://github.com/ravionhq/superjson

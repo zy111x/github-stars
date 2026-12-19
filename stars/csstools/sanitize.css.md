@@ -1,6 +1,6 @@
 ---
 project: sanitize.css
-stars: 5309
+stars: 5308
 description: |-
     A best-practices CSS foundation
 url: https://github.com/csstools/sanitize.css

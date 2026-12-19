@@ -1,6 +1,6 @@
 ---
 project: chat-ui
-stars: 11073
+stars: 11080
 description: |-
     The open source codebase powering HuggingChat
 url: https://github.com/huggingface/chat-ui

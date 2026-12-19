@@ -1,6 +1,6 @@
 ---
 project: writer-computer
-stars: 1795
+stars: 1802
 description: |-
     Local-first desktop markdown editor
 url: https://github.com/joelbqz/writer-computer

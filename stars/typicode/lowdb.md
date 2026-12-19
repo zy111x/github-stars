@@ -1,6 +1,6 @@
 ---
 project: lowdb
-stars: 22575
+stars: 22579
 description: |-
     Simple and fast JSON database
 url: https://github.com/typicode/lowdb
@@ -76,6 +76,8 @@ When the process exits, it is compacted back to the data
 ```sh
 npm install lowdb
 ```
+
+Node 22 or later.
 
 ## Why lowdb
 
@@ -170,7 +172,8 @@ db.close();
 ```
 
 ```js
-// Closed at the end of the block: for a script or a test
+// Closed at the end of the block: for a script or a test.
+// `using` needs Node 24: on Node 22, call db.close()
 {
   using db = open("db.jsonl", { posts: [] });
 }

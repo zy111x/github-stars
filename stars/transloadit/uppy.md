@@ -1,6 +1,6 @@
 ---
 project: uppy
-stars: 31110
+stars: 31114
 description: |-
     The next open source file uploader for web browsers :dog: 
 url: https://github.com/transloadit/uppy
@@ -116,7 +116,7 @@ npm install @uppy/core @uppy/dashboard @uppy/tus
 ```
 
 Add CSS
-[uppy.min.css](https://releases.transloadit.com/uppy/v6.0.8/uppy.min.css),
+[uppy.min.css](https://releases.transloadit.com/uppy/v6.0.9/uppy.min.css),
 either to your HTML page’s `<head>` or include in JS, if your bundler of choice
 supports it.
 
@@ -130,7 +130,7 @@ CDN. In that case `Uppy` will attach itself to the global `window.Uppy` object.
 ```html
 <!-- 1. Add CSS to `<head>` -->
 <link
-  href="https://releases.transloadit.com/uppy/v6.0.8/uppy.min.css"
+  href="https://releases.transloadit.com/uppy/v6.0.9/uppy.min.css"
   rel="stylesheet"
 />
 
@@ -141,7 +141,7 @@ CDN. In that case `Uppy` will attach itself to the global `window.Uppy` object.
     Uppy,
     Dashboard,
     Tus,
-  } from 'https://releases.transloadit.com/uppy/v6.0.8/uppy.min.mjs'
+  } from 'https://releases.transloadit.com/uppy/v6.0.9/uppy.min.mjs'
 
   const uppy = new Uppy()
   uppy.use(Dashboard, { target: '#files-drag-drop' })

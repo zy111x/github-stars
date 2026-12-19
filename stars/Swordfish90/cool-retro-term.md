@@ -1,6 +1,6 @@
 ---
 project: cool-retro-term
-stars: 26624
+stars: 26639
 description: |-
     A good looking terminal emulator which mimics the old cathode display...
 url: https://github.com/Swordfish90/cool-retro-term

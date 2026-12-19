@@ -1,6 +1,6 @@
 ---
 project: awesome-mcp-servers
-stars: 99105
+stars: 99379
 description: |-
     A collection of MCP servers.
 url: https://github.com/punkpeye/awesome-mcp-servers

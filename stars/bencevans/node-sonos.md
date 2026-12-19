@@ -1,6 +1,6 @@
 ---
 project: node-sonos
-stars: 721
+stars: 720
 description: |-
     🔈 Sonos Media Player Interface/Client
 url: https://github.com/bencevans/node-sonos

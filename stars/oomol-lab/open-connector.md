@@ -1,6 +1,6 @@
 ---
 project: open-connector
-stars: 6382
+stars: 6421
 description: |-
     Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.
 url: https://github.com/oomol-lab/open-connector

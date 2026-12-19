@@ -1,6 +1,6 @@
 ---
 project: VanitySearch
-stars: 615
+stars: 616
 description: |-
     Bitcoin Address Prefix Finder
 url: https://github.com/JeanLucPons/VanitySearch

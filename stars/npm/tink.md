@@ -1,6 +1,6 @@
 ---
 project: tink
-stars: 2128
+stars: 2127
 description: |-
     a dependency unwinder for javascript 
 url: https://github.com/npm/tink

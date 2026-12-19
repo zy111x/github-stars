@@ -1,6 +1,6 @@
 ---
 project: GitBase
-stars: 890
+stars: 892
 description: |-
     Github Based Simple Website Framework
 url: https://github.com/qiayue/GitBase

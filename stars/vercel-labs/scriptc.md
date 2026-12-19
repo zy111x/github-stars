@@ -1,6 +1,6 @@
 ---
 project: scriptc
-stars: 6858
+stars: 6886
 description: |-
     TypeScript-to-Native Compiler
 url: https://github.com/vercel-labs/scriptc

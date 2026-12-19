@@ -1,6 +1,6 @@
 ---
 project: awesome-tuis
-stars: 21242
+stars: 21290
 description: |-
     List of projects that provide terminal user interfaces
 url: https://github.com/rothgar/awesome-tuis

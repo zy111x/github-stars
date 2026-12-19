@@ -1,6 +1,6 @@
 ---
 project: regulex
-stars: 5816
+stars: 5814
 description: |-
     :construction: Regular Expression Excited!
 url: https://github.com/CJex/regulex

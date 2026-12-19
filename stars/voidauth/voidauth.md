@@ -1,6 +1,6 @@
 ---
 project: voidauth
-stars: 2955
+stars: 2960
 description: |-
     Single Sign-On for Your Self-Hosted Universe
 url: https://github.com/voidauth/voidauth

@@ -1,6 +1,6 @@
 ---
 project: registry
-stars: 105
+stars: 106
 description: |-
     Open-source domain registry platform for modern ccTLD, gTLD, brand, and private registry operations.
 url: https://github.com/getnamingo/registry

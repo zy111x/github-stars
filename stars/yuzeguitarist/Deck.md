@@ -1,6 +1,6 @@
 ---
 project: Deck
-stars: 1543
+stars: 1561
 description: |-
     Deck is a modern, native, privacy-first clipboard manager for macOS.
 url: https://github.com/yuzeguitarist/Deck

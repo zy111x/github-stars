@@ -1,6 +1,6 @@
 ---
 project: happy-dom
-stars: 4792
+stars: 4802
 description: |-
     A JavaScript implementation of a web browser without its graphical user interface
 url: https://github.com/capricorn86/happy-dom
@@ -65,6 +65,12 @@ And much more..
     <a href="https://canonical.com/"><img alt="Canonical" width="50px" src="https://avatars.githubusercontent.com/u/53057619?s=200&v=4"></a>
     &nbsp;&nbsp;
     <a href="https://frontendmasters.com/"><img alt="Canonical" width="50px" src="https://avatars.githubusercontent.com/u/5613852?s=200&v=4"></a>
+</p>
+
+<p align="center"><b>Backers</b></p>
+
+<p align="center">
+    <a href="https://github.com/gairal"><img alt="gairal" width="40px" src="https://avatars.githubusercontent.com/u/3736928?s=200&v=4"></a>
 </p>
 
 ## Contributing

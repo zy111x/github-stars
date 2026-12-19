@@ -1,6 +1,6 @@
 ---
 project: bifrost
-stars: 10384
+stars: 10548
 description: |-
     Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.
 url: https://github.com/maximhq/bifrost
@@ -324,4 +324,5 @@ For development requirements and build instructions, see our [Development Setup 
 This project is licensed under the Apache 2.0 License - see the [LICENSE](LICENSE) file for details.
 
 Built with ❤️ by [Maxim](https://github.com/maximhq)
+
 

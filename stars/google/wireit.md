@@ -1,6 +1,6 @@
 ---
 project: wireit
-stars: 6438
+stars: 6439
 description: |-
     Wireit upgrades your npm/pnpm/yarn scripts to make them smarter and more efficient.
 url: https://github.com/google/wireit
@@ -466,11 +466,15 @@ set the `wireit.<script>.clean` property to one of these values:
 In _watch_ mode, Wireit monitors all `files` of a script, and all `files` of its
 transitive dependencies, and when there is a change, it re-runs only the
 affected scripts. To enable watch mode, first ensure that the
-[`files`](#input-and-output-files) array is defined, and then run:
+[`files`](#input-and-output-files) array is defined. In a POSIX shell, run:
 
 ```sh
 WIREIT_WATCH=true npm run <script>
 ```
+
+In PowerShell, run `$env:WIREIT_WATCH = 'true'` before running your npm
+command. To turn off watch mode for later commands in the same session, run
+`Remove-Item Env:WIREIT_WATCH`.
 
 The benefit of Wireit's watch mode over the built-in watch modes of Node and other programs are:
 
@@ -894,7 +898,7 @@ The following properties can be set inside `wireit.<script>` objects in
 | `env`                     | `Record<string, string \| object>` | `false`                 | [Environment variables](#environment-variables) to set when running this command, or that are external and affect the behavior. |
 | `env[i].external`         | `true \| undefined`                | `undefined`             | `true` if an [environment variable](#environment-variables) is set externally and affects the script's behavior.                |
 | `env[i].default`          | `string \| undefined`              | `undefined`             | Default value to use when an external [environment variable](#environment-variables) is not provided.                           |
-| `service`                 | `boolean`                          | `false`                 | [Whether this script is long-running, e.g. a server](#cleaning-output).                                                         |
+| `service`                 | `boolean \| object`                | `false`                 | [Whether this script is long-running, e.g. a server](#services).                                                                |
 | `packageLocks`            | `string[]`                         | `['package-lock.json']` | [Names of package lock files](#package-locks).                                                                                  |
 | `description`             | `string`                           | `undefined`             | A human-readable description of what this script does. Wireit does not use it.                                                  |
 
@@ -1016,8 +1020,9 @@ Here are some things you might especially like about Wireit:
   services. Just add a single `uses:` line to your workflows.
 
 - **Watch any script**. Want to automatically re-run your build and tests
-  whenever you make a change? Type `npm test --watch`. Any script you've
-  configured using Wireit can be watched by typing `--watch` after it.
+  whenever a watched file changes? In a POSIX shell, type
+  `WIREIT_WATCH=true npm test`. See [Watch mode](#watch-mode) for PowerShell
+  instructions.
 
 - **Great for single packages and monorepos**. Wireit has no opinion about how
   your packages are arranged. It works great with single packages, because you

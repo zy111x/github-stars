@@ -1,6 +1,6 @@
 ---
 project: coolify
-stars: 68233
+stars: 68470
 description: |-
     An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
 url: https://github.com/coollabsio/coolify
@@ -250,6 +250,7 @@ Thank you for your support!
 <a href="https://hetscale.com/go/coolify?utm_source=coolify.io&utm_medium=sponsor"><img width="60px" alt="Hetscale" src="https://cdn.coollabs.io/sponsors/hetscale.svg"/></a>
 <a href="https://n8n.io/?utm_source=coolify.io"><img width="60px" alt="n8n" src="https://cdn.coollabs.io/sponsors/n8n.jpg"/></a>
 <a href="https://wrightagency.co/?utm_source=coolify.io"><img width="60px" alt="Wright Agency" src="https://cdn.coollabs.io/sponsors/wrightagency.png"/></a>
+<a href="https://dawarich.app/?utm_source=coolify.io"><img width="60px" alt="Dawarich" src="https://cdn.coollabs.io/sponsors/dawarich.png"/></a>
 
 ...and many more at [GitHub Sponsors](https://github.com/sponsors/coollabsio)
 

@@ -1,6 +1,6 @@
 ---
 project: remocn
-stars: 2174
+stars: 2257
 description: |-
     Production-ready animations, transitions, backgrounds, and scenes for Remotion
 url: https://github.com/Remocn/remocn

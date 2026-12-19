@@ -1,6 +1,6 @@
 ---
 project: fedify
-stars: 1041
+stars: 1039
 description: |-
     ActivityPub server framework in TypeScript
 url: https://github.com/fedify-dev/fedify
@@ -238,8 +238,8 @@ financial contributors:[^2]
 
 ### Sponsors
 
-- [<img src="https://images.opencollective.com/magicpagesco/avatar/64.png" width="32" height="32"> magicpages.co](https://magicpages.co)
 - [<img src="https://images.opencollective.com/hongminhee/avatar/64.png" width="32" height="32"> Hong Minhee \(洪 民憙\)](https://hongminhee.org/)
+- [<img src="https://images.opencollective.com/magicpagesco/avatar/64.png" width="32" height="32"> magicpages.co](https://magicpages.co)
 
 ### Supporters
 
@@ -252,17 +252,34 @@ financial contributors:[^2]
 
 ### Backers
 
-Encyclia, Robin Riley, Evan Prodromou, box464, taye, malte, okin, yamanoku, Rafael Goulart, Andy Piper, Sungjoon Moon
+Encyclia, Robin Riley, Evan Prodromou, box464, taye, malte, okin, yamanoku, Rafael Goulart, Andy Piper, paperbox, JeongHoon Byun, Sungjoon Moon
 
 ### One-time donations
 
-Robin Riley, malte, Nils Bergmann, Markus P, Rameez, nyanrus, Guest, Guest, 1, Guest, Guest, Guest, Guest, Guest, Guest, Guest, Guest, Guest, 1, 1, Wil
+Hong Minhee (洪 民憙), Robin Riley, malte, Nils Bergmann, Markus P, darkenpeng, notJoon, Rameez, nyanrus, Guest, Guest, 1, Guest, Guest, Guest, Guest, Guest, Guest, Guest, Guest, Guest, 1, 1, Wil
 
 <!-- /DO NOT EDIT -->
 
 <!-- cSpell: enable -->
 
 <!-- hongdown-enable -->
+
+### Sovereign Tech Fund
+
+[<img src="https://fedify.dev/logos/sovereign-tech.svg" alt="Sovereign Tech Agency" width="132" height="42">][Sovereign Tech Fund]
+
+Fedify received investment in 2025–2026 from the [Sovereign Tech Fund], a
+program run by the Sovereign Tech Agency.
+
+[Sovereign Tech Fund]: https://www.sovereign.tech/tech/fedify
+
+### Blacksmith
+
+[<img src="https://fedify.dev/logos/blacksmith.svg" alt="Blacksmith" width="152" height="36">][Blacksmith]
+
+[Blacksmith] covers Fedify's CI build minutes.
+
+[Blacksmith]: https://www.blacksmith.sh/
 
 ### Become a sponsor
 

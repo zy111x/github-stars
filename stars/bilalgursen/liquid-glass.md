@@ -1,6 +1,6 @@
 ---
 project: liquid-glass
-stars: 6401
+stars: 7318
 description: |-
     Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.
 url: https://github.com/bilalgursen/liquid-glass

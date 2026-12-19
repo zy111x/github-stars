@@ -1,6 +1,6 @@
 ---
 project: vsr
-stars: 254
+stars: 255
 description: |-
     a feature-rich, npm-compatible package registry
 url: https://github.com/vltpkg/vsr

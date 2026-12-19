@@ -1,6 +1,6 @@
 ---
 project: svg-term-cli
-stars: 4250
+stars: 4249
 description: |-
     Share terminal sessions via SVG and CSS
 url: https://github.com/marionebl/svg-term-cli

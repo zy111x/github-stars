@@ -744,8 +744,15 @@ Set `protocol: 2` to skip RESP3.
 and is only valid with `protocol: 3`:
 
 - **`"legacy"`** (default): RESP2-compatible shapes — maps as flat
-  `[key, value, ...]` arrays, doubles as strings. Identical across both protocols.
+  `[key, value, ...]` arrays, doubles as strings. Commands with a native
+  ioredis API reply identically across both protocols.
 - **`"resp3"`**: maps as plain objects, doubles as numbers.
+
+Module commands sent through `call()`, such as `FT.*` and `JSON.*`, have no
+native ioredis API and return what the server sends. The server sends a
+different structure for them under RESP3, which the type conversion cannot
+turn back into the RESP2 layout, so their replies can differ between the two
+protocols. To keep the ioredis 5 shape for these commands, use `protocol: 2`.
 
 ```javascript
 const redis = new Redis({ protocol: 3, replyMapping: "resp3" });
@@ -856,23 +863,20 @@ const stream = redis.hscanStream("myhash", {
 You can learn more from the [Redis documentation](http://redis.io/commands/scan).
 
 **Useful Tips**
-It's pretty common that doing an async task in the `data` handler. We'd like the scanning process to be paused until the async task to be finished. `Stream#pause()` and `Stream#resume()` do the trick. For example if we want to migrate data in Redis to MySQL:
+
+When migrating keys to MySQL, wait for each batch to finish before processing the next one.
+The stream's `end` event only means that all batches have been read, not that asynchronous
+work in a `data` handler has finished. Use `for await...of` to wait for the final batch too:
 
 ```javascript
-const stream = redis.scanStream();
-stream.on("data", (resultKeys) => {
-  // Pause the stream from scanning more keys until we've migrated the current keys.
-  stream.pause();
-
-  Promise.all(resultKeys.map(migrateKeyToMySQL)).then(() => {
-    // Resume the stream here.
-    stream.resume();
-  });
-});
-
-stream.on("end", () => {
+async function migrateKeys() {
+  for await (const resultKeys of redis.scanStream()) {
+    await Promise.all(resultKeys.map(migrateKeyToMySQL));
+  }
   console.log("done migration");
-});
+}
+
+migrateKeys().catch(console.error);
 ```
 
 ## Auto-reconnect
@@ -908,7 +912,14 @@ This behavior can be disabled by setting the `autoResubscribe` option to `false`
 And if the previous connection has some unfulfilled commands (most likely blocking commands such as `brpop` and `blpop`),
 the client will resend them when reconnected. This behavior can be disabled by setting the `autoResendUnfulfilledCommands` option to `false`.
 
-By default, all pending commands will be flushed with an error every 20 retry attempts. That makes sure commands won't wait forever when the connection is down. You can change this behavior by setting `maxRetriesPerRequest`:
+By default, ioredis allows 20 retries before rejecting queued commands with
+`MaxRetriesPerRequestError`. This limit applies to the whole queue. A command
+added during an outage can therefore get fewer retries. The client keeps
+reconnecting as long as `retryStrategy` returns a number.
+
+For example, with `maxRetriesPerRequest: 1`, if the initial connection and
+the first retry both fail, ioredis rejects the queued commands before the
+second retry.
 
 ```javascript
 const redis = new Redis({
@@ -916,7 +927,9 @@ const redis = new Redis({
 });
 ```
 
-Set maxRetriesPerRequest to `null` to disable this behavior, and every command will wait forever until the connection is alive again (which is the default behavior before ioredis v4).
+Set `maxRetriesPerRequest` to `null` to disable this limit (the default before
+ioredis v4). Commands can still time out if you set `commandTimeout` or fail
+if the client stops reconnecting.
 
 ### Blocking Command Timeout
 

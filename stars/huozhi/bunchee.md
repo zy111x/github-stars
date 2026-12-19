@@ -1,6 +1,6 @@
 ---
 project: bunchee
-stars: 1407
+stars: 1414
 description: |-
     Zero config bundler for npm packages
 url: https://github.com/huozhi/bunchee
@@ -38,12 +38,7 @@ By using the standard `exports` configuration as the single source of truth, **b
 npm install --save-dev bunchee typescript
 ```
 
-> [!NOTE]
-> TypeScript 7+ compiles natively and its `typescript` package no longer ships the JavaScript compiler API used for generating type declarations. If you're on TypeScript 7 or above, also install the official compat API package [`@typescript/typescript6`](https://www.npmjs.com/package/@typescript/typescript6) and `bunchee` will pick it up automatically:
->
-> ```sh
-> npm install --save-dev @typescript/typescript6
-> ```
+Type declarations are generated with the `tsc` of the TypeScript version your project installs, 5, 6 or 7.
 
 ### Configuration
 
@@ -382,6 +377,8 @@ A command to be executed after a build is successful can be specified using the 
 ```sh
 bunchee --watch --success "node ./dist/index.js"
 ```
+
+In watch mode, the command runs after the first build and again after each successful rebuild. If it is still running, for example a server, it is stopped first.
 
 #### Prepare Package
 

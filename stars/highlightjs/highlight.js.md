@@ -1,6 +1,6 @@
 ---
 project: highlight.js
-stars: 25035
+stars: 25034
 description: |-
     JavaScript syntax highlighter with language auto-detection and zero dependencies.
 url: https://github.com/highlightjs/highlight.js
@@ -46,7 +46,6 @@ detection.
 - [Supported Languages](#supported-languages)
 - [Custom Usage](#custom-usage)
   - [Using custom HTML](#using-custom-html)
-  - [Using with Vue.js](#using-with-vuejs)
   - [Using Web Workers](#using-web-workers)
 - [Importing the Library](#importing-the-library)
   - [Node.js CommonJS Modules / `require`](#nodejs-commonjs-modules--require)
@@ -203,21 +202,6 @@ div.code {
 ```
 
 
-### Using with Vue.js
-
-See [highlightjs/vue-plugin](https://github.com/highlightjs/vue-plugin) for a simple Vue plugin that works great with Highlight.js.
-
-An example of `vue-plugin` in action:
-
-```html
-  <div id="app">
-    <!-- bind to a data property named `code` -->
-    <highlightjs autodetect :code="code" />
-    <!-- or literal code works as well -->
-    <highlightjs language='javascript' code="var x = 5;" />
-  </div>
-```
-
 ### Using Web Workers
 
 You can run highlighting inside a web worker to avoid freezing the browser
@@ -370,28 +354,38 @@ r.js -o name=hljs paths.hljs=/path/to/highlight out=highlight.js
 ### Fetch via CDN
 
 A prebuilt version of Highlight.js bundled with many common languages is hosted by several popular CDNs.
-When using Highlight.js via CDN you can use Subresource Integrity for additional security.  For details
-see [DIGESTS.md](https://github.com/highlightjs/cdn-release/blob/main/DIGESTS.md).
+
+#### Subresource Integrity
+
+To let the browser verify a CDN script before running it, copy the SHA-384 digest
+for that exact file from [DIGESTS.md](https://github.com/highlightjs/cdn-release/blob/main/DIGESTS.md).
+Select the tag matching your script version in the CDN repository first.
+Replace the placeholder below with the full digest, including `sha384-`:
+
+```html
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/highlight.min.js"
+        integrity="HASHGOESHERE" crossorigin="anonymous"></script>
+```
 
 #### cdnjs ([link](https://cdnjs.com/libraries/highlight.js))
 
 ##### Common JS <!-- omit in toc -->
 
 ```html
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/styles/default.min.css">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/highlight.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/styles/default.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/highlight.min.js"></script>
 <!-- and it's easy to individually load additional languages -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/languages/go.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/languages/go.min.js"></script>
 ```
 
 ##### ES6 Modules <!-- omit in toc -->
 
 ````html
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/styles/dark.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/styles/dark.min.css">
 <script type="module">
-import hljs from 'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/es/highlight.min.js';
+import hljs from 'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/es/highlight.min.js';
 //  and it's easy to individually load additional languages
-import go from 'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/es/languages/go.min.js';
+import go from 'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/es/languages/go.min.js';
 hljs.registerLanguage('go', go);
 </script>
 
@@ -403,20 +397,20 @@ hljs.registerLanguage('go', go);
 ##### Common JS <!-- omit in toc -->
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.12.0/build/styles/default.min.css">
-<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.12.0/build/highlight.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/styles/default.min.css">
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/highlight.min.js"></script>
 <!-- and it's easy to individually load additional languages -->
-<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.12.0/build/languages/go.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/languages/go.min.js"></script>
 ```
 
 ##### ES6 Modules <!-- omit in toc -->
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.12.0/build/styles/default.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/styles/default.min.css">
 <script type="module">
-import hljs from 'https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.12.0/build/es/highlight.min.js';
+import hljs from 'https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/es/highlight.min.js';
 //  and it's easy to individually load additional languages
-import go from 'https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.12.0/build/es/languages/go.min.js';
+import go from 'https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/es/languages/go.min.js';
 hljs.registerLanguage('go', go);
 </script>
 ```
@@ -426,20 +420,20 @@ hljs.registerLanguage('go', go);
 ##### Common JS <!-- omit in toc -->
 
 ```html
-<link rel="stylesheet" href="https://unpkg.com/@highlightjs/cdn-assets@11.12.0/styles/default.min.css">
-<script src="https://unpkg.com/@highlightjs/cdn-assets@11.12.0/highlight.min.js"></script>
+<link rel="stylesheet" href="https://unpkg.com/@highlightjs/cdn-assets@11.13.0/styles/default.min.css">
+<script src="https://unpkg.com/@highlightjs/cdn-assets@11.13.0/highlight.min.js"></script>
 <!-- and it's easy to individually load additional languages -->
-<script src="https://unpkg.com/@highlightjs/cdn-assets@11.12.0/languages/go.min.js"></script>
+<script src="https://unpkg.com/@highlightjs/cdn-assets@11.13.0/languages/go.min.js"></script>
 ```
 
 ##### ES6 Modules <!-- omit in toc -->
 
 ```html
-<link rel="stylesheet" href="https://unpkg.com/@highlightjs/cdn-assets@11.12.0/styles/default.min.css">
+<link rel="stylesheet" href="https://unpkg.com/@highlightjs/cdn-assets@11.13.0/styles/default.min.css">
 <script type="module">
-import hljs from 'https://unpkg.com/@highlightjs/cdn-assets@11.12.0/es/highlight.min.js';
+import hljs from 'https://unpkg.com/@highlightjs/cdn-assets@11.13.0/es/highlight.min.js';
 //  and it's easy to individually load & register additional languages
-import go from 'https://unpkg.com/@highlightjs/cdn-assets@11.12.0/es/languages/go.min.js';
+import go from 'https://unpkg.com/@highlightjs/cdn-assets@11.13.0/es/languages/go.min.js';
 hljs.registerLanguage('go', go);
 </script>
 ```
@@ -513,7 +507,7 @@ for details.
 The official website for the library is <https://highlightjs.org/>.
 
 Further in-depth documentation for the API and other topics is at
-<http://highlightjs.readthedocs.io/>.
+<https://highlightjs.readthedocs.io/>.
 
 A list of the Core Team and contributors can be found in the [CONTRIBUTORS.md][8] file.
 

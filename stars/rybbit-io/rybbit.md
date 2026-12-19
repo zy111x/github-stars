@@ -1,6 +1,6 @@
 ---
 project: rybbit
-stars: 13470
+stars: 13506
 description: |-
     🐸 Rybbit - open-source and privacy-friendly alternative to Google Analytics that is 10x more intuitive.
 url: https://github.com/rybbit-io/rybbit

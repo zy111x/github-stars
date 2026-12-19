@@ -1,6 +1,6 @@
 ---
 project: eslint-plugin-unicorn
-stars: 5304
+stars: 5306
 description: |-
     More than 300 powerful ESLint rules
 url: https://github.com/sindresorhus/eslint-plugin-unicorn

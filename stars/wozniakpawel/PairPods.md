@@ -1,6 +1,6 @@
 ---
 project: PairPods
-stars: 872
+stars: 879
 description: |-
     Free and open source app to share audio on macOS
 url: https://github.com/wozniakpawel/PairPods
@@ -61,7 +61,7 @@ PairPods is a macOS menubar app that lets you share audio between multiple Bluet
 ## Requirements
 
 - macOS 13.5 (Ventura) or later
-- Both Apple and Intel silicon are supported
+- Apple silicon and Intel Macs are both supported
 - Two or more compatible Bluetooth audio devices
 
 ## Installation
@@ -75,7 +75,8 @@ brew install --cask pairpods
 ```
 
 ### Updates
-Please note that PairPods uses Sparkle to check for and notify you of new updates automatically. Homebrew does not provide update notifications.
+
+PairPods checks for new versions itself and offers to install them, however you installed it. You can turn this off with "Automatic Updates" in the menu.
 
 ### Manual Installation
 
@@ -97,7 +98,7 @@ Please note that PairPods uses Sparkle to check for and notify you of new update
 
 1. Prerequisites:
    - macOS 15.0 (Sequoia) or later
-   - Xcode 16.0 or later
+   - Xcode 26 or later
 
 2. Clone the repository
 ```bash
@@ -107,6 +108,8 @@ git clone https://github.com/wozniakpawel/PairPods.git
 3. Open PairPods.xcodeproj in Xcode
 
 4. Build and run the project (⌘R)
+
+`make all` runs the same format, lint, build and test checks as CI. See the [Contributing Guidelines](CONTRIBUTING.md) for the tools it needs.
 
 ## Known Limitations
 

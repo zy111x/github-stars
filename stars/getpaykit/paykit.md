@@ -1,6 +1,6 @@
 ---
 project: paykit
-stars: 1080
+stars: 1081
 description: |-
     Build Stripe billing without the glue code. Products in code, webhooks handled, billing state in your app.
 url: https://github.com/getpaykit/paykit

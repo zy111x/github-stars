@@ -1,6 +1,6 @@
 ---
 project: tailnet-do
-stars: 289
+stars: 290
 description: |-
     Put a Cloudflare Durable Object on your Tailscale tailnet
 url: https://github.com/littledivy/tailnet-do

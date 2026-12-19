@@ -1,6 +1,6 @@
 ---
 project: Tsuki
-stars: 32
+stars: 35
 description: |-
     🌙 TypeScript on Hono: NestJS-style decorators, DI, modules. Tsuki (moon) ↔ Hono (flame).
 url: https://github.com/Innei/Tsuki

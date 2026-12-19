@@ -1,8 +1,8 @@
 ---
 project: react-native-web
-stars: 22186
+stars: 22199
 description: |-
-    Cross-platform React UI packages
+    React Native components and APIs for the web
 url: https://github.com/react/react-native-web
 ---
 

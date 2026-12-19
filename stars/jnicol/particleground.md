@@ -1,6 +1,6 @@
 ---
 project: particleground
-stars: 2148
+stars: 2147
 description: |-
     A jQuery plugin for snazzy background particle systems
 url: https://github.com/jnicol/particleground

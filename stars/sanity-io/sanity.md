@@ -1,6 +1,6 @@
 ---
 project: sanity
-stars: 6423
+stars: 6426
 description: |-
     Sanity Studio – Rapidly configure content workspaces powered by structured content
 url: https://github.com/sanity-io/sanity

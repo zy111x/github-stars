@@ -1,6 +1,6 @@
 ---
 project: Ice
-stars: 30204
+stars: 30264
 description: |-
     Powerful menu bar manager for macOS
 url: https://github.com/jordanbaird/Ice

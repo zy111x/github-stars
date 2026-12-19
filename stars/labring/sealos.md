@@ -1,6 +1,6 @@
 ---
 project: sealos
-stars: 18429
+stars: 18432
 description: |-
     Deploy real projects from GitHub or your AI coding agent, then keep them running with AI-powered operations.
 url: https://github.com/labring/sealos

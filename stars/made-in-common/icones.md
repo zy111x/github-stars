@@ -1,9 +1,9 @@
 ---
 project: icones
-stars: 7650
+stars: 7672
 description: |-
     ⚡️ Icon Explorer with Instant searching, powered by Iconify
-url: https://github.com/antfu-collective/icones
+url: https://github.com/made-in-common/icones
 ---
 
 <h1 align="center">

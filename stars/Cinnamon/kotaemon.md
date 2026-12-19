@@ -1,6 +1,6 @@
 ---
 project: kotaemon
-stars: 25966
+stars: 25977
 description: |-
     An open-source RAG-based tool for chatting with your documents.
 url: https://github.com/Cinnamon/kotaemon

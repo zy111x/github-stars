@@ -55,7 +55,7 @@ You can check how config works at our playground: [`browsersl.ist`](https://brow
 
 ---
 
-<img src="https://cdn.evilmartians.com/badges/logo-no-label.svg" alt="" width="22" height="16" />  Browserslist is built by <b><a href="https://evilmartians.com/">Evil Martians</a></b>, an American design and engineering consultancy for <b>developer tools, AI, and cybersecurity startups</b>.
+<img src="https://cdn.evilmartians.com/badges/logo-no-label.svg" alt="" width="22" height="16" />  Browserslist is built by <b><a href="https://evilmartians.com/">Evil Martians</a></b>, an American design and engineering consultancy for startups. Evil Martians do FDE for Decagon, help bolt.new scale, and run LLM benchmarks for the Rails Foundation.
 
 ---
 
@@ -707,6 +707,18 @@ with [environment variables]:
   ```sh
   BROWSERSLIST_ENV="development" npx vite build
   ```
+
+- `BROWSERSLIST_NOW` with an ISO date to use as the current time for
+  `last N years`, `since`, `maintained node versions`, and Baseline queries
+  without an explicit date or year.
+
+  ```sh
+  BROWSERSLIST_NOW=2023-10-31T00:00:00Z npx browserslist "last 6 years"
+  BROWSERSLIST_NOW=2023-10-31T00:00:00Z vite build
+  ```
+
+  This uses the installed browser data. It does not restore historical usage
+  statistics or change `last N versions` queries.
 
 - `BROWSERSLIST_STATS` with path to the custom usage data
   for `> 1% in my stats` query.

@@ -1,8 +1,8 @@
 ---
 project: AstrBot
-stars: 48342
+stars: 48596
 description: |-
-    AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨
+    AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨
 url: https://github.com/AstrBotDevs/AstrBot
 ---
 

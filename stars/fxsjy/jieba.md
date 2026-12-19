@@ -1,6 +1,6 @@
 ---
 project: jieba
-stars: 35269
+stars: 35273
 description: |-
     结巴中文分词
 url: https://github.com/fxsjy/jieba
