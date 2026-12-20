@@ -1,6 +1,6 @@
 ---
 project: hackingtool
-stars: 82651
+stars: 82805
 description: ALL IN ONE Hacking Tool For Hackers
 url: https://github.com/Z4nzu/hackingtool
 ---

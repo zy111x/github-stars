@@ -1,6 +1,6 @@
 ---
 project: shot-easy-website
-stars: 1169
+stars: 1168
 description: Free, open-source browser tools for screenshots, images, PDFs, QR codes and documents — everything runs locally in your browser, no uploads, no sign-up. Available in 14 languages.
 url: https://github.com/CH563/shot-easy-website
 ---
@@ -89,6 +89,17 @@ GEO and trust content
 Run the offline checks with `npm run test:geo`. With the dev server running, use `GEO_BASE_URL=http://127.0.0.1:4321 npm run test:geo` to also check server-rendered HTML for all supported locales. After a production build, set `GEO_CHECK_BUILD=1` to include sitemap and generated trust-page checks. Use Node 24 as specified in `package.json`, `.nvmrc`, and `.node-version`.
 
 The privacy disclosure reflects source-configured services. The live GTM container, advertising consent settings, retention settings, and jurisdiction-specific obligations still require operator review; changing this page does not itself establish legal compliance.
+
+Optional tool ratings
+---------------------
+
+Voting is off by default. The homepage summarizes the maintainer’s estimates from historical email feedback separately. Never use those estimates to initialize votes or generate JSON-LD.
+
+To enable new votes on a deployment, set both server-only variables in `.env.example` for ratings. The token must belong to a dedicated **private** Vercel Blob store. Keep preview and production data separate. Without both settings, the site skips reads, omits the voting controls and returns 404 for rating submissions.
+
+After a successful tool action, a visitor can rate the app from one to five stars. Translations share a canonical tool key. The server stores per-tool counts and sums, plus daily keyed digests to reduce duplicate submissions. On the first successful vote of each UTC day it discards the previous day's digests. The visible score and `aggregateRating` come from the same totals. Other server instances may take up to five minutes to refresh their caches.
+
+Run `node --test tests/ratings.test.mjs tests/tool-success.test.mjs` for isolated checks with simulated storage. No live votes are needed.
 
 Environment variables
 ---------------------

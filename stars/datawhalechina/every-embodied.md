@@ -1,6 +1,6 @@
 ---
 project: every-embodied
-stars: 4737
+stars: 4803
 description: 仅需Python基础，从0构建自己的具身智能机器人；从0逐步构建VLA/OpenVLA/SmolVLA/Pi0， 深入理解具身智能
 url: https://github.com/datawhalechina/every-embodied
 ---
@@ -153,6 +153,18 @@ Isaac Lab 官方仿真 · 柔性布料 · 观看视频
 **NimCritic：机器人过程奖励**  
 作者演示 · 视频与进度曲线 · 观看演示
 
+  
+**AIRBOT P7 × Force-VLA 水墨画《深山藏古寺》**  
+Isaac Sim 四机位书房 · 倾斜翘曲画板力控作画 · 观看视频
+
+  
+**AIRBOT P7 真机多色水墨书签**  
+真机实拍 · 多色运笔、涡旋洗笔与三视角闭环 · 观看视频
+
+  
+**TuntunClaw 囤囤钳真机实物版**  
+真机实拍 · NERO 七轴 + RDK X5 单板取送归位 · 观看视频
+
 ### ⭐ 欢迎点点 Star 共同构建具身智能开源生态 ❤️
 
 具身智能（Embodied AI）是通往通用人工智能（AGI）的关键钥匙。
@@ -220,6 +232,10 @@ GR00T N1.5 家庭长时序操作，四视角，195 秒
 🔥 News & Highlights
 --------------------
 
+-   **\[2026-12-13\]** 更新 OpenClaw 家庭物资助手（囤囤钳 TuntunClaw）：新增 **松灵 NERO 7 轴 + 地瓜 RDK X5 单板全脱机**实物现场版真机演示视频（42 s）、6 步连续取送归位视频帧序列、DDC 2026 展台 AI 7 分区视觉标点与 1:1 MuJoCo 数字孪生对照。
+    
+-   **\[2026-12-13\]** 新增 AIRBOT P7 × Force-VLA 水墨绘画与 500 Hz 导纳力控实战：完整开源 AIRBOT P7 真机多色宣纸作画与三视角洗笔实拍序列、7-DoF 视觉版与 14-D 力觉版 $\\pi\_{0.5}$ 权重（Datawhale Hugging Face）、223 MB 自包含 3D CAD 与书房资产包、3 点/5 点触纸 Z 平面标定与 500 Hz 导纳源码、RealSense D435i 双相机复现指南及四机位书房《深山藏古寺》仿真视频。
+    
 -   **\[2026-11-13\]** 新增 NimCritic 与机器人过程奖励：配合官方视频与交互示例，理解进度预测、失败回退、奖励塑形和相关模型。
     
 -   **\[2026-11-13\]** 新增 Ego2Robot 第一视角视频转机器人数据：结合官方视频讲解动作重定向、机械臂合成、质量筛选和真实机器人实验。
@@ -391,6 +407,10 @@ Past News
 📽️视频教程
 -------
 
+AIRBOT P7 × Force-VLA 水墨绘画与导纳力控：真机多色作画与三视角洗笔实拍（44s） · 《深山藏古寺》四机位书房仿真（49s） · 实时力控遥测 HUD · 完整源码与权重教程
+
+TuntunClaw 囤囤钳真机实物版（NERO 7 轴 + 地瓜 RDK X5）：真机连续取送归位与展台实拍（42s） · 视频关键帧序列与脱机部署教程
+
 G0.5 × 机器人弹琴：《我爱你，中国》音乐室成片 · 钢琴移位续弹视频 · 开源复现教程
 
 Habitat导航基础复现： https://www.datawhale.cn/learn/content/258/6154
@@ -499,7 +519,7 @@ LIBERO、SimplerENV、Ego2Robot 第一视角视频转机器人数据
 
 **10\. VLA 大模型**
 
-RoboAPI 云端动作模型与仿真实测、SmolVLA 训练和部署、OpenVLA部署、DiT4DiT-LIBERO 训练与评估、RT-1 / RT-2 / RT-X 论文解读与代码分析、EventVLA 视觉证据记忆、WALL-OSS 开源 VLA 模型、WALL-X 工程框架导航、3DVLA 三维空间实例增强 VLA、PhysBrain 1.0 物理常识增强 VLA、PRTS 强化学习原生 VLA、Galaxea G0.5 自回归 VLA、Dexora 高自由度双臂灵巧 VLA、LWD 真机机群强化学习、VisualThink-VLA 视觉证据推理、Agentic-VLA 在线适应、Dexbotic-RLinf 工程化 VLA 后训练、DM0.5 高性能推理与 OpenDM、EVA-Client 真机部署与评测、TurboVLA 轻量 VLA 精读 、SmolWAM 轻量世界动作模型
+AIRBOT P7 × Force-VLA 水墨绘画与导纳力控实战、RoboAPI 云端动作模型与仿真实测、SmolVLA 训练和部署、OpenVLA部署、DiT4DiT-LIBERO 训练与评估、RT-1 / RT-2 / RT-X 论文解读与代码分析、EventVLA 视觉证据记忆、WALL-OSS 开源 VLA 模型、WALL-X 工程框架导航、3DVLA 三维空间实例增强 VLA、PhysBrain 1.0 物理常识增强 VLA、PRTS 强化学习原生 VLA、Galaxea G0.5 自回归 VLA、Dexora 高自由度双臂灵巧 VLA、LWD 真机机群强化学习、VisualThink-VLA 视觉证据推理、Agentic-VLA 在线适应、Dexbotic-RLinf 工程化 VLA 后训练、DM0.5 高性能推理与 OpenDM、EVA-Client 真机部署与评测、TurboVLA 轻量 VLA 精读 、SmolWAM 轻量世界动作模型
 
 ✅
 
@@ -528,6 +548,12 @@ VLN概念基础、ETPNav、NBS 主动感知路径规划
 关键内容
 
 状态
+
+**OpenClaw 家庭物资助手（囤囤钳 TuntunClaw）**
+
+专题首页、OpenClaw 与飞书接入、库存与多维表格同步、实物现场版与真机演示
+
+✅
 
 **星海图 G0.5 仿真复现专题**
 

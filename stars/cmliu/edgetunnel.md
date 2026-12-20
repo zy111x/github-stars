@@ -1,6 +1,6 @@
 ---
 project: edgetunnel
-stars: 50719
+stars: 51001
 description: edgetunnel2 VLESS/Trojan/SS 多功能面板
 url: https://github.com/cmliu/edgetunnel
 ---
@@ -156,7 +156,7 @@ Warning
 
 `https://cloudflare-error-page-3th.pages.dev`
 
-默认主页伪装地址（可填写网页 URL 或 `1101`）
+默认主页伪装地址（可填写网页 URL）
 
 **GO2SOCKS5**
 

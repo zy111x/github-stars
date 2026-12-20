@@ -1,6 +1,6 @@
 ---
 project: Scrapling
-stars: 109236
+stars: 109964
 description: 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
 url: https://github.com/D4Vinci/Scrapling
 ---
@@ -70,6 +70,8 @@ Also offers DISCOUNTED AI models - Claude, GPT, GEMINI & more up to 71% off.
 **Evomi** : residential proxies from $0.49/GB. Scraping browser with fully spoofed Chromium, residential IPs, auto CAPTCHA solving, and anti-bot bypass.  
 **Scraper API for hassle-free results. MCP and N8N integrations are available.**
 
+Resolvr: Scraping at scale means CAPTCHAs at scale. Resolvr solves reCAPTCHA and Cloudflare challenges on real devices through one API. Free beta access is available now.
+
 String: web search and fetch for AI agents. 99.8% success on 100 bot-protected sites, first of 17 APIs in our own benchmark.
 
 Read a full review of Scrapling on The Web Scraping Club (Nov 2025), the #1 newsletter dedicated to Web Scraping.
@@ -77,8 +79,6 @@ Read a full review of Scrapling on The Web Scraping Club (Nov 2025), the #1 news
 Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code SCRAPLING10: 10% off residential proxies.
 
 LundProxy: Stop paying per GB. Unlimited residential traffic, 100M+ IPs, 190+ countries. Pay by bandwidth. Request a free 50 Mbps residential proxies trial.
-
-Resolvr: Scraping at scale means CAPTCHAs at scale. Resolvr solves reCAPTCHA and Cloudflare challenges on real devices through one API. Free beta access is available now.
 
 GoProxies powers your projects with 80M+ residential IPs across 200+ locations, delivering fast, reliable connections, precise geo-targeting, and flexible plans for businesses of every size.
 
@@ -264,7 +264,7 @@ Advanced stealth mode
 from scrapling.fetchers import StealthyFetcher, StealthySession
 
 with StealthySession(headless\=True, solve\_cloudflare\=True) as session:  \# Keep the browser open until you finish
-    page \= session.fetch('https://nopecha.com/demo/cloudflare', google\_search\=False)
+    page \= session.fetch('https://nopecha.com/demo/cloudflare', google\_search\=True)
     data \= page.css('#padded\_content a').getall()
 
 \# Or use one-off request style; it opens the browser for this request, then closes it after finishing
@@ -276,7 +276,7 @@ Full browser automation
 from scrapling.fetchers import StealthyFetcher, StealthySession
 
 with StealthySession(headless\=True, disable\_resources\=False, network\_idle\=True) as session:  \# Keep the browser open until you finish
-    page \= session.fetch('https://quotes.toscrape.com/', load\_dom\=False)
+    page \= session.fetch('https://quotes.toscrape.com/', load\_dom\=True)
     data \= page.xpath('//span\[@class="text"\]/text()').getall()  \# XPath selector if you prefer it
 
 \# Or use one-off request style; it opens the browser for this request, then closes it after finishing
